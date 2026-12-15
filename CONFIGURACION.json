@@ -1,0 +1,33 @@
+{
+  "naturaleza": "configuración documentada para interpretar y preparar una réplica; no exportación completa de todos los servicios",
+  "entorno": "una instalación VMware ESXi 8",
+  "vm_objetivo": {
+    "nombre": "CentOS10_BASE",
+    "id_vcenter": "vm-1007",
+    "vCPU": 4,
+    "RAM_MiB": 2048,
+    "IP_laboratorio": "192.168.254.105"
+  },
+  "pfSense": {
+    "vCPU": 2,
+    "RAM_MiB": 2048,
+    "LAN_laboratorio": "192.168.254.1"
+  },
+  "colector_laboratorio": "192.168.254.5",
+  "red_origen_laboratorio": "192.168.254.0/24",
+  "destino_control_laboratorio": "192.168.250.110",
+  "adquisicion_interfaz_segundos": 1,
+  "correlacion_segundos": 1,
+  "checkmk_ping_intervalo_segundos": 1,
+  "criterio_mediana_segundos": 5,
+  "repeticiones_por_familia": 10,
+  "puertos_control": {
+    "UDP": 45678,
+    "TCP": 45680
+  },
+  "limitaciones": [
+    "Solo un destino de control en salida; no WAN completa.",
+    "La configuración completa de VLAN, discos, reglas efectivas y dependencias de cada VM no está recuperada en este conjunto.",
+    "No se entregan secretos, cookies, contraseñas, credenciales VMware/pfSense ni formularios SUS identificables."
+  ]
+}

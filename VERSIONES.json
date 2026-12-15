@@ -1,0 +1,17 @@
+{
+  "fecha_ensayos": "2026-11-08",
+  "revision_documental": "2026-12-14",
+  "disponibilidad_y_seguridad": {
+    "version": "1.16.8",
+    "publicacion": "20261108T175343Z-182409e7e17b",
+    "commit": "182409e7e17b4d8848802218053abab759029eef",
+    "paquete_sha256": "8faccebc7f79e205303c96394388fba5308ff305f17e6f5070ab68e8de122792"
+  },
+  "salida_controlada": {
+    "version": "1.16.9",
+    "publicacion": "20261108T230717Z-72ff2afb4c38",
+    "commit": "72ff2afb4c38b0392f11ca1a856462594783ea6b",
+    "paquete_sha256": "6abc2860ba461d20f80b5892995c39394b2b9f213e5964781da9d45c05b6404b"
+  },
+  "aviso": "Versiones históricas distintas; no una campaña nueva sobre un corte común. El commit de este repositorio corresponde al paquete documental, no al código de esas publicaciones."
+}

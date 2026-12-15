@@ -1,0 +1,7 @@
+﻿participante,rol,item_1,item_2,item_3,item_4,item_5,item_6,item_7,item_8,item_9,item_10,SUS
+P01,Administrador,5,1,5,1,5,1,4,1,5,3,92.5
+P02,Administrador,5,1,5,1,4,1,4,1,5,1,95.0
+P03,Operador SOC,5,1,5,4,5,1,4,2,5,3,82.5
+P04,Operador SOC,5,2,4,1,4,2,4,1,4,2,82.5
+P05,Solo lectura,5,2,5,2,5,2,4,1,5,2,87.5
+P06,Solo lectura,5,2,4,2,5,1,4,2,5,2,85.0

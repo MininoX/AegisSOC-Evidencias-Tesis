@@ -1,0 +1,4 @@
+﻿serie,n,eventos,tp_primarios,fn_primarios,fp_en_oraculo,limite
+seguridad,10,60,122,0,0,Oráculo limitado
+disponibilidad,10,30,30,0,,34 vínculos adicionales fuera de puntuación; no precisión global
+salida_controlada,10,270,260,0,0,Incluye 10 recuperaciones sin vínculo esperado

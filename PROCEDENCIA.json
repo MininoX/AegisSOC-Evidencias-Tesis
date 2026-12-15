@@ -1,0 +1,382 @@
+[
+  {
+    "archivo_publico": "datos/Latencias_por_repeticion.csv",
+    "sha256_fuente": "93bfe457edb797ac98ba551a9fce38183a7efdbab7ce08b66fbaab27c7186252",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/Conteos_series.csv",
+    "sha256_fuente": "68ead80fa07e556ffdde3c9914cee6099f191c6632f24ebe1202a199519b5c21",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/SUS_anonimizado.csv",
+    "sha256_fuente": "9428205aad33d887365e789379b8a51aca401c4c294e08c6c370a2d8f3ec56fb",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/resultados/availability-visible-02-summary.json",
+    "sha256_fuente": "943060e9f2ac5d136e2e904b73999ee78dfef8bc4f038cadc35f44d27cd33c95",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/resultados/security-visible-02-summary.json",
+    "sha256_fuente": "7918ac7f3f60ac80a2a62a6827ed03fbabcb16e4adec229e828368d18350d389",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/resultados/segment-egress-visible-summary.json",
+    "sha256_fuente": "407e18282038ee2434fdef753af2ba54f05f87f3b2f2f93df35ed0f9ae1d3431",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/resultados/segment-egress-cleanup.json",
+    "sha256_fuente": "26f6f67c7c172229900fb750d050e12a753a15e9cc3bf3b376a77b9ef8d32625",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/resultados/segment-egress-background-review.json",
+    "sha256_fuente": "a6433777e3d159c93bb97cb25b79d2e347751fd62bbb5b57ce89f34e453bd9ef",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/resultados/availability-primary-verified.json",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-01.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[0]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-02.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[1]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-03.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[2]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-04.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[3]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-05.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[4]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-06.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[5]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-07.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[6]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-08.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[7]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-09.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[8]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/disponibilidad-10.json",
+    "fuente_publica": "datos/resultados/availability-primary-verified.json",
+    "ruta_json": "trials[9]",
+    "sha256_fuente": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/resultados/security-primary-verified.json",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-01.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[0]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-02.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[1]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-03.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[2]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-04.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[3]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-05.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[4]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-06.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[5]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-07.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[6]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-08.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[7]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-09.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[8]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/seguridad-10.json",
+    "fuente_publica": "datos/resultados/security-primary-verified.json",
+    "ruta_json": "trials[9]",
+    "sha256_fuente": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/resultados/egress-primary-verified.json",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-01.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[0]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-02.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[1]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-03.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[2]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-04.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[3]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-05.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[4]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-06.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[5]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-07.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[6]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-08.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[7]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-09.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[8]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "datos/repeticiones/salida_controlada-10.json",
+    "fuente_publica": "datos/resultados/egress-primary-verified.json",
+    "ruta_json": "trials[9]",
+    "sha256_fuente": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+    "tratamiento": "selección de campos; se omite background_events"
+  },
+  {
+    "archivo_publico": "configuraciones/seguridad-protocolo.json",
+    "sha256_fuente": "f9bf7f88ed3458fe9bc5bf5b6984f233840d5e71f784a0fbe358c8ae80e3eaa9",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "configuraciones/disponibilidad-protocolo.json",
+    "sha256_fuente": "47ff87f240650a5f52b4296dde9797ce5bc45506fb599ea61265ed27d3915222",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "configuraciones/salida-protocolo-04.json",
+    "sha256_fuente": "7d7974c3d04615543e9b65fdef3251b9e8d752b40c4b78301e579c90e2c25b74",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "configuraciones/salida-protocolo-06.json",
+    "sha256_fuente": "1b85d5d38c454f673a69f8adbe6423695d97babdc2366dc38db46126b5c0e6fc",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/observe-lab-browser.cjs",
+    "sha256_fuente": "635e6e918bd6b66606a4f7977417b7ca121535e1ad681b7be2740bebc0971bb9",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/calibrate-lab-clock.py",
+    "sha256_fuente": "127c34153b62366dec3cc2726985e45bc53278e230f935d5f993a615f9a48ff3",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/run-lab-browser-security.py",
+    "sha256_fuente": "e79a52d459d9b7396b8e665f56472a6eed81507697b043db75eb49751d4154d3",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/run-lab-browser-availability.py",
+    "sha256_fuente": "320262ffdd45804d142afc6efdc05cf8a509ad086944d35a329d9580bad76574",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/run-lab-security-series.py",
+    "sha256_fuente": "40f4fbd0ab1a7392fbceb67cbc8783095d0fbf03966cbde3204156c30ae569a9",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/summarize-lab-browser-security.py",
+    "sha256_fuente": "4f303aee9399743989923c85e143b0e37aafd048352875fd3eef4de329a7063f",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/summarize-lab-browser-availability.py",
+    "sha256_fuente": "c1adcc870a6580bdac7198dac9420c60e558a62cf48f314404b29cbc2f24995a",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/lab-vcenter-power-cycle.py",
+    "sha256_fuente": "8f2d43c49ba41eb820778598f021a6ddb076e1cddd18b1b755028149122a24dd",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/read-lab-vcenter-events.py",
+    "sha256_fuente": "edb4328e05ad13c2d1a04c8c848cbbc183d149541764a0d63339825a23cbd7e7",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/run-lab-segment-egress.py",
+    "sha256_fuente": "9a3cde6b1ac762bb636ba54e7ab00626301dec308ce16fd6218dc19358786ae9",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/summarize-lab-segment-egress.py",
+    "sha256_fuente": "dcde391111b91819ca2d9580a7411b0c0bcd09bba5cb990f548ba36967172e75",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/capture-lab-egress.py",
+    "sha256_fuente": "6ab7b2a4cf07a67bdd01e5607d329ed9b6d06220b5bf8fe7fab3f16ea5507df8",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/capture-lab-validation.py",
+    "sha256_fuente": "1e8a4274bdaff253dca7625dfc2965366be9e72d13edb79fbbdd4b2e9b203f8c",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/pfsense-lab-rule.cjs",
+    "sha256_fuente": "d7b9e1445df4096be2073a37b1d6b841dd83e838de7b2f64c50a54b642edd51e",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/prepare-lab-egress-checkmk.py",
+    "sha256_fuente": "5bb2091c1ff76f4143bbbcb92882a8020f9221e2ec96ad9f6b62e68188cd47cb",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/restore-lab-egress-checkmk.py",
+    "sha256_fuente": "2a98d01df2577d8afcfcef327515e39c28e19270d6d9b854a495a1bcd43f630c",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/emit-lab-security.py",
+    "sha256_fuente": "95a222741e1b38faec3e7e201858b0086820dc748a9781e3facc0af3734920a4",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "instrumentacion/lab-control-tcp.py",
+    "sha256_fuente": "f1841b95ebf2e18f505a734bff84430a444a88ae19df3e67ae6040fbe1d14a73",
+    "tratamiento": "copia exacta"
+  },
+  {
+    "archivo_publico": "documentacion/Extractos_codigo.txt",
+    "sha256_fuente": "0b75dfbcc97e42ec055a3e36ef8c9e7041eceefe2ce90ccc532a4acc555ebaec",
+    "tratamiento": "copia exacta"
+  }
+]
