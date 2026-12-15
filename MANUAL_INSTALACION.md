@@ -35,7 +35,7 @@ sudo bash instalar.sh --version 1.16.9 --etapa base
 sudo bash instalar.sh --version 1.16.9 --etapa app
 ```
 
-Base ejecuta 00-preparar-centos.sh, 10-postgresql.sh y 25-certificado-tls.sh. Solicita una contraseña nueva de base de datos y genera el esquema inicial. App copia el código de ese corte, publica API, aplica todas las migraciones y compila Angular. create-admin.sh solicita el primer administrador de manera interactiva. No se distribuyen contraseñas.
+Base ejecuta 00-preparar-centos.sh, 10-postgresql.sh y 25-certificado-tls.sh. Solicita una contraseña nueva de base de datos y genera el esquema inicial. App copia el código de ese corte y prepara los recursos del frontend que la API incorpora antes de su primera compilación; después publica API, aplica todas las migraciones y compila Angular. create-admin.sh solicita el primer administrador de manera interactiva. No se distribuyen contraseñas.
 
 Confía el certificado público de laboratorio en el cliente y resuelve 192.168.254.5 como aegissoc.test. La API 8080 y PostgreSQL 5432 permanecen en loopback; la interfaz usa Nginx HTTPS/443.
 

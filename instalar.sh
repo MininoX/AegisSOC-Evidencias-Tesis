@@ -42,6 +42,11 @@ case "$ETAPA" in
   install -d -o aegissoc -g aegissoc -m 0750 /home/aegissoc/AegisSOC_App
   rsync -a "$SRC/AegisSOC_App/" /home/aegissoc/AegisSOC_App/
   chown -R aegissoc:aegissoc /home/aegissoc/AegisSOC_App
+  # La API incluye el logo desde ../frontend/public durante la compilación.
+  # Prepararlo antes del primer publish evita depender de una instalación previa.
+  install -d -o aegissoc -g aegissoc -m 0750 /home/aegissoc/frontend
+  rsync -a "$SRC/AegisSOC_App/frontend/" /home/aegissoc/frontend/
+  chown -R aegissoc:aegissoc /home/aegissoc/frontend
   bash /home/aegissoc/AegisSOC_App/install-api.sh
   bash /home/aegissoc/AegisSOC_App/create-admin.sh
   bash /home/aegissoc/AegisSOC_App/install-frontend.sh;;
