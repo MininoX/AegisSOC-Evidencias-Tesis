@@ -13,3 +13,18 @@ with tempfile.TemporaryDirectory(prefix='aegissoc-recalculo-') as tmp:
    if parts.is_absolute() or '..' in parts.parts:raise ValueError('Ruta de archivo inválida')
   z.extractall(tmp)
  subprocess.run([sys.executable,str(Path(tmp)/'scripts/recalcular.py')],check=True)
+
+ # Validate selected source/DB/DOM records with the conserved original classifiers.
+ with zipfile.ZipFile(root/'Capturas-Publicas-Verificables.zip') as z:
+  for info in z.infolist():
+   parts=PurePosixPath(info.filename)
+   if parts.is_absolute() or '..' in parts.parts:raise ValueError('Ruta de captura inválida')
+  z.extractall(Path(tmp)/'capturas')
+ with zipfile.ZipFile(root/'Instrumentacion-Laboratorio.zip') as z:
+  for info in z.infolist():
+   parts=PurePosixPath(info.filename)
+   if parts.is_absolute() or '..' in parts.parts:raise ValueError('Ruta de instrumento inválida')
+  z.extractall(Path(tmp)/'instrumentacion')
+ for script,family,extra in [('summarize-lab-browser-availability.py','disponibilidad',[]),('summarize-lab-browser-security.py','seguridad',['--series','security-visible-02']),('summarize-lab-segment-egress.py','salida',[])]:
+  subprocess.run([sys.executable,str(Path(tmp)/'instrumentacion'/script),'--root',str(Path(tmp)/'capturas'/family),'--output',str(Path(tmp)/(family+'.json'))]+extra,check=True)
+ print('Los tres verificadores finalizaron correctamente sobre las capturas públicas seleccionadas.')

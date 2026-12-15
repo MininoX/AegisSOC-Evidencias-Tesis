@@ -1,44 +1,61 @@
-# Evidencias de tesis AegisSOC
+# AegisSOC: código, instalación y evidencias de tesis
 
-[Descargar paquete completo](./AegisSOC-Evidencias-Tesis.zip)
+Entrega con fuentes completas de **1.16.8 y 1.16.9**, paquetes originales desplegados, instaladores, migraciones, scripts de pruebas e instrumentación, configuraciones documentadas, datos y hashes.
 
-Validaciones del 8 de noviembre de 2026. Revisión y recálculo: 14 de diciembre de 2026.
-
-## Reproducir los resultados
-
-Descarga este repositorio como ZIP y extráelo, o clónalo. Con Python 3.10 o posterior, desde su carpeta ejecuta:
+## Empezar
 
 ```sh
+git clone https://github.com/MininoX/AegisSOC-Evidencias-Tesis.git
+cd AegisSOC-Evidencias-Tesis
+python3 verificar_entrega.py
 python3 reproducir.py
 ```
 
-El programa comprueba los hashes publicados, abre el paquete en una carpeta temporal y reproduce medianas, mínimos, máximos, conteos y SUS. Usa solo la biblioteca estándar, no instala programas ni se conecta al laboratorio. Contrasta cincuenta filas de latencia con treinta repeticiones y comprueba 30, 60 y 270 eventos únicos de disponibilidad, seguridad y salida controlada.
+El primer comando comprueba los archivos y los manifiestos internos de los paquetes. El segundo reproduce las métricas y ejecuta los tres verificadores originales sobre las capturas públicas seleccionadas. No instala servicios ni interviene equipos. Requiere Python 3.10+ y la zona IANA America/Santiago disponible en el sistema.
 
-También puedes extraer `AegisSOC-Evidencias-Tesis.zip` en una carpeta y ejecutar `python3 scripts/recalcular.py` desde ella.
+## Versiones completas
 
-## Archivos para consulta directa
+| Versión | Código fuente e instaladores | Paquete compilado original | Commit de la aplicación |
+|---|---|---|---|
+| 1.16.8 | [Fuentes](./AegisSOC-v1.16.8-fuentes.tar.gz) | [Paquete original](./aegissoc-20261108T175343Z-182409e7e17b.tar.gz) | 182409e7e17b4d8848802218053abab759029eef |
+| 1.16.9 | [Fuentes](./AegisSOC-v1.16.9-fuentes.tar.gz) | [Paquete original](./aegissoc-20261108T230717Z-72ff2afb4c38.tar.gz) | 72ff2afb4c38b0392f11ca1a856462594783ea6b |
 
-- [Latencias por repetición](./Latencias_por_repeticion.csv).
-- [Conteos y límites de cada escenario](./Conteos_series.csv).
-- [Seis respuestas SUS anonimizadas](./SUS_anonimizado.csv).
-- [Configuración documentada](./CONFIGURACION.json).
-- [Versiones, commits de publicación y hashes del software](./VERSIONES.json).
-- [Procedencia y transformaciones de los datos](./PROCEDENCIA.json).
-- [Manifiesto SHA-256 del contenido del paquete](./MANIFIESTO_DEL_PAQUETE.json).
-- [SHA-256 de los archivos de este repositorio](./SHA256SUMS.txt).
+Cada archivo de fuentes conserva la estructura scripts/ y AegisSOC_App/: API .NET, interfaz Angular, recursos, lockfiles, esquema inicial, migraciones 002–016, pruebas, scripts de instalación/configuración/actualización, despliegue y rollback. Son archivos de los commits exactos, sin incluir cambios posteriores de desarrollo. Los binarios son los originales cuyo SHA-256 figura en el informe histórico.
 
-## Contenido del paquete completo
+## Instalar
 
-Incluye 72 archivos: treinta registros por repetición derivados de resúmenes conciliados, CSV, resultados seleccionados, scripts de recálculo, dieciocho scripts conservados de instrumentación y verificación, protocolos originales, configuración documentada, versiones y manifiesto. Su README describe el procedimiento y los requisitos para preparar una réplica en el laboratorio.
+[Manual de instalación](./MANUAL_INSTALACION.md). Selecciona una VM CentOS Stream 10 de laboratorio y una versión:
 
-## Alcance
+```sh
+bash instalar.sh --version 1.16.9 --etapa fuentes
+sudo bash instalar.sh --version 1.16.9 --etapa base
+sudo bash instalar.sh --version 1.16.9 --etapa app
+```
 
-La reproducción numérica funciona con los datos incluidos. Repetir los estímulos reales requiere el laboratorio VMware/pfSense/Suricata/Wazuh/Checkmk/AegisSOC descrito, sus permisos y dependencias. Los scripts de instrumentación pueden intervenir temporalmente la red o las VM y no se ejecutan al recalcular.
+La instalación es por etapas y pide credenciales nuevas localmente. Las etapas herramientas y conectores, y la activación de un binario histórico, se explican en el manual. El RPM Checkmk se obtiene del proveedor. pfSense/Suricata y ESXi/vCenter requieren aprovisionamiento externo. No se entrega una VM ni se publican secretos.
 
-Los datos por repetición son derivados; las capturas primarias completas, pantallas, formularios identificables y credenciales no están publicados. Por ello este repositorio permite reproducir las métricas, pero no constituye una instalación completa ni una verificación independiente de todos los registros nativos. Faltan partes del inventario y de la configuración efectiva.
+## Reproducir experimentos
 
-Se conservan los límites: cortes distintos 1.16.8/1.16.9; disponibilidad física y salida física con resultado indeterminado frente a cinco segundos; 34 vínculos adicionales de disponibilidad sin clasificar; sin evaluación etiquetada de IA ni restauración integral con RTO/RPO. SUS n=6: media 87,50, mediana 86,25 y DE muestral 5,24, sin bitácoras completas por tarea.
+[Procedimiento y scripts por familia](./EXPERIMENTOS.md). [Instrumentación conservada](./Instrumentacion-Laboratorio.zip). [Capturas públicas compatibles con verificadores](./Capturas-Publicas-Verificables.zip). [Pruebas históricas por caso y compilación](./Registros-Pruebas-Historicas.zip).
+
+Las capturas públicas conservan campos del oráculo, controles, tiempos y celdas DOM utilizados. Se omiten eventos ajenos y texto/celdas no usados; sus hashes nuevos y los hashes de origen se documentan dentro del ZIP. Los tres verificadores originales reproducen los mismos resultados numéricos que el archivo privado: véase [comprobación](./VERIFICACION_CAPTURAS.json). No se presentan como copias íntegras de los logs originales.
+
+## Datos y configuración
+
+- [Latencias por repetición](./Latencias_por_repeticion.csv), [conteos](./Conteos_series.csv) y [SUS anonimizado](./SUS_anonimizado.csv).
+- [Datos, treinta repeticiones y protocolos previos](./AegisSOC-Evidencias-Tesis.zip).
+- [Configuración del laboratorio](./CONFIGURACION.json), [plantilla de entorno](./app.env.example) y [versiones, dependencias y hashes de paquetes](./VERSIONES.json).
+- [Procedencia del primer paquete](./PROCEDENCIA.json) y [manifiesto de ese paquete](./MANIFIESTO_DEL_PAQUETE.json).
+- [SHA-256 de todos los archivos de esta entrega](./SHA256SUMS.txt).
+
+## Alcance de la reproducción
+
+Se distribuyen aplicación, instaladores, artefactos originales y material de verificación. Preparar otra ejecución física requiere el entorno y los permisos descritos. Las versiones de aplicación se congelan por commit y lockfiles; los paquetes del sistema, las imágenes de hipervisor y los instaladores externos no constituyen una imagen inmutable completa del laboratorio. La instalación en una VM CentOS nueva no se ejecutó durante esta preparación: se verificaron archivos, sintaxis y recálculos; los logs de build/integración adjuntos corresponden a noviembre.
+
+Se conservan los límites de los resultados: familias en cortes distintos; mediana física de disponibilidad/salida indeterminada respecto de cinco segundos; 34 relaciones adicionales sin clasificación global; sin evaluación etiquetada de IA ni restauración integral con RTO/RPO. La disponibilidad pública del código no convierte esos pendientes en pruebas aprobadas.
 
 ## Cita
 
-AegisSOC. (2026). *Evidencias de tesis: datos, scripts y configuración documentada* [Repositorio]. GitHub. https://github.com/MininoX/AegisSOC-Evidencias-Tesis
+AegisSOC. (2026). *Código, instalación y evidencias de tesis* [Repositorio]. GitHub. https://github.com/MininoX/AegisSOC-Evidencias-Tesis
+
+Para una entrega académica, cita el commit de este repositorio y los commits de aplicación de VERSIONES.json: identifican objetos diferentes.

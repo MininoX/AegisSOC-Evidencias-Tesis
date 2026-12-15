@@ -1,0 +1,41 @@
+{
+  "tipo": "verificadores originales sobre capturas seleccionadas; campos no usados anonimizados; no nueva intervención",
+  "resultados": [
+    {
+      "resultado_publico": "seguridad-publica.json",
+      "campos_comparados": [
+        "version",
+        "completed_trials",
+        "counts",
+        "unique_events",
+        "timings"
+      ],
+      "coinciden": true
+    },
+    {
+      "resultado_publico": "disponibilidad-publica.json",
+      "campos_comparados": [
+        "version",
+        "completed_cycles",
+        "unique_primary_events",
+        "primary_expected_links",
+        "primary_links_verified",
+        "additional_links_for_review_by_rule",
+        "per_rule_source_to_visible",
+        "all_primary_rows_and_incidents"
+      ],
+      "coinciden": true
+    },
+    {
+      "resultado_publico": "salida-publica.json",
+      "campos_comparados": [
+        "version",
+        "completed_trials",
+        "counts",
+        "unique_events",
+        "timings"
+      ],
+      "coinciden": true
+    }
+  ]
+}

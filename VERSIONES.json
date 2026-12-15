@@ -1,17 +1,46 @@
 {
-  "fecha_ensayos": "2026-11-08",
-  "revision_documental": "2026-12-14",
-  "disponibilidad_y_seguridad": {
-    "version": "1.16.8",
-    "publicacion": "20261108T175343Z-182409e7e17b",
-    "commit": "182409e7e17b4d8848802218053abab759029eef",
-    "paquete_sha256": "8faccebc7f79e205303c96394388fba5308ff305f17e6f5070ab68e8de122792"
-  },
-  "salida_controlada": {
-    "version": "1.16.9",
-    "publicacion": "20261108T230717Z-72ff2afb4c38",
-    "commit": "72ff2afb4c38b0392f11ca1a856462594783ea6b",
-    "paquete_sha256": "6abc2860ba461d20f80b5892995c39394b2b9f213e5964781da9d45c05b6404b"
-  },
-  "aviso": "Versiones históricas distintas; no una campaña nueva sobre un corte común. El commit de este repositorio corresponde al paquete documental, no al código de esas publicaciones."
+  "cortes": [
+    {
+      "version": "1.16.8",
+      "commit_aplicacion": "182409e7e17b4d8848802218053abab759029eef",
+      "fuentes": "AegisSOC-v1.16.8-fuentes.tar.gz",
+      "fuentes_sha256": "41b102f42d01e2d92c70e4bc65499c1f1093377934d6e7e823f928df6c0d13a2",
+      "paquete_original": "aegissoc-20261108T175343Z-182409e7e17b.tar.gz",
+      "paquete_original_sha256": "8faccebc7f79e205303c96394388fba5308ff305f17e6f5070ab68e8de122792",
+      "archivos_fuente": 142,
+      "dependencias_frontend_bloqueadas": {
+        "node_modules/@angular/cli": "21.2.29",
+        "node_modules/@angular/core": "21.2.25",
+        "node_modules/typescript": "5.9.3"
+      },
+      "migraciones": 15,
+      "esquema_inicial": "scripts/001_init.sql"
+    },
+    {
+      "version": "1.16.9",
+      "commit_aplicacion": "72ff2afb4c38b0392f11ca1a856462594783ea6b",
+      "fuentes": "AegisSOC-v1.16.9-fuentes.tar.gz",
+      "fuentes_sha256": "41d71d1c6cae76bceb3f3643d49c9e6e5bafc1a567342eb89cce1a8bf26663df",
+      "paquete_original": "aegissoc-20261108T230717Z-72ff2afb4c38.tar.gz",
+      "paquete_original_sha256": "6abc2860ba461d20f80b5892995c39394b2b9f213e5964781da9d45c05b6404b",
+      "archivos_fuente": 154,
+      "dependencias_frontend_bloqueadas": {
+        "node_modules/@angular/cli": "21.2.29",
+        "node_modules/@angular/core": "21.2.25",
+        "node_modules/typescript": "5.9.3"
+      },
+      "migraciones": 15,
+      "esquema_inicial": "scripts/001_init.sql"
+    }
+  ],
+  "alcance": "Fuentes obtenidas de commits exactos y paquetes binarios originales, sin cambios de la copia de desarrollo. Las etiquetas del repositorio documental no son commits del código de aplicación.",
+  "dependencias_externas": {
+    "sistema": "CentOS Stream 10 x86_64",
+    "framework": "net10.0",
+    "Node": "22.23.4 registrado en CI del corte; instalador admite 20.19+,22.12+,24.x",
+    "Wazuh": "rama 4.14 del instalador",
+    "Checkmk": "2.5.0p17 EL10 x86_64, RPM externo",
+    "Ollama_modelo": "qwen3:4b-instruct-2507-q4_K_M",
+    "precaucion": "Las revisiones RPM y los instaladores remotos no están congelados por los lockfiles de aplicación. Las imágenes completas del hipervisor y los secretos no se distribuyen."
+  }
 }
