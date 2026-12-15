@@ -2,6 +2,8 @@
 
 El repositorio distribuye el código completo de los commits históricos, sus instaladores y migraciones, y los dos paquetes compilados originales. Las copias locales de desarrollo posteriores no forman parte de esos cortes.
 
+Consulta [INSTALADORES.md](./INSTALADORES.md) para acceder a cada script por separado y al código completo navegable. Las fuentes comprimidas conservan los dos cortes originales.
+
 ## 1. Descargar y verificar
 
 ```sh

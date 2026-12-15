@@ -26,4 +26,13 @@ for v in versions['cortes']:
      expected,name=row.split(None,1)
      if hashlib.sha256(t.extractfile(root+name.removeprefix('./')).read()).hexdigest()!=expected:raise ValueError('Contenido binario distinto')
  print('Correcto:',v['version'],'fuentes, instaladores, migraciones y paquete original')
+published=json.loads((R/'CODIGO_PUBLICADO.json').read_text())
+with tarfile.open(R/'AegisSOC-v1.16.9-fuentes.tar.gz') as t:
+ for entry in published['archivos']:
+  name=entry['ruta']
+  content=(R/name).read_bytes()
+  if hashlib.sha256(content).hexdigest()!=entry['sha256']:raise ValueError('Copia navegable distinta: '+name)
+  original='AegisSOC-v1.16.9/'+name.removeprefix('codigo/1.16.9/')
+  if t.extractfile(original).read()!=content:raise ValueError('Copia distinta al commit: '+name)
+print('Correcto:',len(published['archivos']),'archivos navegables idénticos al corte 1.16.9')
 print('Integridad de la entrega: correcta')

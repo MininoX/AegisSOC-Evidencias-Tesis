@@ -28,6 +28,8 @@ Cada archivo de fuentes conserva la estructura scripts/ y AegisSOC_App/: API .NE
 
 ## Instalar
 
+[Todos los instaladores, archivo por archivo](./INSTALADORES.md). [Código completo navegable 1.16.9](./codigo/1.16.9). Los instaladores históricos de ambos cortes son idénticos.
+
 [Manual de instalación](./MANUAL_INSTALACION.md). Selecciona una VM CentOS Stream 10 de laboratorio y una versión:
 
 ```sh

@@ -1,0 +1,776 @@
+{
+  "version": "1.16.9",
+  "commit": "72ff2afb4c38b0392f11ca1a856462594783ea6b",
+  "archivos": [
+    {
+      "ruta": "codigo/1.16.9/.github/workflows/checks.yml",
+      "sha256": "9460dee445384930f409ccb1dcd912f30d4db1aee25706c6de0a7772ec369048",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/.gitignore",
+      "sha256": "94d22abd600795fb2f1f05d29616aee1c3f8880acb6445d55e41fbedb20dc470",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/README.md",
+      "sha256": "8821072e9f5c06d49913cad579c530bfa61d14883326a0890f521427a12d3c8c",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/AegisSoc.Api.csproj",
+      "sha256": "1dacdd382b50075e48ea802ac80e2826dbb1859ec904fbfce9bbf9011caa1dfd",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/AiWorkQueue.cs",
+      "sha256": "2471989f703f08d40a5885c41c30ab0de7ff1bf4fa8c5ca4f11eade771bf26b8",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/AuditConnection.cs",
+      "sha256": "bea372823e85388efebac9975dc076307363a042ed6eae6c988b4c337f6db366",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/ConsoleEndpoints.cs",
+      "sha256": "34a59fbbfa0d2446b2f4d6d3be5a4163fd03000c26fe9b75a4e9602385771253",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/Fonts/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/Fonts/NotoSans-Bold.ttf",
+      "sha256": "1df075a380fc7cb898acf64c1f7b3b4dd780de3caa860178bf929de35817a913",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/Fonts/NotoSans-Regular.ttf",
+      "sha256": "478c558ea716033cd60c03438f628dfa75694dcf6b5f6d505a2f05fd2b4f3823",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/IntegrationWorker.cs",
+      "sha256": "a83436593afeb85a341a6dff67490ccfcf6741e49410ddaf20636cbf08ae2f38",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/LogReader.cs",
+      "sha256": "7ede5148094dbc194a601a27794adb9914e6bc77799453a554ae820537711fb9",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/NetworkTextLog.cs",
+      "sha256": "eb2dfd7b01be5b032d51b8ed2048c943768c6d5528afc784fa706e9fef0426cd",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/Program.cs",
+      "sha256": "e4fd53193fccc9cb222ff682aba810487691f8d5356d1a0e20ff78403d7ee24a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/ReadModels.cs",
+      "sha256": "492a1fa7482dfd1404a07f30ad8a7e0dbc601b95c37fac3cfe43bd44f9faf9de",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/ReportPdf.cs",
+      "sha256": "33fe040bdb5db5e879abe4836cd79add69d95262a719fc2d3739cc35218a57c4",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/RequestScope.cs",
+      "sha256": "0f2bde2a8bf56f59423e105b91ac6318d2814c4ba55fc20f3aaa75ced1175056",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/RetentionWorker.cs",
+      "sha256": "0ee9f22cdcdd5c9049603c3b72c13df91fd784c4b5853cd819406daf8eeb93c6",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/RuleCatalog.cs",
+      "sha256": "0307b35dc5f01164f6ae3213abb075db9d76800f0a662044515c023083eee9f8",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/SessionPolicy.cs",
+      "sha256": "c49abdad7b63b7566ffd1f4ce943d63bde84726b06a09b8140cde213b8f2c1e6",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/SocOperations.cs",
+      "sha256": "cdcc9deaf6760a7ef44e3434658f94af1ee81c1863560f1a8db232a68da122f9",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/api/packages.lock.json",
+      "sha256": "501ce6c3b4cef66589fc541a387fd05fe6913653afab694f022325d61dbae8bb",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/configure-connectors.sh",
+      "sha256": "d59dc4f54f757fccd5cebabc3186c4897bbfd28e2f928f6a8f3eceeabe3aa558",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/create-admin.sh",
+      "sha256": "edd71fcd2bdf09f404c5c437495531c8c47f5887d7cc1b9140fe568391398047",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/002_security_and_admin.sql",
+      "sha256": "722e5163d22e76b7ffe06357ad9e7aab6e8cad48a5e3c35511a92e68a6cd33fd",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/003_seed_integrations_rules.sql",
+      "sha256": "ce2bc34263548e1941b910faec115c1a290584ef07f4a52f1ad822972fcfa3eb",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/004_collectors_and_correlation.sql",
+      "sha256": "5176f2600b3329edb17d3b958a74ac07ca756e4a5890f4a80625baa96a46daee",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/005_integration_diagnostics.sql",
+      "sha256": "50d9d6eda1c0826bb592e57e3285cdce854a9867a28a54e69b154a8d1d7462e3",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/006_asset_provenance.sql",
+      "sha256": "624f0031111cc96b78e8f155d7598beeac085da3e17bca55c374d02f97ac472d",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/007_inventory_and_checkmk_severity.sql",
+      "sha256": "cb0011471cc70572df9869a06425f33171c0b9b2e23e5d4f5c0ef4c5ad792956",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/008_ai_ad_hoc_analysis.sql",
+      "sha256": "3e7d39488a9c67a90379fe70d9c89702b52e8f42eec7eba5e32574b9d8157c94",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/009_expanded_incident_rules.sql",
+      "sha256": "f776523fe302c0456f371178c460781f37b0b2668c40c1583d3fcb54248101bb",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/010_operator_experience.sql",
+      "sha256": "60816b7b1a413d34c2a351717f2f7e2f9ee130735712b1561039c9e67dacb2fd",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/011_event_source_reference.sql",
+      "sha256": "2b4ce41b362060e1b2d2be5296df32bb451c0f5e16004187ab0cf8afd5c7eed5",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/012_session_policy.sql",
+      "sha256": "f55d0e83d30985dce9a959ffda0485eb4cbe4d71254f32066d064c434b0612de",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/013_analysis_titles.sql",
+      "sha256": "556aabe38e5e52e7db3321793eeb74d934cc34a43f096ca8f56c4deb0bcad727",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/014_soc_operator.sql",
+      "sha256": "bb6763517bea88977cae084c5d7841e73d1ce960cf72189c2da6bddd7e7848e1",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/015_ai_operator_audit_connections.sql",
+      "sha256": "83de249ef30425e4f460842b0ac72365bfbf1f67e40c2485dce89afbd5f0b62b",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/database/016_ai_job_cancellation.sql",
+      "sha256": "063c465faed96f9ddc10f51f649e6c1cf0bee4889d55fc9b34b2f9081eaf3214",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/deployment/activate.sh",
+      "sha256": "f3d93476fb232e8b67fdb3b06e8c1fb3e16e363a7504ff7d722fa21e64641820",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/deployment/rollback.sh",
+      "sha256": "ff99c2824e3e7ed209b06e4b739fe38e3e4d60b9ab584ce0fb41a7f637bc0871",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/API_RBAC_CONTRACT.md",
+      "sha256": "95abb38e427985b81e6ecbc1dab13808a1b2270cd06523908516f829310ee997",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/CAMBIOS_OPERACION_2026-11-01.md",
+      "sha256": "2968c65df20140a34e4dd6857ea6aee36dee633d7ac140868ea18c3c729b47d2",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/CORRECCIONES_MONITOREO_2026-11-03.md",
+      "sha256": "0124c369b76c246c24969bee12e720573a318bcb297e63a3e0a1d3147c399e2d",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/DESARROLLO_FEDORA44_ANTIGRAVITY.md",
+      "sha256": "8d35970f95dbd7511900f7932d562cf1c989bdc75ca448db736041b207305305",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/DESPLIEGUE_2026-11-03.md",
+      "sha256": "937ab9577054baabbaf0c439e2c4b6af72c46b07812c8989dd298012f221b4e1",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/INFORMES_PDF.md",
+      "sha256": "a1e6b42e369569bc41df343bfac3879940da652b8cefd908acfd92adc98c4af1",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/INTEGRATIONS_AND_CORRELATION.md",
+      "sha256": "4c5cf42b1c8f5eaebf3fcc12c03311c41cb3f6e75103cfb51b870e68629ab564",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/OBJETIVOS_TESIS_2026-11-08.md",
+      "sha256": "a10138261c72c96add58d0b03b7e105562d5030f2d56eb482b7cbc9c5d947c91",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/REVISION_LOCAL_2026-11-01.md",
+      "sha256": "4c88693080850f8dd01a2e917571c8c6d1b429c43edc666f2f06cc666149b5fd",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/SESIONES.md",
+      "sha256": "718f7b878d06166419730cbf15002eb07d72f0ac54cfd35fe3de6c942f7cb793",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/usability/Cuestionario_SUS_ES_SevillaGonzalez_2020.docx",
+      "sha256": "ec86ea0f10f278ea52e5cded74b130bdb40c8c74a7afadf57a7145712f33626a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/usability/LEEME.md",
+      "sha256": "100a1986d9bc1cdba9e002a0e7998668874d770ec5901e1a27721994605fa844",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/usability/Procedimiento_y_bitacora_SUS_AegisSOC.docx",
+      "sha256": "70b6f79bd8929a43501364842b27a2ba08ea47fc836e21d0200cfd921a899e3b",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/usability/respuestas.template.json",
+      "sha256": "82ae63d8335dbf97b5338bd311ad1db5fd03e1b93dbe4f39bb11c1ddae5683f8",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/PILOTO_DISPONIBILIDAD_2026-11-08.md",
+      "sha256": "f13478c69afd4f3971983250c08b29da9d3d50e963fcc1a55bf5ece21188d59f",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/PREPARACION_SEGURIDAD_2026-11-08.md",
+      "sha256": "98d1a411ce2295645bddc88ae6d712c01f7b954619c6c8319693aefda30e9b52",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/PROTOCOLO_CONECTIVIDAD_2026-11-08.md",
+      "sha256": "7ec258e65acd71d7300fe3b9d9a87b31ddd5b604f2961f65404407c6746ad2d5",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/SERIE_DISPONIBILIDAD_2026-11-08.md",
+      "sha256": "87c6ab87348a0a812db5977b81dd88bb939e156dac32004c44f241f4eeb404c6",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/VISIBILIDAD_NAVEGADOR_2026-11-08.md",
+      "sha256": "2cf0ad84acf6d929d601c84a9052c53c09c3ade76b1a98c7b90d1b336b24352a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/availability-series-01-summary.json",
+      "sha256": "cf01520bb96e24f79cc9e1fbf50ef42a51eef039113c8aba50a58f2b82cea183",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/availability-visible-02-summary.json",
+      "sha256": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/connectivity-series-01-summary.json",
+      "sha256": "c4acd845697b0fdff4a4cbdfc21a7e5eaf761e28da58e6a754339593b09a0759",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/scenarios-2026-11-08.json",
+      "sha256": "c22ffab350d5059c59a5154b7738c7b8232ecd9dfee3acfe069634d7927da524",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/security-series-01-summary.json",
+      "sha256": "d426030ce3ce9bb7a367a0defe3190622b9e65cc5520dc982985be75cea083db",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/security-visible-01-summary.json",
+      "sha256": "b99d36c0b03fc401aec53a3ab12d13ef813166d98b51e01ddb4e2a94889ef79a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/security-visible-02-summary.json",
+      "sha256": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/docs/validation/usability.template.json",
+      "sha256": "cb1776c3f1ce8bb6ff2854b3ce5271634c76d20cf0fa028934307c3aee4b7b97",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/angular.json",
+      "sha256": "c64a177aa4611a730131adf6edf32b9c8ebf500ff11c05f37fc215018229b01b",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/package-lock.json",
+      "sha256": "94130655a2fadf7dc260d60ddb6f28b9c1384f33a50dae4b702a891494eaac10",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/package.json",
+      "sha256": "da3d53e989d3cc372fed4024a17199cad0cfe460da2a439b05163273c6523364",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/proxy.conf.json",
+      "sha256": "b3dfea64b726ba92e3dae122078e76c5d2e376e8ee4b4cfb961cbadf1d605fed",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/public/logo_blanco.png",
+      "sha256": "e9427a36718ad3cf45dffae2fbd70f5ea90ec436f638cf105d0e312e4fd40e89",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/public/logo_color.png",
+      "sha256": "0ca7b638ae30db220d4be46478c8829f7d250d1eabb2996a7403226cac80be2c",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/app.component.ts",
+      "sha256": "a6c82f6489751112f84bef24735ff92ee0e6d6febab1721c3b5d7266705cfb0c",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/app.routes.ts",
+      "sha256": "12f3e2de43eb75063a7987e820cffd3f2dcb7cbd38fb562cb4810b7482d4c06e",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/analysis-tracker.service.ts",
+      "sha256": "7c48eb41fbd235f6a604babeb66e5ae322badb2a32b16d21f78497ad7cf3f75b",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/api.service.ts",
+      "sha256": "689ac83f2378695f574acff0474837bd742748803e40077bf75c3f3bb2cc9d2e",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/auth.interceptor.ts",
+      "sha256": "7f1034496ea2fe8b54b9ba9ff4e4c46c6b001afa10a3a80a2054d56bc8666f56",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/auth.service.ts",
+      "sha256": "1f60f5924f5264be2fbbe28f085423e0509c063fb5eaa037caeb3380e2961188",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/guards.ts",
+      "sha256": "35c468c1e1b1c83fbd40a763e9ff6a85b1084028e40dff4eee13b6cfef431a9f",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/models.ts",
+      "sha256": "b3fa2b07ebedd4dc217f497e900f5d210b96c6d2a4539d0ba3372625d74f5f7b",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/presentation.ts",
+      "sha256": "ed89302d197cf32cb5ebb148d4ef747f5bd7ca52a4ab02c78964294115d1658a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/public-ip.service.ts",
+      "sha256": "a67f1ed28f7352873e440df876b03e7b24f9d61c637191d94bf0797b94ca06f5",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/refresh-request.ts",
+      "sha256": "da11044875b094c1b44f2e87aa8d2f2e759e6e85da31d18fb33bdeb168f8d8de",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/core/resources.ts",
+      "sha256": "9069b472d7c39f7cf11d8da19363ad6f0acbc91a23ec26d5626b070baa93d75c",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/layout/shell.component.ts",
+      "sha256": "2ae5b5640cfd90da4fafdbfb51a1f9e6b5852ef1215501df31e6fced1d71eb66",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/pages/dashboard.component.ts",
+      "sha256": "fc4a45bbf55bb541d61b9ff05c28de7c35ed5698f09fc186c14f83759f2b2c16",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/pages/login.component.ts",
+      "sha256": "75a8b887f85b16e8718ca827afab85fbcd1288695f748f0b00addc0c6e4d97f4",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/pages/reports.component.ts",
+      "sha256": "b859d59e864cab3d43760cb78aed354d817f91dfc3bd548d588a89ddc4de6837",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/pages/resource.component.html",
+      "sha256": "a2b2db30f9c0f923736ff8e0bd1ac770dc49f4cf74ff9c9b4bd2abb4470aa0f3",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/pages/resource.component.scss",
+      "sha256": "316e3905b19526d0dccc02b2e71c465aab7986d27dd7368307ebc106a4d184f7",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/pages/resource.component.ts",
+      "sha256": "1a4ea6af14dae3777c4a131be0786c8673ec02b75869ee4258e3ebe8c8da561c",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/shared/dialog.component.ts",
+      "sha256": "d7a427c772ace1170b723ac3a63916e07a032f2a63b020a635a32fe0a0702029",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/shared/resource-detail.component.ts",
+      "sha256": "846e46566b149880b103cd49d72411ae042d50cd416b9f921b9cfba6bdad60c1",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/app/shared/resource-form.component.ts",
+      "sha256": "74601ce50d08f0e54b365c3847448b9d59a7cf1a6bedb2f4d0c97f35f3d3a404",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/index.html",
+      "sha256": "8414a7fd1b1ac94d10225707e4cf3e78522f76921038ab267617c19d8954d1b3",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/main.ts",
+      "sha256": "91fbca0141fdf344869ddf800e587c870f36d253f896a859ab58bbca9cfefc84",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/src/styles.scss",
+      "sha256": "2409f7da103529f3884e48b5a5955f28796d6e4719c35fbcdde030fbfa8cd665",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/tests/public-ip.cjs",
+      "sha256": "f4e07ffbd8bed09291654a35e7613d6f1e5f9ffc29a43f36f240958d99a2f484",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/tests/refresh-request.cjs",
+      "sha256": "185603ff94aa7f5a68a64fa1804aa266c579e25572679fd903139047036fdbee",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/tsconfig.app.json",
+      "sha256": "ee6fef7176a797f7980c778dec45d366e005297d09019b5568f9613585548a5e",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/frontend/tsconfig.json",
+      "sha256": "d17b89df5adee316584cbbf0227e82bc8b5ba92845f5d64574b0674382c18e4d",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/install-api.sh",
+      "sha256": "1f5ca4559d0fc5b75f2913926d00974564ece79833f4b27b30c1eee23e997fe8",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/install-frontend.sh",
+      "sha256": "9fc3d90751c8bcf934971c21e5bf45eb3ea34b294df051efcaaccd48047fc714",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/tests/Checks.csproj",
+      "sha256": "d25265d592678009e0222031d022a368c6b4154ae41254cf423f67b7323a8291",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/tests/CorrelationChecks.cs",
+      "sha256": "6d5c4e2f862a9e45fe66b772b559caf343515f930cab1b05ca2a9d89bde69794",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/tests/PdfSamples.cs",
+      "sha256": "d420929c58fd45ea7f147ab614fbb7c1626d7b447f7169db76d068e8133bd657",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/tests/Program.cs",
+      "sha256": "2f87ff3dd089dd21c809d31d8081a47631838569a8d576da318bf5dd2d671671",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/tests/integration.py",
+      "sha256": "876288407f26fde1f2952ef1791dfc9b5ea63ae3bb22dff006ba6228753b0960",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/tests/summarize_usability.py",
+      "sha256": "2b0bf515628762cfc00821d497eca30a2ea7911648b4fd7fd967ec3b7b9fa03c",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/tests/validate_scenarios.py",
+      "sha256": "e5b33968628f614fa1d7fa7417dbabef9214956e193dfe19beaeef2a5def2bca",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/AegisSOC_App/update.sh",
+      "sha256": "8764ac868db13539e0e58b6cf269da2237e2ab73ff2df514617c6cb5c706a993",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/00-preparar-centos.sh",
+      "sha256": "d59221cca420e020c05628a09cdbc3e98ee74fc6b426b501000c4be399734690",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/001_init.sql",
+      "sha256": "ab17d0ba754b0a24fa3d2f6a5daa8eb6130b623f0d961a84bf170c5c29e12fb1",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/10-postgresql.sh",
+      "sha256": "c235fcfc6ba275b079b65bb925434fb8bb9c9eb4bd810ac914bb2a959b87bb28",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/20-api-dotnet.sh",
+      "sha256": "f88ee7585b7b6f9cb901550e9463d3679122dfc926f65c6a338999dcb0008ca0",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/25-certificado-tls.sh",
+      "sha256": "5cc9b91222f053b06575183e84d8a4d78352df75a8326031568461fc5fa6ce99",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/30-angular-nginx.sh",
+      "sha256": "26c94c8c8d36a81d99c64e8f64a8068001eba49779ca30e7aac3e0fc68769ab5",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/40-wazuh.sh",
+      "sha256": "adc9d9cbac43ca42545a64842db86c44410c6a27a5efd05b6f92e6eccedcf8b4",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/50-ollama.sh",
+      "sha256": "d7b46b052d8571ab3399856f8f1cfb770adeea91a42dc528612691628a36dbc8",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/60-checkmk.sh",
+      "sha256": "72e7bffc1dbab1e31e643fb46892f0cae99ad59a82a73584d717e4e4c4265724",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/70-suricata-rsyslog.sh",
+      "sha256": "bb31892f1f5e8878429f09f101b617e377e93215d8440e2c8143b13299126d88",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/80-backup.sh",
+      "sha256": "19890627cd6fcb6fab61bbc534f5f8b334a0eb8cde05a57664cfd481ceb1e961",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/90-verificar.sh",
+      "sha256": "a6a4b674e0c5186a4c3f0cc66e10b39ebb0a9f74e6897c2e077a5e9102e85fdc",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/README.md",
+      "sha256": "798ec73718d6b04e38db800646577023152ecf02d7cb2bb41f2b0400ebe53f1d",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/build-usability-procedure.py",
+      "sha256": "0125910b32d3216cf3266db36d4f43cbe32566ba599a0197c2a4d287da06411b",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/calibrate-lab-clock.py",
+      "sha256": "127c34153b62366dec3cc2726985e45bc53278e230f935d5f993a615f9a48ff3",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/capture-lab-egress.py",
+      "sha256": "c89029bf9b8e21cee86edb7bb323283c5b25b346d24fe72cff163366fddf2e51",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/capture-lab-validation.py",
+      "sha256": "1e8a4274bdaff253dca7625dfc2965366be9e72d13edb79fbbdd4b2e9b203f8c",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/close-lab-trial.py",
+      "sha256": "277fc4e0a9a69a6cfac9c1114819e54f06cad4fbd4a2592f04d067f30c073669",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/common.sh",
+      "sha256": "09719617ed3faf99dfc961a240d96b86089d88e699d6da3805b7341c29f2bd74",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/dev.sh",
+      "sha256": "5aa1452bf104df129b2b513a2f659d806fcbabe748bc567ca6002e6cbf6d4919",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/emit-lab-security.py",
+      "sha256": "95a222741e1b38faec3e7e201858b0086820dc748a9781e3facc0af3734920a4",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/evento-prueba.json",
+      "sha256": "380fc520d546ae08baa5f76ed86a7353f27db66bc71b8bf6b42988d4f6f2447a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/lab-control-tcp.py",
+      "sha256": "4a3a63a9fa373268fdc57e0847a9566f35546531b5c8c420b302fde700f106d4",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/lab-network-intervention.py",
+      "sha256": "2b5482f6e98e3a6e0b475dbece17437ec6e31821949960dc9f59d2438ae75c3a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/lab-vcenter-power-cycle.py",
+      "sha256": "8f2d43c49ba41eb820778598f021a6ddb076e1cddd18b1b755028149122a24dd",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/observe-lab-browser.cjs",
+      "sha256": "84de28415673a411fab5ce08cd8628746b3f13cd986039be6c64d0e5cdbd47c6",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/package-release.sh",
+      "sha256": "1f055a54dad6d9b83bcb02eaae75a70aadd20bb3a8f6f3cf84684fa851b900c2",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/pfsense-lab-rule.cjs",
+      "sha256": "c3adeaa7b6ec8cfb3beee15e34de3b3bba81236a522d6952c76ae2150f6e3831",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/prepare-lab-egress-checkmk.py",
+      "sha256": "5bb2091c1ff76f4143bbbcb92882a8020f9221e2ec96ad9f6b62e68188cd47cb",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/probe-lab-segment.py",
+      "sha256": "97346f9c90c3d2ad39db4f63114a1c97ae585603f5605515cfe3c599331e7cb7",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/read-lab-vcenter-events.py",
+      "sha256": "edb4328e05ad13c2d1a04c8c848cbbc183d149541764a0d63339825a23cbd7e7",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/run-lab-browser-availability.py",
+      "sha256": "320262ffdd45804d142afc6efdc05cf8a509ad086944d35a329d9580bad76574",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/run-lab-browser-security.py",
+      "sha256": "e79a52d459d9b7396b8e665f56472a6eed81507697b043db75eb49751d4154d3",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/run-lab-connectivity-series.py",
+      "sha256": "c848de44b3c2db9d91c68e8387fda39f09ee464ba82a969e353ade90c80cd279",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/run-lab-security-series.py",
+      "sha256": "40f4fbd0ab1a7392fbceb67cbc8783095d0fbf03966cbde3204156c30ae569a9",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/save-lab-shutdown.py",
+      "sha256": "3c09c604d44481130a5e46fd174cc7863fba61c3b69ca6cfcc1d4f2589791f83",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/summarize-lab-browser-availability.py",
+      "sha256": "c1adcc870a6580bdac7198dac9420c60e558a62cf48f314404b29cbc2f24995a",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/summarize-lab-browser-security.py",
+      "sha256": "4f303aee9399743989923c85e143b0e37aafd048352875fd3eef4de329a7063f",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/summarize-lab-connectivity.py",
+      "sha256": "2b680ee09c6b06baa2f5f9c4f05d424521ad425ed2d0752e1689aeb2d1c9a796",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/summarize-lab-security.py",
+      "sha256": "becc83f36f16ee60372d8e1f64a1217c4a45477495eea476569b24af2f23b92f",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    },
+    {
+      "ruta": "codigo/1.16.9/scripts/summarize-lab-series.py",
+      "sha256": "ef0c7facfe1a2ef824b355cdf658a777c95b12f2ead0d14caa7d0ab45b29b533",
+      "origen": "commit 72ff2afb4c38b0392f11ca1a856462594783ea6b"
+    }
+  ]
+}
