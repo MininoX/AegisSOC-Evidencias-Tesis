@@ -1,0 +1,2923 @@
+{
+  "version": "1.16.9",
+  "series": "segment-egress-04 continued as segment-egress-06 without repeating trials",
+  "completed_trials": 10,
+  "counts": {
+    "generated_udp": 250,
+    "original_blocks": 250,
+    "normalized_blocks": 250,
+    "critical_events": 10,
+    "recovery_events": 10,
+    "tp": 260,
+    "fp": 0,
+    "fn": 0
+  },
+  "unique_events": 270,
+  "collector_minus_browser_seconds_bounds": [
+    -0.010101556777954102,
+    0.2551441192626953
+  ],
+  "guest_minus_browser_seconds_bounds": [
+    -0.0033648014068603516,
+    -0.0008568763732910156
+  ],
+  "browser_evidence_sha256": "b6c13b97e2a559d774a99b0702593f0d41bbf22f1ed8d5a00233faab3777a459",
+  "timings": {
+    "loss_to_all_linked_rows_and_cases_seconds_bounds": {
+      "samples": 10,
+      "median_seconds_bounds": [
+        4.260310888290405,
+        5.276395082473755
+      ],
+      "minimum_seconds_bounds": [
+        3.160212516784668,
+        4.176016092300415
+      ],
+      "maximum_seconds_bounds": [
+        4.884040355682373,
+        5.899600982666016
+      ],
+      "criterion_5_seconds": "indeterminate"
+    },
+    "worst_packet_to_visible_seconds_bounds": {
+      "samples": 10,
+      "median_seconds_bounds": [
+        1.315287709236145,
+        1.3177956342697144
+      ],
+      "minimum_seconds_bounds": [
+        1.07853102684021,
+        1.0810389518737793
+      ],
+      "maximum_seconds_bounds": [
+        1.5805962085723877,
+        1.583104133605957
+      ],
+      "criterion_5_seconds": "met_within_measured_bounds"
+    },
+    "native_checkmk_critical_to_all_rendered_seconds_bounds": {
+      "samples": 10,
+      "median_seconds_bounds": [
+        3.5297484397888184,
+        4.794994115829468
+      ],
+      "minimum_seconds_bounds": [
+        2.541398525238037,
+        3.8066442012786865
+      ],
+      "maximum_seconds_bounds": [
+        3.57209849357605,
+        4.837344169616699
+      ],
+      "criterion_5_seconds": "met_within_measured_bounds"
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "label": "seg-egress-trial-11",
+      "snapshot_sha256": "0938faa45eaf83584a491a476983c3f26c8074ab75a24c0c124f8fc3486b2c8f",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        4.884040355682373,
+        5.899600982666016
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.5142202377319336,
+        1.516728162765503
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180177,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        3.545098304748535,
+        4.810343980789185
+      ],
+      "events": [
+        {
+          "id": "dd096cbb-cd6f-4170-a459-5c189a1a3f03",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.8783681392669678,
+            0.8808760643005371
+          ]
+        },
+        {
+          "id": "37f73594-a7bb-4d5d-997f-e6408f0f274e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.8581991195678711,
+            0.8607070446014404
+          ]
+        },
+        {
+          "id": "8f0d2e8d-b92b-4caf-a325-b40c3a3e73f3",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.8380260467529297,
+            0.840533971786499
+          ]
+        },
+        {
+          "id": "8e8bf9ad-d436-41e4-a118-dbfd02f59dda",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.817857027053833,
+            0.8203649520874023
+          ]
+        },
+        {
+          "id": "1a158f1a-d195-4210-a68a-4f98970e8839",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.7977089881896973,
+            0.8002169132232666
+          ]
+        },
+        {
+          "id": "956901e6-8a0d-41dd-83e5-ec0da037953c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.7775270938873291,
+            0.7800350189208984
+          ]
+        },
+        {
+          "id": "21977a87-fb44-4b7a-8602-e76206549194",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.7573511600494385,
+            0.7598590850830078
+          ]
+        },
+        {
+          "id": "239b6b2f-4e4e-4956-891d-2b27ac9bc9cf",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.7372250556945801,
+            0.7397329807281494
+          ]
+        },
+        {
+          "id": "d793ded9-cb50-4f6f-b61d-0e7c2b291801",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.7170901298522949,
+            0.7195980548858643
+          ]
+        },
+        {
+          "id": "54711eae-816d-4d22-a8fd-e76e97fad681",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.6969339847564697,
+            0.6994419097900391
+          ]
+        },
+        {
+          "id": "e3ba8a33-d1a5-4e1f-ad2a-c3b23fcd7e2e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.8357,
+          "packet_to_visible_seconds_bounds": [
+            0.8143632411956787,
+            0.816871166229248
+          ]
+        },
+        {
+          "id": "f1e739ca-6892-4e0c-8a8d-809b99641b0f",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.8357,
+          "packet_to_visible_seconds_bounds": [
+            0.7941851615905762,
+            0.7966930866241455
+          ]
+        },
+        {
+          "id": "5b6ba710-1d76-4411-bd1f-b48d73210ccb",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.6364130973815918,
+            0.6389210224151611
+          ]
+        },
+        {
+          "id": "a8d2489c-a225-42ae-866c-7342b45cf5c5",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.616206169128418,
+            0.6187140941619873
+          ]
+        },
+        {
+          "id": "060bfaf2-ec12-474c-9dfe-9748d96b66a6",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.5960321426391602,
+            0.5985400676727295
+          ]
+        },
+        {
+          "id": "f51932e2-140d-4dd9-969f-ff6fbb0c5771",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.8357,
+          "packet_to_visible_seconds_bounds": [
+            0.7134401798248291,
+            0.7159481048583984
+          ]
+        },
+        {
+          "id": "ecc391a4-5a04-44dc-b9e1-b44bc5ec1458",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.8357,
+          "packet_to_visible_seconds_bounds": [
+            0.6932172775268555,
+            0.6957252025604248
+          ]
+        },
+        {
+          "id": "fa1d4951-420e-48a5-833d-dec5ea9c3636",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.8357,
+          "packet_to_visible_seconds_bounds": [
+            0.6730272769927979,
+            0.6755352020263672
+          ]
+        },
+        {
+          "id": "924f4584-241c-4e4c-8882-b3ac2e0cf39d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180177.6980999,
+          "packet_to_visible_seconds_bounds": [
+            0.5152440071105957,
+            0.517751932144165
+          ]
+        },
+        {
+          "id": "5c7ed9a2-a298-4864-ad1e-a0e26f1afc35",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180178.7173,
+          "packet_to_visible_seconds_bounds": [
+            1.5142202377319336,
+            1.516728162765503
+          ]
+        },
+        {
+          "id": "6d2117bd-7184-4494-9874-a471be4b9612",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180178.7173,
+          "packet_to_visible_seconds_bounds": [
+            1.4939980506896973,
+            1.4965059757232666
+          ]
+        },
+        {
+          "id": "50dcee41-08d6-419a-bca9-0614e53fea80",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180178.7173,
+          "packet_to_visible_seconds_bounds": [
+            1.4737391471862793,
+            1.4762470722198486
+          ]
+        },
+        {
+          "id": "4f10e89a-a3d5-4128-a723-38d77e83e593",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180178.7173,
+          "packet_to_visible_seconds_bounds": [
+            1.4535582065582275,
+            1.4560661315917969
+          ]
+        },
+        {
+          "id": "af1cb101-9ec7-47c5-bf6c-ce8d30f1336d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180178.7173,
+          "packet_to_visible_seconds_bounds": [
+            1.433359146118164,
+            1.4358670711517334
+          ]
+        },
+        {
+          "id": "fad80ab4-f1f8-4f90-8185-97655a30f49e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180178.7173,
+          "packet_to_visible_seconds_bounds": [
+            1.413161039352417,
+            1.4156689643859863
+          ]
+        },
+        {
+          "id": "29676aa2-317c-44c0-9061-f3c4d8555073",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180180.7003999,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5618622303009033,
+            0.8271079063415527
+          ]
+        },
+        {
+          "id": "8b76090d-715f-4bc3-a6f5-af5914c36040",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180198.6876,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.562556266784668,
+            0.8278019428253174
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:22:58",
+          "visible_browser_epoch": 1794180179.5503001
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:23:00",
+          "visible_browser_epoch": 1794180181.5551999
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-11",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:23:14+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 2,
+      "label": "seg-egress-trial-12",
+      "snapshot_sha256": "caa79f5a87a52769d30a09a6b1fc2cbbe637a342dd3ec933a5fad8ae5dec0ff0",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        4.20314359664917,
+        5.218907117843628
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.3275012969970703,
+        1.3300092220306396
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180208,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        3.57209849357605,
+        4.837344169616699
+      ],
+      "events": [
+        {
+          "id": "e7007f14-2005-4e11-aa4d-d475c5908d4e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            1.3275012969970703,
+            1.3300092220306396
+          ]
+        },
+        {
+          "id": "ea8e00c1-9013-4927-8031-e406db926d1c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            1.3073222637176514,
+            1.3098301887512207
+          ]
+        },
+        {
+          "id": "b0f04898-82d6-4aa4-8539-ddc3952530b8",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            1.1582300662994385,
+            1.1607379913330078
+          ]
+        },
+        {
+          "id": "d743b6f8-86c7-44f7-ac8c-8c11cb14294d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            1.2669663429260254,
+            1.2694742679595947
+          ]
+        },
+        {
+          "id": "23da9cc4-519c-4b60-bc6e-80900f3ce0de",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            1.1178650856018066,
+            1.120373010635376
+          ]
+        },
+        {
+          "id": "8897abff-6004-4a43-a337-a8542149c98a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            1.0976381301879883,
+            1.1001460552215576
+          ]
+        },
+        {
+          "id": "f2817021-4857-49c7-9b28-26b95a269c4d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            1.2063543796539307,
+            1.2088623046875
+          ]
+        },
+        {
+          "id": "b227c062-3137-4888-9bda-6efa8f84064c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            1.1861722469329834,
+            1.1886801719665527
+          ]
+        },
+        {
+          "id": "8f4dff69-4584-4cb7-930d-d3d19e82a5a6",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            1.0371060371398926,
+            1.039613962173462
+          ]
+        },
+        {
+          "id": "af1e1b0b-e6d8-43e7-b7ae-ff413d28e9bd",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            1.0169479846954346,
+            1.019455909729004
+          ]
+        },
+        {
+          "id": "23eafa31-dc01-4ab5-8d72-cc939932fe6e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.9967489242553711,
+            0.9992568492889404
+          ]
+        },
+        {
+          "id": "ffbb4202-c841-47bb-840f-b864c759e3a9",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.9327,
+          "packet_to_visible_seconds_bounds": [
+            1.1688661575317383,
+            1.1713740825653076
+          ]
+        },
+        {
+          "id": "0b4a11b5-f1a5-41b0-ae0d-57131b9ef5fb",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.9563560485839844,
+            0.9588639736175537
+          ]
+        },
+        {
+          "id": "06a36a59-fe32-4956-bf2f-b30f5694491e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.9361801147460938,
+            0.9386880397796631
+          ]
+        },
+        {
+          "id": "9951c9aa-15fc-4b99-9cc3-90b4a093ae30",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.9160399436950684,
+            0.9185478687286377
+          ]
+        },
+        {
+          "id": "505377c3-de0f-480a-ad5d-249a53cd2c30",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.8958570957183838,
+            0.8983650207519531
+          ]
+        },
+        {
+          "id": "ee624420-e660-4247-a2ad-42ccfb721efc",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            1.0045924186706543,
+            1.0071003437042236
+          ]
+        },
+        {
+          "id": "c81b8876-e057-4a51-b958-61df01f8d26b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            0.9844133853912354,
+            0.9869213104248047
+          ]
+        },
+        {
+          "id": "ad4b7f31-bea1-41a5-8c20-c946a08f0921",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.83530592918396,
+            0.8378138542175293
+          ]
+        },
+        {
+          "id": "4d614073-a36c-4027-b2a2-b433ad3fd913",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.815148115158081,
+            0.8176560401916504
+          ]
+        },
+        {
+          "id": "dc1289a2-5746-426d-a015-26594701658d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            0.9238612651824951,
+            0.9263691902160645
+          ]
+        },
+        {
+          "id": "d6ded76f-5d4a-450f-8403-481c8dd96bbe",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            0.9036993980407715,
+            0.9062073230743408
+          ]
+        },
+        {
+          "id": "10f65c12-c196-424a-9377-3e59ded29e4e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.7546050548553467,
+            0.757112979888916
+          ]
+        },
+        {
+          "id": "38758741-8c31-41ed-9eb8-c64ca477e8d7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.7403998,
+          "packet_to_visible_seconds_bounds": [
+            0.734389066696167,
+            0.7368969917297363
+          ]
+        },
+        {
+          "id": "d39dcfb2-4cb1-4acb-b92c-e4fbe3193025",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180209.8693001,
+          "packet_to_visible_seconds_bounds": [
+            0.8430943489074707,
+            0.84560227394104
+          ]
+        },
+        {
+          "id": "60822474-6323-4eed-86d2-2117e3164484",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180211.6843998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5223352909088135,
+            0.7875809669494629
+          ]
+        },
+        {
+          "id": "19ff411b-d270-49f2-b111-07e6476adc80",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180229.6987,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5689582824707031,
+            0.8342039585113525
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:23:29",
+          "visible_browser_epoch": 1794180210.5584
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:23:31",
+          "visible_browser_epoch": 1794180212.5822
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-12",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:23:45+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 3,
+      "label": "seg-egress-trial-13",
+      "snapshot_sha256": "54f446592b1c4aae6a4631248189d4b9f9d8fd42d12c62c88602defad099b05d",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        3.160212516784668,
+        4.176016092300415
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.07853102684021,
+        1.0810389518737793
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180240,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        2.541398525238037,
+        3.8066442012786865
+      ],
+      "events": [
+        {
+          "id": "ae26540b-2966-4a45-b7ee-122f8b4005f9",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            1.0630371570587158,
+            1.0655450820922852
+          ]
+        },
+        {
+          "id": "9d5a100b-3570-40db-9443-1c20426b069a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            1.0428812503814697,
+            1.045389175415039
+          ]
+        },
+        {
+          "id": "36c2b7fb-699d-46b6-9e03-f8508f6d1c33",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            1.0227172374725342,
+            1.0252251625061035
+          ]
+        },
+        {
+          "id": "37170aa7-7584-4d0b-b5c3-5a3191539929",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            1.0025582313537598,
+            1.005066156387329
+          ]
+        },
+        {
+          "id": "2a97209c-7563-48ef-9df2-cfb5b057d94c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.9822273254394531,
+            0.9847352504730225
+          ]
+        },
+        {
+          "id": "d07e998b-3713-48e6-8b3a-a16b43df7962",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            1.07853102684021,
+            1.0810389518737793
+          ]
+        },
+        {
+          "id": "c55f1230-0d67-4166-8672-273108266669",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            1.0583281517028809,
+            1.0608360767364502
+          ]
+        },
+        {
+          "id": "37ea2a25-0fa3-4920-a405-9ec867a36ff4",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.9216632843017578,
+            0.9241712093353271
+          ]
+        },
+        {
+          "id": "74d01203-216f-4c89-9208-8101e57e1829",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.9015271663665771,
+            0.9040350914001465
+          ]
+        },
+        {
+          "id": "4c5e1253-ae6a-4e50-94e3-693cf5186170",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.8813621997833252,
+            0.8838701248168945
+          ]
+        },
+        {
+          "id": "eef493ce-c89b-41d0-8b97-3beccb60a65e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.9777090549468994,
+            0.9802169799804688
+          ]
+        },
+        {
+          "id": "c2afa9be-7636-47c1-8649-d82d362efa5e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.9574880599975586,
+            0.9599959850311279
+          ]
+        },
+        {
+          "id": "f5854068-039f-4e6c-a1b9-9efdc6f5d091",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.9373202323913574,
+            0.9398281574249268
+          ]
+        },
+        {
+          "id": "ee775e6b-6b90-47cb-8d1c-c80d9269bc6f",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.9171092510223389,
+            0.9196171760559082
+          ]
+        },
+        {
+          "id": "771e979d-2c06-4d9f-9534-387aaad2bee0",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.7804253101348877,
+            0.782933235168457
+          ]
+        },
+        {
+          "id": "cb0b35a3-73e6-402b-aa02-bc37c0c18e76",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.8767540454864502,
+            0.8792619705200195
+          ]
+        },
+        {
+          "id": "5e63ca11-d907-4d3c-8633-6074da541efb",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.7400863170623779,
+            0.7425942420959473
+          ]
+        },
+        {
+          "id": "5f7cdd23-141a-4b1f-af92-869e078731ab",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.7199232578277588,
+            0.7224311828613281
+          ]
+        },
+        {
+          "id": "e8a42622-e714-4442-8530-4baf098e6f37",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.816270112991333,
+            0.8187780380249023
+          ]
+        },
+        {
+          "id": "285cf4bf-a1f8-4a00-9b14-61a164dbfd36",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.6795802116394043,
+            0.6820881366729736
+          ]
+        },
+        {
+          "id": "ab7e56f1-c7ce-40bc-80e6-ff8d753cf4da",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.6593892574310303,
+            0.6618971824645996
+          ]
+        },
+        {
+          "id": "ff0fb3e7-fd9e-4fd2-b3c7-053a433e590b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8976998,
+          "packet_to_visible_seconds_bounds": [
+            0.8196549415588379,
+            0.8221628665924072
+          ]
+        },
+        {
+          "id": "8de524ef-1ffe-44f3-a610-1e236d909102",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.7172,
+          "packet_to_visible_seconds_bounds": [
+            0.618934154510498,
+            0.6214420795440674
+          ]
+        },
+        {
+          "id": "c546fb04-4e52-4c17-b12f-993b959b5f05",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.7152481079101562,
+            0.7177560329437256
+          ]
+        },
+        {
+          "id": "cc4b2029-a6de-4726-8d33-a204242eeb3c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180241.8337,
+          "packet_to_visible_seconds_bounds": [
+            0.6950461864471436,
+            0.6975541114807129
+          ]
+        },
+        {
+          "id": "083fb413-6c67-45b6-a65d-787648c25ed5",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180242.7143998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5386433601379395,
+            0.8038890361785889
+          ]
+        },
+        {
+          "id": "63848a1e-d89d-4709-921c-3f01ba20ea8b",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180261.7001998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5253572463989258,
+            0.7906029224395752
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:24:01",
+          "visible_browser_epoch": 1794180242.5813
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:24:02",
+          "visible_browser_epoch": 1794180243.5515
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-13",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:24:17+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 4,
+      "label": "seg-egress-trial-14",
+      "snapshot_sha256": "a2c2c633fdbdf477c3f29b00c2e302a5bd8674a295daa02f9f06761833c32954",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        4.265064477920532,
+        5.280821084976196
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.5078961849212646,
+        1.510404109954834
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180270,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        3.5379984378814697,
+        4.803244113922119
+      ],
+      "events": [
+        {
+          "id": "9c2b9678-b76d-4864-aa8b-c21118e4b92c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.9341351985931396,
+            0.936643123626709
+          ]
+        },
+        {
+          "id": "2fd27356-cdf7-4b53-ba76-ef982277da2e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.9139461517333984,
+            0.9164540767669678
+          ]
+        },
+        {
+          "id": "72ca7786-1841-433b-8cf0-c85e626a7b95",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.893761157989502,
+            0.8962690830230713
+          ]
+        },
+        {
+          "id": "2a432ced-ad0f-41e9-a5e5-8a61d48e12a8",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.873582124710083,
+            0.8760900497436523
+          ]
+        },
+        {
+          "id": "a8081e24-9ed1-416c-aa62-9ca01ab73d88",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.8533821105957031,
+            0.8558900356292725
+          ]
+        },
+        {
+          "id": "bc213f7b-af62-4340-9a59-8eafa611e617",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.9550399780273438,
+            0.9575479030609131
+          ]
+        },
+        {
+          "id": "e2f61d7c-fdf5-4ead-98e0-920845e3bb0e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.9348511695861816,
+            0.937359094619751
+          ]
+        },
+        {
+          "id": "97c84c6e-173a-42af-9b03-66f161785786",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.7928681373596191,
+            0.7953760623931885
+          ]
+        },
+        {
+          "id": "9ecec5ca-eb28-436f-ace0-ba725be8710d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.772705078125,
+            0.7752130031585693
+          ]
+        },
+        {
+          "id": "ef4102c6-4a24-49bd-a472-7a76411e9b54",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.8743159770965576,
+            0.876823902130127
+          ]
+        },
+        {
+          "id": "8457105f-6ca1-47fb-a991-f8fa6c30a9fa",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.7323410511016846,
+            0.7348489761352539
+          ]
+        },
+        {
+          "id": "d6d71238-835f-4e84-ae12-6be20868d26e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.8339569568634033,
+            0.8364648818969727
+          ]
+        },
+        {
+          "id": "84270e18-1758-4307-82ee-de91e5fcdb92",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.6919970512390137,
+            0.694504976272583
+          ]
+        },
+        {
+          "id": "b0bdb1eb-eeea-4431-9a46-3d383bd792eb",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.6718430519104004,
+            0.6743509769439697
+          ]
+        },
+        {
+          "id": "cca155e1-5ce3-4d73-b30b-ac62fef6e685",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.7734701633453369,
+            0.7759780883789062
+          ]
+        },
+        {
+          "id": "c0e1c3d0-9a05-484d-8b60-7281baf4bbd7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.7532410621643066,
+            0.755748987197876
+          ]
+        },
+        {
+          "id": "a8b3a305-bec4-4c27-84a8-197926a5cd0c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.6112520694732666,
+            0.6137599945068359
+          ]
+        },
+        {
+          "id": "dcf163ea-0d5a-4f69-bb6e-054c836cf592",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.7128431797027588,
+            0.7153511047363281
+          ]
+        },
+        {
+          "id": "5958f968-b21b-44de-aa24-40a923c6ae58",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.5708491802215576,
+            0.573357105255127
+          ]
+        },
+        {
+          "id": "e94af39c-252f-4248-9210-1fd8025ca937",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.8188999,
+          "packet_to_visible_seconds_bounds": [
+            0.6724469661712646,
+            0.674954891204834
+          ]
+        },
+        {
+          "id": "4d1c8dcf-c925-4f55-86af-ebf425055f8b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.5304441452026367,
+            0.532952070236206
+          ]
+        },
+        {
+          "id": "06c100cc-e1ce-47f2-a08d-56f99e69ddc7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180271.6971,
+          "packet_to_visible_seconds_bounds": [
+            0.5102870464324951,
+            0.5127949714660645
+          ]
+        },
+        {
+          "id": "aa565196-5f2e-40ab-9448-ca5e7b8a3555",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180272.7149,
+          "packet_to_visible_seconds_bounds": [
+            1.5078961849212646,
+            1.510404109954834
+          ]
+        },
+        {
+          "id": "a429279f-6fcc-4307-b598-5d93ce7ad7b7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180272.7149,
+          "packet_to_visible_seconds_bounds": [
+            1.4876770973205566,
+            1.490185022354126
+          ]
+        },
+        {
+          "id": "e7cad2af-5e2f-45d6-9308-f7368b72259a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180272.7149,
+          "packet_to_visible_seconds_bounds": [
+            1.4674451351165771,
+            1.4699530601501465
+          ]
+        },
+        {
+          "id": "7d8603f7-bcdd-4b7c-8ae1-e23d1827c4e2",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180273.7168999,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5769994258880615,
+            0.8422451019287109
+          ]
+        },
+        {
+          "id": "1a0e0543-2ff7-4749-b76a-3299df84ecee",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180292.7384,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.6037595272064209,
+            0.8690052032470703
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:24:32",
+          "visible_browser_epoch": 1794180273.5468001
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:24:33",
+          "visible_browser_epoch": 1794180274.5481
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-14",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:24:47+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 5,
+      "label": "seg-egress-trial-15",
+      "snapshot_sha256": "4d29bbed05e05cd8b677320b00d9eeabcf098dfb42cad5a918c75c5a2810078c",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        3.3820292949676514,
+        4.397889137268066
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.5119519233703613,
+        1.5144598484039307
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180303,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        2.669098377227783,
+        3.9343440532684326
+      ],
+      "events": [
+        {
+          "id": "a8cf529c-d4f7-4ac5-bf86-d12b06564641",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.7689290046691895,
+            0.7714369297027588
+          ]
+        },
+        {
+          "id": "5922b182-ae2f-4de3-89db-ff63935b2476",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.7487480640411377,
+            0.751255989074707
+          ]
+        },
+        {
+          "id": "f7191278-d538-475f-a812-66e884edf5ea",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.7285871505737305,
+            0.7310950756072998
+          ]
+        },
+        {
+          "id": "ea88b292-74a7-46ab-ae7e-27e609d038d5",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.7084121704101562,
+            0.7109200954437256
+          ]
+        },
+        {
+          "id": "a00c7343-39a9-4cc2-b9aa-f4f3fa705bb3",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.6882660388946533,
+            0.6907739639282227
+          ]
+        },
+        {
+          "id": "57352b88-a301-4997-9ee3-f450102445cb",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.6680741310119629,
+            0.6705820560455322
+          ]
+        },
+        {
+          "id": "206c5ee3-051a-4956-9e57-dd13cbc9b1a3",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.6479020118713379,
+            0.6504099369049072
+          ]
+        },
+        {
+          "id": "153105b4-8850-4448-abe0-98f6f2d6029d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.627669095993042,
+            0.6301770210266113
+          ]
+        },
+        {
+          "id": "388676bb-f608-4279-8b48-66011242c508",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.6074690818786621,
+            0.6099770069122314
+          ]
+        },
+        {
+          "id": "bb61a1af-d6a9-4978-bea3-00c620d29dce",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.58725905418396,
+            0.5897669792175293
+          ]
+        },
+        {
+          "id": "7b5e4e2c-5b5f-400b-8437-6760fef9464c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.5670590400695801,
+            0.5695669651031494
+          ]
+        },
+        {
+          "id": "36920919-055e-44af-abc7-08e4e12c209a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.5468339920043945,
+            0.5493419170379639
+          ]
+        },
+        {
+          "id": "b4b54717-a29a-443f-86f4-6e9dbd5e4728",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.5266330242156982,
+            0.5291409492492676
+          ]
+        },
+        {
+          "id": "a117d31a-f77a-4013-ae63-2e295cee24ee",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180304.6869,
+          "packet_to_visible_seconds_bounds": [
+            0.5064420700073242,
+            0.5089499950408936
+          ]
+        },
+        {
+          "id": "bfce2603-2d48-4171-baab-a2a4aa809f2e",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180305.7125998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.563805103302002,
+            0.8290507793426514
+          ]
+        },
+        {
+          "id": "68c67395-7298-40bb-baf8-ff4a0cc886c8",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.5119519233703613,
+            1.5144598484039307
+          ]
+        },
+        {
+          "id": "2b4c6619-9ade-4d93-bfdd-838ef4a08183",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.491745948791504,
+            1.4942538738250732
+          ]
+        },
+        {
+          "id": "a72ab480-0f3f-4f29-89a2-e00d3b04f865",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.471560001373291,
+            1.4740679264068604
+          ]
+        },
+        {
+          "id": "78ce6886-005c-4ff9-9ad0-6033fea44916",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.4513449668884277,
+            1.453852891921997
+          ]
+        },
+        {
+          "id": "2abd8358-d8ae-4ebd-a0ed-6ebd6c6826d2",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.4311530590057373,
+            1.4336609840393066
+          ]
+        },
+        {
+          "id": "f89b2d59-072a-4ef4-a251-a3678f7c93fe",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.410965919494629,
+            1.4134738445281982
+          ]
+        },
+        {
+          "id": "1aa7cbeb-4672-4e59-8db8-40cfc0a982b6",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.390760898590088,
+            1.3932688236236572
+          ]
+        },
+        {
+          "id": "63a4b360-d804-4801-ab7f-d684848645da",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.3705379962921143,
+            1.3730459213256836
+          ]
+        },
+        {
+          "id": "309c21f3-9e70-4d8c-97f9-513775d32ad6",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.3503539562225342,
+            1.3528618812561035
+          ]
+        },
+        {
+          "id": "2d3e2d69-ad9c-4e7b-8ea3-35acc1aa4f15",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.330172061920166,
+            1.3326799869537354
+          ]
+        },
+        {
+          "id": "3a05dbe0-4c66-438b-b2ee-3b88f2b77202",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180305.7125998,
+          "packet_to_visible_seconds_bounds": [
+            1.3099918365478516,
+            1.312499761581421
+          ]
+        },
+        {
+          "id": "9b7a2013-92ff-4850-aa36-b9577c7d0477",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180324.7220998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5788712501525879,
+            0.8441169261932373
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:25:05",
+          "visible_browser_epoch": 1794180306.6253998
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:25:05",
+          "visible_browser_epoch": 1794180306.6253998
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-15",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:25:20+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": [
+        {
+          "id": "1caf7f3f-2103-4d0f-b4c4-247f246477b6",
+          "title": "Listened ports status (netstat) changed (new port opened or closed)."
+        }
+      ]
+    },
+    {
+      "trial": 6,
+      "label": "seg-egress-trial-16",
+      "snapshot_sha256": "3417fc74b91da7426735396c887289c773a88bec0bb5578fe45e0a641ab4960b",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        4.680738210678101,
+        5.697105884552002
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.3030741214752197,
+        1.305582046508789
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180440,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        3.5297982692718506,
+        4.7950439453125
+      ],
+      "events": [
+        {
+          "id": "cf140868-45d9-4028-8cb0-318ef12b85e1",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            1.3030741214752197,
+            1.305582046508789
+          ]
+        },
+        {
+          "id": "42c6e76f-47c5-484c-9e30-29e2fd04d10e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            1.1759471893310547,
+            1.178455114364624
+          ]
+        },
+        {
+          "id": "0d55113f-9743-4136-a57a-69362773430a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            1.1557631492614746,
+            1.158271074295044
+          ]
+        },
+        {
+          "id": "bc877807-454d-44d8-aa66-979326fe62b6",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            1.2424681186676025,
+            1.2449760437011719
+          ]
+        },
+        {
+          "id": "c298c460-fbac-497e-843a-38690c276b57",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            1.2222480773925781,
+            1.2247560024261475
+          ]
+        },
+        {
+          "id": "5cb73933-d17e-443d-9809-1d55827e810d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            1.0951430797576904,
+            1.0976510047912598
+          ]
+        },
+        {
+          "id": "2c457797-488d-46cf-8490-63dd1bd5ab0c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            1.0749151706695557,
+            1.077423095703125
+          ]
+        },
+        {
+          "id": "5149ccd7-28af-47b2-a270-4cedcf794014",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            1.0547082424163818,
+            1.0572161674499512
+          ]
+        },
+        {
+          "id": "d83f98be-c85a-4806-8c8a-c5737a870fc7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            1.1413872241973877,
+            1.143895149230957
+          ]
+        },
+        {
+          "id": "1506486d-189a-4b3f-8a1e-931aafec2557",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            1.0142860412597656,
+            1.016793966293335
+          ]
+        },
+        {
+          "id": "58e90a2d-2838-4363-81c7-aac4779bb31b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.9941132068634033,
+            0.9966211318969727
+          ]
+        },
+        {
+          "id": "5870ae86-fb60-4120-b2eb-817b6196fb71",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.9739711284637451,
+            0.9764790534973145
+          ]
+        },
+        {
+          "id": "306b2de8-18e8-4058-8165-323ccb742cc9",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.9537911415100098,
+            0.9562990665435791
+          ]
+        },
+        {
+          "id": "990f19c5-cd2b-43b1-91f3-7ca07a8cc102",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            1.0404469966888428,
+            1.042954921722412
+          ]
+        },
+        {
+          "id": "8126572e-f4dd-4e74-a5ce-2fbade46c8ff",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            1.0202431678771973,
+            1.0227510929107666
+          ]
+        },
+        {
+          "id": "6685ed34-e2fd-4d53-96f4-7794cbd1cbd2",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.8931870460510254,
+            0.8956949710845947
+          ]
+        },
+        {
+          "id": "ae5310b4-ead1-4072-9232-6c4b46bce6bc",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            0.9799301624298096,
+            0.9824380874633789
+          ]
+        },
+        {
+          "id": "c0eed23d-3c2f-402e-aff4-499ea54ce473",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            0.9597420692443848,
+            0.9622499942779541
+          ]
+        },
+        {
+          "id": "0704d0da-b49a-4682-8e7e-03eb75362cd9",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.8326520919799805,
+            0.8351600170135498
+          ]
+        },
+        {
+          "id": "c8a68d84-3677-495f-8d22-bff59b3aa716",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            0.9193801879882812,
+            0.9218881130218506
+          ]
+        },
+        {
+          "id": "67b39b75-72e7-4c84-b038-a5685e62d1fe",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.7922990322113037,
+            0.794806957244873
+          ]
+        },
+        {
+          "id": "de7fcdad-23f8-46a1-a9eb-8e9bc2c19efb",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8853998,
+          "packet_to_visible_seconds_bounds": [
+            0.9539170265197754,
+            0.9564249515533447
+          ]
+        },
+        {
+          "id": "2b1636d4-72c6-4150-a552-c9022881519a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.7519261837005615,
+            0.7544341087341309
+          ]
+        },
+        {
+          "id": "ab4b83eb-768b-4b05-be99-a4a60bf7acc1",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.8105,
+          "packet_to_visible_seconds_bounds": [
+            0.8386080265045166,
+            0.8411159515380859
+          ]
+        },
+        {
+          "id": "3bfe5b50-2fc3-4166-97a4-09ce719490aa",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180441.7036,
+          "packet_to_visible_seconds_bounds": [
+            0.7115180492401123,
+            0.7140259742736816
+          ]
+        },
+        {
+          "id": "13ab369c-751e-4def-aa93-5707ec42ac84",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180443.6897,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5359132289886475,
+            0.8011589050292969
+          ]
+        },
+        {
+          "id": "d79d4ab3-6ea6-472a-9344-38a15bbbe422",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180461.7085998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5606591701507568,
+            0.8259048461914062
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:27:21",
+          "visible_browser_epoch": 1794180442.5505
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:27:23",
+          "visible_browser_epoch": 1794180444.5398998
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-16",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:27:37+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 7,
+      "label": "seg-egress-trial-17",
+      "snapshot_sha256": "77e4dd3cb14a6151133000390184f1253f263fd8663f8b169d0e1ee48943d76e",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        3.7874414920806885,
+        4.80320405960083
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.5805962085723877,
+        1.583104133605957
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180470,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        2.545198440551758,
+        3.8104441165924072
+      ],
+      "events": [
+        {
+          "id": "a2a345c2-1e72-416e-bebd-c599173a623c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            1.0260910987854004,
+            1.0285990238189697
+          ]
+        },
+        {
+          "id": "3cd6001a-d098-4fe0-b67f-99d172f4f1e8",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            1.0059340000152588,
+            1.0084419250488281
+          ]
+        },
+        {
+          "id": "b7044943-db67-4590-b0a6-b00960b66538",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.9857351779937744,
+            0.9882431030273438
+          ]
+        },
+        {
+          "id": "5a982e4b-a031-4246-afe7-e6badf35b1b1",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.9655940532684326,
+            0.968101978302002
+          ]
+        },
+        {
+          "id": "c5df32c4-0096-4a07-8252-a50bcce3b7a7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.9454481601715088,
+            0.9479560852050781
+          ]
+        },
+        {
+          "id": "8bd8a996-471a-4a2d-8def-a4bf7a107df1",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.9252631664276123,
+            0.9277710914611816
+          ]
+        },
+        {
+          "id": "ba88bc89-a3e5-4160-938d-35475995255e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.9050881862640381,
+            0.9075961112976074
+          ]
+        },
+        {
+          "id": "7416e73d-206b-4013-9462-a921e4f4c3d0",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.8848841190338135,
+            0.8873920440673828
+          ]
+        },
+        {
+          "id": "6c20138a-50ef-4d51-be41-1401890c9ae0",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.8646810054779053,
+            0.8671889305114746
+          ]
+        },
+        {
+          "id": "a74d072c-7fd9-40f2-801f-aaa78f50f654",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.844426155090332,
+            0.8469340801239014
+          ]
+        },
+        {
+          "id": "5fb7c03b-44cf-45ef-bac0-297102e200a0",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.8242001533508301,
+            0.8267080783843994
+          ]
+        },
+        {
+          "id": "42d4027b-3076-46a2-ae93-f414ad4bf238",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.8040051460266113,
+            0.8065130710601807
+          ]
+        },
+        {
+          "id": "62cab7e0-2c6b-4b1d-9df1-ee3daf94e0a2",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.7837569713592529,
+            0.7862648963928223
+          ]
+        },
+        {
+          "id": "c730c242-d100-4061-b9e0-a979f33d5d08",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180470.9785,
+          "packet_to_visible_seconds_bounds": [
+            0.7635071277618408,
+            0.7660150527954102
+          ]
+        },
+        {
+          "id": "97a4957d-9758-46d6-a6d4-5df14be27a6e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.5805962085723877,
+            1.583104133605957
+          ]
+        },
+        {
+          "id": "852ed55b-bdcc-4988-87ba-1c0348293d7a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.5604312419891357,
+            1.562939167022705
+          ]
+        },
+        {
+          "id": "0d01dcd1-c8b5-4240-8016-58afd0a0c13d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.5402541160583496,
+            1.542762041091919
+          ]
+        },
+        {
+          "id": "d6b131f8-e9e0-4e79-b287-a11461003631",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.5200612545013428,
+            1.522569179534912
+          ]
+        },
+        {
+          "id": "57e5deea-97d1-43a8-828a-d494fc310cf7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.499852180480957,
+            1.5023601055145264
+          ]
+        },
+        {
+          "id": "3c1913c9-9ef9-4efd-b2b5-3b27f5ea645e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.4796931743621826,
+            1.482201099395752
+          ]
+        },
+        {
+          "id": "aebb423e-1450-43bf-8205-d572268f3785",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.4595091342926025,
+            1.4620170593261719
+          ]
+        },
+        {
+          "id": "f29a95dd-c0ef-4038-98da-4af33ed2ec99",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.4393610954284668,
+            1.4418690204620361
+          ]
+        },
+        {
+          "id": "60ac35c3-fbd9-461f-b967-9dd84811faa8",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.4192092418670654,
+            1.4217171669006348
+          ]
+        },
+        {
+          "id": "52e64321-7767-455f-87fc-32fab1c52635",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.3990061283111572,
+            1.4015140533447266
+          ]
+        },
+        {
+          "id": "b5cb02ae-19b2-4d0e-a3cd-6076f1056b7d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180471.8158,
+          "packet_to_visible_seconds_bounds": [
+            1.378796100616455,
+            1.3813040256500244
+          ]
+        },
+        {
+          "id": "7b55e6ad-98f4-4081-9ee8-ca0f800f53d0",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180472.7053,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5268254280090332,
+            0.7920711040496826
+          ]
+        },
+        {
+          "id": "75e70686-1c4e-4395-a5f8-7dad608e9b23",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180491.7710998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.6392972469329834,
+            0.9045429229736328
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:27:51",
+          "visible_browser_epoch": 1794180472.5572
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:27:52",
+          "visible_browser_epoch": 1794180473.5553
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-17",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:28:07+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 8,
+      "label": "seg-egress-trial-18",
+      "snapshot_sha256": "f08e395cae9a1895c584270a4ddf3a2f09eb23ce24b7b1570bbdc82dcbc67b68",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        4.260888576507568,
+        5.276639223098755
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.233802318572998,
+        1.2363102436065674
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180501,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        3.529698610305786,
+        4.7949442863464355
+      ],
+      "events": [
+        {
+          "id": "9a896ae6-a597-44fc-a168-5e10923820be",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            1.1213130950927734,
+            1.1238210201263428
+          ]
+        },
+        {
+          "id": "cd01a228-346f-4d2e-b78e-5491694f7d02",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            1.233802318572998,
+            1.2363102436065674
+          ]
+        },
+        {
+          "id": "0c390cc1-02ec-4920-9c44-9feff025192c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            1.0809171199798584,
+            1.0834250450134277
+          ]
+        },
+        {
+          "id": "aaaf31c7-91fe-4e5b-a888-939b8539ec55",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            1.193432331085205,
+            1.1959402561187744
+          ]
+        },
+        {
+          "id": "6d9d661b-b227-43aa-84f5-f6433682840c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            1.0405299663543701,
+            1.0430378913879395
+          ]
+        },
+        {
+          "id": "5104ecd2-d59c-44d4-9ff4-f588092efb92",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            1.0203320980072021,
+            1.0228400230407715
+          ]
+        },
+        {
+          "id": "1c31ed1b-69d5-486a-9e63-cb26957b1730",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            1.0001180171966553,
+            1.0026259422302246
+          ]
+        },
+        {
+          "id": "d9112303-0afa-47f0-b9fd-dcf34b3b6093",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            1.1126353740692139,
+            1.1151432991027832
+          ]
+        },
+        {
+          "id": "570d7e81-6b94-439a-b183-f66dd6ed38ba",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.9597489833831787,
+            0.962256908416748
+          ]
+        },
+        {
+          "id": "65b4a94f-68cc-4693-9425-bd89052f549e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.9395451545715332,
+            0.9420530796051025
+          ]
+        },
+        {
+          "id": "e8a74f9f-8592-4d3e-8aa2-99ca89876a96",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            1.0520422458648682,
+            1.0545501708984375
+          ]
+        },
+        {
+          "id": "d9e5043b-2f5c-403b-9e04-7675f6c3908d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            1.0318372249603271,
+            1.0343451499938965
+          ]
+        },
+        {
+          "id": "1fbd4fae-c7b4-439d-90e8-cd28aef7a97d",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.8789341449737549,
+            0.8814420700073242
+          ]
+        },
+        {
+          "id": "ad62876d-4951-4100-8bf8-9bff378c0584",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            0.9914422035217285,
+            0.9939501285552979
+          ]
+        },
+        {
+          "id": "219d4a3e-a1e9-4ca7-83aa-f3e422403e7f",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.8385310173034668,
+            0.8410389423370361
+          ]
+        },
+        {
+          "id": "d64e3a51-68af-4e9b-95a3-8a22056fa87f",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            0.9510512351989746,
+            0.953559160232544
+          ]
+        },
+        {
+          "id": "61f1d20b-e497-4a50-bc13-eb769039147f",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.7981581687927246,
+            0.800666093826294
+          ]
+        },
+        {
+          "id": "71814e4d-7032-44b7-939e-192518acd670",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.7779531478881836,
+            0.7804610729217529
+          ]
+        },
+        {
+          "id": "afeea347-b9a2-4a61-a918-4eb1a83f57ff",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            0.8904552459716797,
+            0.892963171005249
+          ]
+        },
+        {
+          "id": "c4269cd7-c704-4901-8c31-e15b87607a42",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            0.8702223300933838,
+            0.8727302551269531
+          ]
+        },
+        {
+          "id": "1a91fd72-1413-440b-91f1-3f0d25c8e4d6",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.7173211574554443,
+            0.7198290824890137
+          ]
+        },
+        {
+          "id": "f95d6e63-d404-4b64-9a67-5c677cf42daa",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.9043,
+          "packet_to_visible_seconds_bounds": [
+            0.8938472270965576,
+            0.896355152130127
+          ]
+        },
+        {
+          "id": "95640adc-8763-4b13-91ce-ad5798f16585",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.6769700050354004,
+            0.6794779300689697
+          ]
+        },
+        {
+          "id": "d38aee91-e48f-45de-bbaf-ad3a66270b68",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.8403,
+          "packet_to_visible_seconds_bounds": [
+            0.7894861698150635,
+            0.7919940948486328
+          ]
+        },
+        {
+          "id": "70c67f9d-c4d9-461c-a510-662303c5986b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180502.7075999,
+          "packet_to_visible_seconds_bounds": [
+            0.636605978012085,
+            0.6391139030456543
+          ]
+        },
+        {
+          "id": "8d7d1f2a-bcfb-4ffc-a471-9d0e1f9629be",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180504.7373998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.6059463024139404,
+            0.8711919784545898
+          ]
+        },
+        {
+          "id": "8a456e86-45df-4037-a924-f92226ea7282",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180522.6887,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5534043312072754,
+            0.8186500072479248
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:28:22",
+          "visible_browser_epoch": 1794180503.5558999
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:28:24",
+          "visible_browser_epoch": 1794180505.5398002
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-18",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:28:38+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 9,
+      "label": "seg-egress-trial-19",
+      "snapshot_sha256": "45b24c0470f18d970e0691f070c5247e9fcf4676f04b228cd29b0c07324edbdf",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        4.259733200073242,
+        5.276150941848755
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.2180311679840088,
+        1.2205390930175781
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180533,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        3.5427982807159424,
+        4.808043956756592
+      ],
+      "events": [
+        {
+          "id": "c30d4fdb-86ef-4ea4-a9fa-652f58843bda",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            1.2180311679840088,
+            1.2205390930175781
+          ]
+        },
+        {
+          "id": "35a56601-1caf-4aca-9989-0e88b9b5c771",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            1.0716712474822998,
+            1.0741791725158691
+          ]
+        },
+        {
+          "id": "04537995-8d6d-4a97-94ac-8f8ddeeb261a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            1.0515022277832031,
+            1.0540101528167725
+          ]
+        },
+        {
+          "id": "bfebeab5-73f5-4db5-9d05-fee63f425130",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            1.1575291156768799,
+            1.1600370407104492
+          ]
+        },
+        {
+          "id": "1106cef2-1449-4e83-810e-0d3c99af3e55",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            1.011113166809082,
+            1.0136210918426514
+          ]
+        },
+        {
+          "id": "0e36d4f1-3d3d-4a69-a7d2-f6dbab025bc4",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.9909343719482422,
+            0.9934422969818115
+          ]
+        },
+        {
+          "id": "535038db-0471-4a3f-a1eb-c13094db9544",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.9707803726196289,
+            0.9732882976531982
+          ]
+        },
+        {
+          "id": "f4709116-8e91-4bb7-8096-ab27ab333dc8",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8720999,
+          "packet_to_visible_seconds_bounds": [
+            1.1434500217437744,
+            1.1459579467773438
+          ]
+        },
+        {
+          "id": "8ec24968-8357-422b-8caa-6024bb35a76e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.9304661750793457,
+            0.932974100112915
+          ]
+        },
+        {
+          "id": "f050412a-e731-4e44-8e23-d475d77aadf2",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            1.0364582538604736,
+            1.038966178894043
+          ]
+        },
+        {
+          "id": "998f3795-ef7e-4804-b305-effd4d614ab3",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.8900551795959473,
+            0.8925631046295166
+          ]
+        },
+        {
+          "id": "d3d577d3-de5c-46f0-ae4d-92bc84c2b5c5",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            0.9960541725158691,
+            0.9985620975494385
+          ]
+        },
+        {
+          "id": "c2c885dd-bb3e-462b-9bf7-57731e6e2c04",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            0.9758942127227783,
+            0.9784021377563477
+          ]
+        },
+        {
+          "id": "ae9887da-5f9b-44d9-be16-8dea00807e66",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.8294992446899414,
+            0.8320071697235107
+          ]
+        },
+        {
+          "id": "a265efbd-1f75-467e-bb7f-f3829a0e1cb6",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.8093202114105225,
+            0.8118281364440918
+          ]
+        },
+        {
+          "id": "602bed43-df0e-4197-9ff9-34cf04ce8bd4",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.7891333103179932,
+            0.7916412353515625
+          ]
+        },
+        {
+          "id": "be48fe1b-1823-48a4-acc2-8c763b2d57ac",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            0.8951752185821533,
+            0.8976831436157227
+          ]
+        },
+        {
+          "id": "99c68ec9-98ff-4546-a2f6-fd55c0785c07",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.7488043308258057,
+            0.751312255859375
+          ]
+        },
+        {
+          "id": "b0736fd3-7eac-494c-b7fc-7577f396d87b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            0.8548142910003662,
+            0.8573222160339355
+          ]
+        },
+        {
+          "id": "e2ccf92c-5911-4940-ba13-56db8d370fe7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            0.8346512317657471,
+            0.8371591567993164
+          ]
+        },
+        {
+          "id": "69cb795d-d202-466e-9714-7a28cda9003b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.6882631778717041,
+            0.6907711029052734
+          ]
+        },
+        {
+          "id": "605d43d9-a4b9-499a-a920-1ace48770a68",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.668093204498291,
+            0.6706011295318604
+          ]
+        },
+        {
+          "id": "15e4d087-dffa-44f7-8105-f7ef6b4a18c2",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.6793,
+          "packet_to_visible_seconds_bounds": [
+            0.6479473114013672,
+            0.6504552364349365
+          ]
+        },
+        {
+          "id": "c55d6bbf-7809-4e0d-85f1-b7aee84ee401",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            0.7539622783660889,
+            0.7564702033996582
+          ]
+        },
+        {
+          "id": "eebeaa2e-e732-445b-a787-5f38b76afa6e",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180534.8055,
+          "packet_to_visible_seconds_bounds": [
+            0.7337601184844971,
+            0.7362680435180664
+          ]
+        },
+        {
+          "id": "f42487bf-ae30-4d7d-99d7-639c862c90be",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180536.7089,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.572533369064331,
+            0.8377790451049805
+          ]
+        },
+        {
+          "id": "8f6cc882-95bb-4151-83e1-bbee4e7e81c0",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180553.7020998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5527842044830322,
+            0.8180298805236816
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:28:54",
+          "visible_browser_epoch": 1794180535.557
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:28:56",
+          "visible_browser_epoch": 1794180537.5528998
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-19",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:29:10+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    },
+    {
+      "trial": 10,
+      "label": "seg-egress-trial-20",
+      "snapshot_sha256": "a41240b057b0186a37decac08e605c256cdafd4a4f5a40571e23ab1aae087e08",
+      "loss_to_all_linked_rows_and_cases_seconds_bounds": [
+        4.31425142288208,
+        5.330048084259033
+      ],
+      "worst_packet_to_visible_seconds_bounds": [
+        1.2424709796905518,
+        1.244978904724121
+      ],
+      "native_checkmk_critical_epoch_seconds": 1794180563,
+      "native_checkmk_critical_to_all_rendered_seconds_bounds": [
+        3.5138983726501465,
+        4.779144048690796
+      ],
+      "events": [
+        {
+          "id": "f1afd93b-b274-4e84-885a-7d79675a59e3",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            1.2424709796905518,
+            1.244978904724121
+          ]
+        },
+        {
+          "id": "21e253db-4922-4cfd-89e8-79e8850ed9e5",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            1.110469102859497,
+            1.1129770278930664
+          ]
+        },
+        {
+          "id": "48dd31bc-89a3-44c0-a481-c6a841fecf46",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            1.0902941226959229,
+            1.0928020477294922
+          ]
+        },
+        {
+          "id": "cdd332ec-98a0-4e25-b984-6812452930c4",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            1.1819381713867188,
+            1.184446096420288
+          ]
+        },
+        {
+          "id": "60424689-ac98-42e0-b6df-e8e24d6ae7f8",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            1.049997091293335,
+            1.0525050163269043
+          ]
+        },
+        {
+          "id": "7daf54f8-596e-471f-9cf4-8b05b0856b6a",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            1.0298449993133545,
+            1.0323529243469238
+          ]
+        },
+        {
+          "id": "de05fb90-b421-4309-a376-1c8674f3fe08",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            1.121467113494873,
+            1.1239750385284424
+          ]
+        },
+        {
+          "id": "d8ed0251-8f07-4e40-9fc0-0499a3b7adb2",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            1.1012990474700928,
+            1.103806972503662
+          ]
+        },
+        {
+          "id": "5f7361a7-d1eb-4c77-819d-73d896eabd6b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.969318151473999,
+            0.9718260765075684
+          ]
+        },
+        {
+          "id": "e8b19259-6c68-4599-96b9-a9308e95a42b",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            1.060920000076294,
+            1.0634279251098633
+          ]
+        },
+        {
+          "id": "7d656bc9-0edc-429a-8992-25f87513d8c1",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.9289422035217285,
+            0.9314501285552979
+          ]
+        },
+        {
+          "id": "a3b6202d-3a3a-492a-ba73-a3c4c95a4ef2",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.9087660312652588,
+            0.9112739562988281
+          ]
+        },
+        {
+          "id": "cb1158a1-9930-484e-b69b-872e80a95f04",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            1.00040602684021,
+            1.0029139518737793
+          ]
+        },
+        {
+          "id": "0c4fc740-5c26-453d-a639-f4185f1102ca",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.8684260845184326,
+            0.870934009552002
+          ]
+        },
+        {
+          "id": "cd0011df-3402-4e8b-a7cc-2eebd19a0b50",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            0.960015058517456,
+            0.9625229835510254
+          ]
+        },
+        {
+          "id": "015b7682-bafe-4350-bfaf-f41041261075",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.8280680179595947,
+            0.8305759429931641
+          ]
+        },
+        {
+          "id": "79be2a04-9d2b-432f-9275-1476ca991e7c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.8078861236572266,
+            0.8103940486907959
+          ]
+        },
+        {
+          "id": "2fb355e4-6298-42a5-a47c-9b91651adb5f",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.7877340316772461,
+            0.7902419567108154
+          ]
+        },
+        {
+          "id": "be85f509-a2b4-4526-84f5-29802f3d3ed7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            0.8793530464172363,
+            0.8818609714508057
+          ]
+        },
+        {
+          "id": "b2d52dcb-d021-4fd9-ad8d-33334da5b64c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            0.8591670989990234,
+            0.8616750240325928
+          ]
+        },
+        {
+          "id": "38db1b59-55ca-452d-96d9-efd7a37aa35c",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.7271981239318848,
+            0.7297060489654541
+          ]
+        },
+        {
+          "id": "fdf4d4b8-e97f-4abc-9beb-5579d95eed39",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8847,
+          "packet_to_visible_seconds_bounds": [
+            0.8853311538696289,
+            0.8878390789031982
+          ]
+        },
+        {
+          "id": "c4d3074b-6f2f-4b9f-8ba8-b823092c0537",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.8181999,
+          "packet_to_visible_seconds_bounds": [
+            0.7986650466918945,
+            0.8011729717254639
+          ]
+        },
+        {
+          "id": "686cea35-8172-4042-93a0-3a1b7e8442ea",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.6666731834411621,
+            0.6691811084747314
+          ]
+        },
+        {
+          "id": "28624c7c-9c4d-4417-bd34-05f077411c45",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794180564.7064,
+          "packet_to_visible_seconds_bounds": [
+            0.6464741230010986,
+            0.648982048034668
+          ]
+        },
+        {
+          "id": "c4792224-bcd2-4d07-b941-9bd9150a9301",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180566.7015998,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5632171630859375,
+            0.8284628391265869
+          ]
+        },
+        {
+          "id": "87023179-f683-4914-9077-89f83042fee8",
+          "source": "checkmk",
+          "visible_browser_epoch": 1794180584.7131,
+          "normalized_detection_to_visible_seconds_bounds": [
+            0.5655825138092041,
+            0.8308281898498535
+          ]
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "bf90456c-ff0a-4014-9434-80945b855c2f",
+          "last_seen_displayed": "08-11-2026, 20:29:24",
+          "visible_browser_epoch": 1794180565.5533998
+        },
+        {
+          "id": "d42b057a-89f2-48fe-9819-99e459ffaa38",
+          "last_seen_displayed": "08-11-2026, 20:29:26",
+          "visible_browser_epoch": 1794180567.524
+        }
+      ],
+      "restoration": {
+        "label": "seg-egress-trial-20",
+        "restored": true,
+        "changed": true,
+        "utc": "2026-11-08T23:29:40+00:00",
+        "tracker": "1794162063"
+      },
+      "background_events": []
+    }
+  ],
+  "limitations": [
+    "CIDR-scoped egress interruption toward one external control IP, not all destinations or a layer-2 outage. Established administration flows are preserved.",
+    "The Checkmk active TCP probe runs on collector .254.5; its service is attached to the guest asset to represent shared-segment egress. Guest .254.105 independently emits blocked UDP.",
+    "Checkmk normalized occurred_at is poll detection time, not native transition time. Secondary native timing uses independently captured Livestatus last_state_change with a full one-second precision interval. It does not replace physical-loss timing.",
+    "Primary origin is the interval between last successful and first failed independent TCP probe, not the earlier configuration command. Recovery OK rows are verified separately and excluded from initial incident latency.",
+    "Guest clock calibrated before the series; stable offset assumed. Collector offset bounds include pre/post measurements.",
+    "Real Chrome viewport clipping and automated table scrolling; its cost is included. Does not measure physical displays or human perception.",
+    "Retained correlation windows, one explicit 26-link per-trial oracle; no general attack or global false-positive claim. Extra collector traffic is outside the target-asset oracle.",
+    "Trial5 halted on an unrelated Wazuh533 event. Explicit review found no links; it is retained separately, the same trial is scored without repetition, and only the remaining trials6..10 continued in RUN06 (RUN05 stopped before any intervention due to a controller variable-name error).",
+    "Earlier pilot01 failed and was manually restored. Pilot02/trials01..02 used incomplete viewport instrumentation and remain diagnostic evidence. Final pilot04 is not among ten scored repetitions."
+  ]
+}

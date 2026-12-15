@@ -1,0 +1,44 @@
+{
+  "tipo": "extracto editorial de resultados",
+  "origen_sha256": "948b7d3bc8d439c54c6c6f924ea1d8bbe755e0d154d5216cc48298e58d2bec09",
+  "datos": {
+    "utc": "2026-11-08T23:34:14.685647+00:00",
+    "temporary_firewall_rule_absent": true,
+    "original_firewall_rules_unchanged": 18,
+    "suricata_sid1000105_absent": true,
+    "suricata_running": true,
+    "temporary_checkmk_service_absent": true,
+    "ping_restored_ok_1_second": true,
+    "temporary_observer_disabled": true,
+    "observer_sessions": 0,
+    "all_integrations_healthy": true,
+    "vmware": [
+      {
+        "memory_size_MiB": 2048,
+        "vm": "vm-1007",
+        "name": "CentOS10_BASE",
+        "power_state": "POWERED_ON",
+        "cpu_count": 4
+      },
+      {
+        "memory_size_MiB": 2048,
+        "vm": "vm-41",
+        "name": "pfSense-Ksa",
+        "power_state": "POWERED_ON",
+        "cpu_count": 2
+      }
+    ],
+    "health": {
+      "status": "ok",
+      "database": "ok"
+    },
+    "evidence_sha256": {
+      "firewall-baseline.json": "611fd960a8ab96d43bb57d63de372a231c878f9e70e1816788691c9d4ccdfc24",
+      "firewall-after-cleanup.json": "9bba06ea71b3e3f866f3fab3515cd1b434bd59a2cbaca1a5eaea15687e7e3a4f",
+      "suricata-cleanup.json": "58b832dffd146326dd97d32319e0e437793f282b5aa5e0d603a02bdddda4bd16",
+      "suricata-cleanup-verification.json": "82469fe1576934f88ff393636402b8483f2ef538506f97c48938c7c2f524f7f2",
+      "final-native-state.json": "ce0e6211e189f7a255c40e2e22a6692d3a39c7e049cc7904997064640b540dc4",
+      "pfsense-logout.json": "0391230fe0e1cb45a0b533ab3766dc046b552785b291f582d1db270ba3de1367"
+    }
+  }
+}

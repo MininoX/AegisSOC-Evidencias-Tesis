@@ -13,6 +13,10 @@ python3 reproducir.py
 
 El primer comando comprueba los archivos y los manifiestos internos de los paquetes. El segundo reproduce las métricas y ejecuta los tres verificadores originales sobre las capturas públicas seleccionadas. No instala servicios ni interviene equipos. Requiere Python 3.10+ y la zona IANA America/Santiago disponible en el sistema.
 
+## Evidencias citadas, archivo por archivo
+
+[Índice de archivos citados y enlaces directos](./EVIDENCIAS_CITADAS.md). Incluye los JSON, SQL, código, informes, PDF y registros históricos individualmente, además de los paquetes completos.
+
 ## Versiones completas
 
 | Versión | Código fuente e instaladores | Paquete compilado original | Commit de la aplicación |

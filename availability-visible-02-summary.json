@@ -1,0 +1,682 @@
+{
+  "tipo": "extracto editorial de resultados",
+  "origen_sha256": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+  "datos": {
+    "kind": "Ten real VM power cycles with Checkmk/VMware source capture and Chromium rendering",
+    "completed_cycles": 10,
+    "unique_primary_events": 30,
+    "primary_expected_links": 30,
+    "primary_links_verified": 30,
+    "additional_links_for_review_by_rule": {
+      "CHECKMK_SECURITY_DOWNTIME": 29,
+      "WAZUH_SURICATA_SAME_ASSET": 5
+    },
+    "per_rule_source_to_visible": {
+      "VMWARE_VM_POWERED_OFF": {
+        "samples": 10,
+        "median_seconds_bounds": [
+          0.6670970916748047,
+          0.9536606073379517
+        ],
+        "minimum_seconds_bounds": [
+          0,
+          0.3734090328216553
+        ],
+        "maximum_seconds_bounds": [
+          0.9940171241760254,
+          1.5455858707427979
+        ],
+        "criterion_5_seconds": "met_within_measured_bounds"
+      },
+      "CHECKMK_SERVICE_CRITICAL": {
+        "samples": 10,
+        "median_seconds_bounds": [
+          3.493894577026367,
+          3.802754044532776
+        ],
+        "minimum_seconds_bounds": [
+          2.8675289154052734,
+          3.2207980155944824
+        ],
+        "maximum_seconds_bounds": [
+          5.663762092590332,
+          5.958523273468018
+        ],
+        "criterion_5_seconds": "met_within_measured_bounds"
+      },
+      "CHECKMK_HOST_DOWN": {
+        "samples": 10,
+        "median_seconds_bounds": [
+          3.9592721462249756,
+          4.43796706199646
+        ],
+        "minimum_seconds_bounds": [
+          2.9105050563812256,
+          3.381911039352417
+        ],
+        "maximum_seconds_bounds": [
+          4.85473108291626,
+          5.181807041168213
+        ],
+        "criterion_5_seconds": "met_within_measured_bounds"
+      }
+    },
+    "all_primary_rows_and_incidents": {
+      "samples": 10,
+      "median_seconds_bounds": [
+        4.5937888622283936,
+        5.021955370903015
+      ],
+      "minimum_seconds_bounds": [
+        3.3644049167633057,
+        3.835810899734497
+      ],
+      "maximum_seconds_bounds": [
+        6.165761709213257,
+        6.460522890090942
+      ],
+      "criterion_5_seconds": "indeterminate_with_physical_origin_uncertainty"
+    },
+    "browser_evidence_sha256": "fc1d2dc19bf03823094afff1d6c6d7761e085530393aaa75c9190091405cf74f",
+    "trials": [
+      {
+        "trial": 1,
+        "metrics": [
+          {
+            "event_id": "d9ff6f4b-e1e6-4aa3-b38e-727ff6afca25",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794160774.383,
+            "correlated_visible_browser_epoch": 1794160774.383,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794160773.8805,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.8385288715362549,
+              1.5455858707427979
+            ]
+          },
+          {
+            "event_id": "183dac0c-e238-4b57-9b10-056ebea4b416",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794160776.412,
+            "correlated_visible_browser_epoch": 1794160776.412,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794160776.9141,
+            "physical_off_to_event_visible_seconds_bounds": [
+              2.8675289154052734,
+              3.5745859146118164
+            ]
+          },
+          {
+            "event_id": "e086fc45-e526-443d-8734-7d09c2e10ebd",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794160777.3933,
+            "correlated_visible_browser_epoch": 1794160777.3933,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794160777.8913999,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.8488290309906006,
+              4.5558860301971436
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          4.346928834915161,
+          5.053985834121704
+        ],
+        "recovery_verified_utc": "2026-11-08T18:00:02.868665+00:00",
+        "snapshot_sha256": "13d1e19a90be749d8cfa972ff83950e40c4650d54cf529399e01d3dc44c7bc00",
+        "additional_links_for_review": 2,
+        "native_source_refinement": {
+          "event_key": "128191",
+          "created_time": "2026-11-08T17:59:33.322Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            4.566006422042847,
+            4.584467649459839
+          ]
+        }
+      },
+      {
+        "trial": 2,
+        "metrics": [
+          {
+            "event_id": "ed58b134-1a68-4407-909c-c2090412983b",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794160808.3772,
+            "correlated_visible_browser_epoch": 1794160809.3845,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794160808.8485,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.25885677337646484,
+              0.5982098579406738
+            ]
+          },
+          {
+            "event_id": "2bcd3b68-eeb2-4e7b-94ef-22dc15d3fe81",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794160811.4106002,
+            "correlated_visible_browser_epoch": 1794160811.4106002,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794160811.8752,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.292257070541382,
+              3.631610155105591
+            ]
+          },
+          {
+            "event_id": "fdd0181a-1f8a-463a-a9f8-2218c7ae5430",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794160812.4083002,
+            "correlated_visible_browser_epoch": 1794160812.4083002,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794160812.9167998,
+            "physical_off_to_event_visible_seconds_bounds": [
+              4.289957046508789,
+              4.629310131072998
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          4.79845666885376,
+          5.137809753417969
+        ],
+        "recovery_verified_utc": "2026-11-08T18:00:37.487726+00:00",
+        "snapshot_sha256": "aa783b65cd01b7d5bff7a43952b6d96136a2f7ef921ad3b37b311a5935d637b7",
+        "additional_links_for_review": 5,
+        "native_source_refinement": {
+          "event_key": "128233",
+          "created_time": "2026-11-08T18:00:07.942Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            4.97140645980835,
+            4.989867687225342
+          ]
+        }
+      },
+      {
+        "trial": 3,
+        "metrics": [
+          {
+            "event_id": "8aa5f84c-0f38-427b-a5c8-68dbad075320",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794160844.3817,
+            "correlated_visible_browser_epoch": 1794160844.3817,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794160844.8735,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.6385619640350342,
+              0.9333231449127197
+            ]
+          },
+          {
+            "event_id": "f1ff07c1-d10f-4a27-80ea-5249bd750474",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794160846.9584002,
+            "correlated_visible_browser_epoch": 1794160847.407,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794160847.8645,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.2152621746063232,
+              3.510023355484009
+            ]
+          },
+          {
+            "event_id": "b1220ae3-d5e7-4b1e-af48-af62a702359a",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794160849.4069002,
+            "correlated_visible_browser_epoch": 1794160849.4069002,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794160849.9088998,
+            "physical_off_to_event_visible_seconds_bounds": [
+              5.663762092590332,
+              5.958523273468018
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          6.165761709213257,
+          6.460522890090942
+        ],
+        "recovery_verified_utc": "2026-11-08T18:01:12.635106+00:00",
+        "snapshot_sha256": "f21708ad731ee954a2d077be157e8e542a63df1425254c7374c6be30c2c8f34f",
+        "additional_links_for_review": 2,
+        "native_source_refinement": {
+          "event_key": "128279",
+          "created_time": "2026-11-08T18:00:43.591999Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            6.313507318496704,
+            6.331968545913696
+          ]
+        }
+      },
+      {
+        "trial": 4,
+        "metrics": [
+          {
+            "event_id": "657266e0-647e-4a1f-803a-59a059ef26f0",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794160877.4071002,
+            "correlated_visible_browser_epoch": 1794160878.3922,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794160877.8752997,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.15565109252929688,
+              0.4975252151489258
+            ]
+          },
+          {
+            "event_id": "029703c5-0a1c-46cc-b411-82a8f74fdf1c",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794160881.4133,
+            "correlated_visible_browser_epoch": 1794160881.4133,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794160881.8995,
+            "physical_off_to_event_visible_seconds_bounds": [
+              4.161850929260254,
+              4.503725051879883
+            ]
+          },
+          {
+            "event_id": "4a037f52-4814-49f7-8f6e-94e6b81eb94e",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794160881.4133,
+            "correlated_visible_browser_epoch": 1794160881.4133,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794160881.8995,
+            "physical_off_to_event_visible_seconds_bounds": [
+              4.161850929260254,
+              4.503725051879883
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          4.648050785064697,
+          4.989924907684326
+        ],
+        "recovery_verified_utc": "2026-11-08T18:01:45.850160+00:00",
+        "snapshot_sha256": "66c2eb076a154b61e4cf161627815c16e68d5e88a81b57b5c077d17fb183ff3b",
+        "additional_links_for_review": 7,
+        "native_source_refinement": {
+          "event_key": "128320",
+          "created_time": "2026-11-08T18:01:17.047999Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            4.848107576370239,
+            4.8665688037872314
+          ]
+        }
+      },
+      {
+        "trial": 5,
+        "metrics": [
+          {
+            "event_id": "2ee7c419-cd84-41e4-b070-36f39c82d605",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794160912.4971,
+            "correlated_visible_browser_epoch": 1794160912.4971,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794160912.8876,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.9940171241760254,
+              1.3256981372833252
+            ]
+          },
+          {
+            "event_id": "9666c3ed-727c-4818-aa0f-ba3e377aa701",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794160914.3922,
+            "correlated_visible_browser_epoch": 1794160914.3922,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794160914.8765998,
+            "physical_off_to_event_visible_seconds_bounds": [
+              2.8891170024871826,
+              3.2207980155944824
+            ]
+          },
+          {
+            "event_id": "77cad5de-0f40-4c57-bcc3-b44aeaa3c08d",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794160915.3823001,
+            "correlated_visible_browser_epoch": 1794160915.3823001,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794160915.8805,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.8792171478271484,
+              4.210898160934448
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          4.377417087554932,
+          4.7090981006622314
+        ],
+        "recovery_verified_utc": "2026-11-08T18:02:20.952808+00:00",
+        "snapshot_sha256": "fb34ee00689b729beb82c3c582c3519586a32d7cd0c7cb77d67adda76e4bfe4a",
+        "additional_links_for_review": 2,
+        "native_source_refinement": {
+          "event_key": "128365",
+          "created_time": "2026-11-08T18:01:51.334Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            4.543106555938721,
+            4.561567783355713
+          ]
+        }
+      },
+      {
+        "trial": 6,
+        "metrics": [
+          {
+            "event_id": "cf170104-2178-400b-9b1a-4e394adc6d10",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794160947.4063,
+            "correlated_visible_browser_epoch": 1794160948.4032,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794160947.8614,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0,
+              0.3855111598968506
+            ]
+          },
+          {
+            "event_id": "a2acbe58-af9c-4fc8-8e1e-1836f2a8dc51",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794160950.4027,
+            "correlated_visible_browser_epoch": 1794160950.4027,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794160950.8565998,
+            "physical_off_to_event_visible_seconds_bounds": [
+              2.9105050563812256,
+              3.381911039352417
+            ]
+          },
+          {
+            "event_id": "7c7c7f4f-a999-4d65-9599-5472aaa06d4b",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794160950.4027,
+            "correlated_visible_browser_epoch": 1794160950.4027,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794160950.8565998,
+            "physical_off_to_event_visible_seconds_bounds": [
+              2.9105050563812256,
+              3.381911039352417
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          3.3644049167633057,
+          3.835810899734497
+        ],
+        "recovery_verified_utc": "2026-11-08T18:02:55.046871+00:00",
+        "snapshot_sha256": "50b5a2e28620f82a4f47e008dd1c931fc42205222c99b60f689c3379f9993980",
+        "additional_links_for_review": 2,
+        "native_source_refinement": {
+          "event_key": "128410",
+          "created_time": "2026-11-08T18:02:27.225Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            3.628206491470337,
+            3.646667718887329
+          ]
+        }
+      },
+      {
+        "trial": 7,
+        "metrics": [
+          {
+            "event_id": "fe113bd4-1150-46bb-96b2-d19853bdd9d8",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794160980.4016001,
+            "correlated_visible_browser_epoch": 1794160981.4016001,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794160980.8521,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.6956322193145752,
+              0.9739980697631836
+            ]
+          },
+          {
+            "event_id": "8e30e34d-ce22-438f-9eab-c4b203497c47",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794160983.4015,
+            "correlated_visible_browser_epoch": 1794160983.4015,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794160983.8857,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.6955320835113525,
+              3.973897933959961
+            ]
+          },
+          {
+            "event_id": "0884348f-f177-4a6a-99c4-c82310df6361",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794160984.4036999,
+            "correlated_visible_browser_epoch": 1794160984.4036999,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794160984.8697,
+            "physical_off_to_event_visible_seconds_bounds": [
+              4.697731971740723,
+              4.976097822189331
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          5.163732051849365,
+          5.442097902297974
+        ],
+        "recovery_verified_utc": "2026-11-08T18:03:29.777692+00:00",
+        "snapshot_sha256": "902591faec0b4f8d66b4a3676dc0e2d75e6760c907c91fda902ebc7dc8fab4c1",
+        "additional_links_for_review": 5,
+        "native_source_refinement": {
+          "event_key": "128449",
+          "created_time": "2026-11-08T18:02:59.545Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            5.321306467056274,
+            5.339767694473267
+          ]
+        }
+      },
+      {
+        "trial": 8,
+        "metrics": [
+          {
+            "event_id": "103930b0-fbd0-47ac-8340-02a64027ce79",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794161016.4028,
+            "correlated_visible_browser_epoch": 1794161017.4011002,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794161016.8697,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.860889196395874,
+              1.2078351974487305
+            ]
+          },
+          {
+            "event_id": "0037caec-8cd0-4d05-999d-5d6c1895e1ff",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794161019.4029002,
+            "correlated_visible_browser_epoch": 1794161019.4029002,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794161019.8667,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.8609893321990967,
+              4.207935333251953
+            ]
+          },
+          {
+            "event_id": "2f04868b-8606-4079-8d87-efa679979975",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794161019.4029002,
+            "correlated_visible_browser_epoch": 1794161019.4029002,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794161019.8667,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.8609893321990967,
+              4.207935333251953
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          4.324789047241211,
+          4.671735048294067
+        ],
+        "recovery_verified_utc": "2026-11-08T18:04:03.855867+00:00",
+        "snapshot_sha256": "c15e540c4838091c8c97f8cbcb3457a6b2861b3ab654d52722acd97ebf6d9812",
+        "additional_links_for_review": 2,
+        "native_source_refinement": {
+          "event_key": "128492",
+          "created_time": "2026-11-08T18:03:35.368Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            4.495306491851807,
+            4.513767719268799
+          ]
+        }
+      },
+      {
+        "trial": 9,
+        "metrics": [
+          {
+            "event_id": "990cbe38-f3ea-4685-8705-97288afd9fc9",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794161050.3998,
+            "correlated_visible_browser_epoch": 1794161051.3992,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794161050.8485,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.0405271053314209,
+              0.3734090328216553
+            ]
+          },
+          {
+            "event_id": "bff48dca-9521-4b20-9906-cda7e472211a",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794161053.4321,
+            "correlated_visible_browser_epoch": 1794161053.4321,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794161053.8818998,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.072827100753784,
+              3.4057090282440186
+            ]
+          },
+          {
+            "event_id": "5a35f71c-2e42-49e2-a820-20d48483094e",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794161054.3986,
+            "correlated_visible_browser_epoch": 1794161054.3986,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794161054.8988,
+            "physical_off_to_event_visible_seconds_bounds": [
+              4.039327144622803,
+              4.372209072113037
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          4.53952693939209,
+          4.872408866882324
+        ],
+        "recovery_verified_utc": "2026-11-08T18:04:40.467581+00:00",
+        "snapshot_sha256": "daf39e460b16e381c363984440a10e62fdd6e3351ff69cedabddead93cb4645f",
+        "additional_links_for_review": 2,
+        "native_source_refinement": {
+          "event_key": "128536",
+          "created_time": "2026-11-08T18:04:10.159Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            4.736406564712524,
+            4.754867792129517
+          ]
+        }
+      },
+      {
+        "trial": 10,
+        "metrics": [
+          {
+            "event_id": "c918ef58-22c5-43ca-b123-fac7b8121e6a",
+            "rule_key": "VMWARE_VM_POWERED_OFF",
+            "event_visible_browser_epoch": 1794161086.3976002,
+            "correlated_visible_browser_epoch": 1794161087.3986,
+            "incident_id": "55e31d4b-9cb6-4e78-ba19-b34de8ee3357",
+            "incident_visible_browser_epoch": 1794161086.8844,
+            "physical_off_to_event_visible_seconds_bounds": [
+              0.8548312187194824,
+              1.1819071769714355
+            ]
+          },
+          {
+            "event_id": "609098f1-22b4-4c33-8317-1b3b4edfcc63",
+            "rule_key": "CHECKMK_SERVICE_CRITICAL",
+            "event_visible_browser_epoch": 1794161089.3975,
+            "correlated_visible_browser_epoch": 1794161089.3975,
+            "incident_id": "5c916fbd-49dc-4a73-8be6-4328288b61c6",
+            "incident_visible_browser_epoch": 1794161089.914,
+            "physical_off_to_event_visible_seconds_bounds": [
+              3.8547310829162598,
+              4.181807041168213
+            ]
+          },
+          {
+            "event_id": "a254a7dc-b1f6-472c-943f-286a4cd9ea81",
+            "rule_key": "CHECKMK_HOST_DOWN",
+            "event_visible_browser_epoch": 1794161090.3975,
+            "correlated_visible_browser_epoch": 1794161090.3975,
+            "incident_id": "cb423801-b1ed-4e7f-a139-7c34ead15b31",
+            "incident_visible_browser_epoch": 1794161090.8805,
+            "physical_off_to_event_visible_seconds_bounds": [
+              4.85473108291626,
+              5.181807041168213
+            ]
+          }
+        ],
+        "all_primary_rows_and_incidents_seconds_bounds": [
+          5.337731122970581,
+          5.664807081222534
+        ],
+        "recovery_verified_utc": "2026-11-08T18:05:14.617393+00:00",
+        "snapshot_sha256": "d7fe4d60f7303e59a73bf4370efcf18be0a274546880400c4b8d9fdc219be52a",
+        "additional_links_for_review": 5,
+        "native_source_refinement": {
+          "event_key": "128581",
+          "created_time": "2026-11-08T18:04:45.365Z",
+          "native_event_to_all_rendered_seconds_bounds": [
+            5.512106657028198,
+            5.53056788444519
+          ]
+        }
+      }
+    ],
+    "limitations": [
+      "External controller and browser share one host clock; physical power-off is bounded by request start and the first OFF confirmation, not an exact guest power-loss timestamp.",
+      "Headless Chrome viewport rendering after two animation frames is measured; human perception/SUS is separate.",
+      "Only three prespecified primary availability signals are scored here. Existing security context, boot events and additional links remain preserved for review; overall precision is not inferred from these 30 primary links.",
+      "Source snapshots, independent ICMP loss, restored ON/UP/PING OK and a separate restore watchdog are verified in every cycle.",
+      "Results use the adjusted 1 s Checkmk PING and acquisition/UI settings; original slow availability results remain valid for their original configuration.",
+      "This is one reserved VM, not a segment interruption or a workload-capacity benchmark."
+    ],
+    "native_source_refinement": {
+      "method": "Post-hoc independent native VmPoweredOffEvent timestamps, uniquely matched inside all ten original command intervals. Original physical interval results are retained.",
+      "native_events": 20,
+      "source_xml_sha256": "a0e0360fd904e5cff8448bc5b1edc4396e6bbafe861fc5234b476eadbe021b9f",
+      "vcenter_minus_observer_seconds_bounds": [
+        -0.003393411636352539,
+        0.015067815780639648
+      ],
+      "all_primary_rows_and_incidents": {
+        "samples": 10,
+        "median_seconds_bounds": [
+          4.792257070541382,
+          4.810718297958374
+        ],
+        "minimum_seconds_bounds": [
+          3.628206491470337,
+          3.646667718887329
+        ],
+        "maximum_seconds_bounds": [
+          6.313507318496704,
+          6.331968545913696
+        ],
+        "criterion_5_seconds": "met_within_measured_bounds"
+      },
+      "limitations": [
+        "This is a post-hoc independent source-time refinement; the original power-request physical bounds remain reported.",
+        "Server clock stability across the recorded ten cycles is assumed, not proven by an earlier vCenter calibration.",
+        "A native event creation time need not equal the exact instant of physical power loss."
+      ]
+    }
+  }
+}

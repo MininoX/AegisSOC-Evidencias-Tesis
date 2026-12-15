@@ -1,0 +1,266 @@
+PASS Unauthenticated requests denied
+PASS Administrator login
+PASS Viewer login
+PASS Site options require authentication
+PASS Site options require administrator role
+PASS Incident and user forms can load site options without configured sites
+PASS Initial incident tab loads with status counts
+PASS User and role list loads with the current schema
+PASS Audit user filter is exact
+PASS Unknown audit actor returns an empty list
+PASS Audit filter options include recorded users
+PASS Audit user options restricted to administrators
+PASS csv audit export respects selected user
+PASS json audit export respects selected user
+PASS Audit JSON contains only selected user
+PASS pdf audit export respects selected user
+PASS Viewer cannot read user administration
+PASS Viewer cannot export audit PDF
+PASS Viewer cannot create assets
+PASS Missing CSRF header rejected
+PASS Search reaches records beyond 24 hours and the first 200
+PASS Pagination reports complete count
+PASS Source filter applied in database
+PASS Search wildcard escaped
+PASS Column ordering accepts field names safely
+PASS Invalid ordering cannot inject SQL
+PASS Offsetless dates rejected
+PASS Reverse export period rejected
+PASS Create asset
+PASS Update asset transaction commits
+PASS Read asset after update
+PASS Audit connection capture does not block action
+PASS Audit captures connection and NAT report provenance: 192.168.1.24
+PASS Audit connection capture does not block action
+PASS Audit captures connection and NAT report provenance: 8.8.4.4
+PASS Audit connection capture does not block action
+PASS Audit captures connection and NAT report provenance: ::ffff:192.168.1.24
+PASS Audit connection capture does not block action
+PASS Audit captures connection and NAT report provenance: fd00::24
+PASS Audit connection capture does not block action
+PASS Audit captures connection and NAT report provenance: 192.168.1.24
+PASS Legacy audit API includes connection addresses
+PASS Invalid address returns useful validation
+PASS Assets show a clean IP without unused criticality
+PASS Legacy asset severity filter cannot hide inventory
+PASS Asset period actually filters last observation
+PASS Suricata filter separates alerts from firewall traffic
+PASS CSV respects network category filter
+PASS JSON respects network category filter
+PASS PDF respects network category filter
+PASS Rule JSONB insert succeeds
+PASS Rule condition update succeeds
+PASS Rule condition round trip matches saved value
+PASS Rule simulation finds matches without creating incidents
+PASS Unsupported condition cannot silently save
+PASS Create evidence
+PASS Combined indexed filters retain exact total and newest matching evidence
+PASS Asset filter excludes unrelated source evidence
+PASS Event details include original evidence
+PASS Array source predicate retains the active case linked to Wazuh evidence
+PASS Array source and exact asset predicates retain discovered inventory
+PASS Incident workflow update
+PASS Administrative edit does not alter evidence time
+PASS Case comments saved
+PASS Case timeline includes comments
+PASS Closing retains case
+PASS CSV uses exact same filtered evidence
+PASS CSV formula is treated as text
+PASS JSON uses exact same filtered evidence
+PASS JSON preserves faithful data and metadata
+PASS PDF uses exact same filtered evidence
+PASS PDF contains a valid PDF signature
+PASS Multi-page PDF export renders larger result sets
+PASS Legacy report route shares date filters
+PASS Effective settings catalogue marks host-managed values
+PASS Unsupported settings cannot pretend to configure services
+PASS AI work queued
+PASS Persistent AI work completes with test provider
+PASS Analyst review recorded
+PASS AI name generated from evidence
+PASS AI name is searchable
+PASS Invalid analysis name rejected 
+PASS Invalid analysis name rejected  
+PASS Invalid analysis name rejected xxxxxxxxxxxx
+PASS Invalid analysis name rejected 42
+PASS Viewer cannot rename analysis
+PASS Renaming missing analysis returns 404
+PASS Administrator can rename analysis
+PASS Renamed analysis is searchable
+PASS Trimmed name persists in details
+PASS Individual download requires authentication
+PASS Individual audit download enforces admin role
+PASS UUID report route rejects numeric audit identifiers safely
+PASS Missing individual report returns 404
+PASS Individual report validates timezone
+PASS Viewer cannot download individual AI reports
+PASS Administrator can download individual AI report
+PASS Individual report download audited
+PASS Branded PDF renders ai
+PASS Branded PDF renders incidents
+PASS Branded PDF renders assets
+PASS Branded PDF renders audit
+PASS Branded PDF renders rules
+PASS Branded PDF renders integrations
+PASS Branded PDF renders users
+PASS Custom AI name survives asynchronous generation
+PASS Generation rejects overlong name before queueing
+PASS Legacy blank name backfilled from evidence
+PASS Title migration preserves existing custom names
+PASS Expired AI work lease recovers after API restart
+PASS Recovered job reuses analysis without duplicate output
+PASS Audit failure returns error
+PASS Audit failure rolls back data mutation
+PASS Last administrator cannot be disabled
+PASS Logout succeeds
+PASS Copied session cookie invalid after logout
+PASS Logged-out browser cannot restore session
+PASS correlation creates one case
+PASS same evidence does not duplicate case
+PASS reevaluation does not change evidence time
+PASS closed case does not reopen on consumed evidence
+PASS new evidence may create a new case after closure
+PASS new case links fresh evidence without copying consumed events
+PASS firewall traffic cannot impersonate an IDS alert in cross-source correlation
+PASS future-dated evidence cannot trigger a current incident
+PASS different assets cannot trigger a same-asset incident
+PASS expired evidence stays outside the configured window
+PASS only actual current security signals contribute to the combined incident
+PASS availability and firewall traffic do not fabricate a security incident
+PASS availability correlation uses canonical asset identity across source aliases
+PASS security after recovery cannot be attached to an old outage, even across Checkmk aliases
+PASS late-delivered security during the outage still correlates after recovery
+PASS recovery of a different service cannot end a host outage
+PASS security after a service leaves critical state cannot reuse the critical interval
+PASS the configured security lookback is independent of the outer event window
+PASS correlation evaluates evidence beyond previous 5000-event limit
+PASS retention removes expired unrelated events
+PASS retention preserves case and AI evidence
+PASS Correlation regression suite
+PASS Default export is capped at 5,000
+PASS Report interval 1–100 returns exactly those 100 rows
+PASS JSON and headers confirm requested interval
+PASS A manual range may start beyond 5,000 and include 5,000 rows
+PASS csv respects a noninitial interval
+PASS pdf respects a noninitial interval
+PASS Range endpoint never falls back to the default export
+PASS Invalid manual range rejected: recordFrom=1
+PASS Invalid manual range rejected: recordFrom=0&recordTo=1
+PASS Invalid manual range rejected: recordFrom=5&recordTo=4
+PASS Invalid manual range rejected: recordFrom=1.5&recordTo=2
+PASS Invalid manual range rejected: recordFrom=10005&recordTo=10006
+PASS Invalid manual range rejected: recordFrom=1&recordTo=5001
+PASS Legacy export cannot bypass the maximum interval
+PASS Backup restores schema and evidence in isolated database
+PASS Viewer can start a fresh session
+PASS Viewer cannot change session policy
+PASS Invalid session timeout rejected -1
+PASS Invalid session timeout rejected 1.5
+PASS Invalid session timeout rejected 'never'
+PASS Invalid session timeout rejected 31536001
+PASS Invalid session timeout rejected None
+PASS Session policy requires CSRF protection
+PASS Administrator can save timeout in seconds
+PASS Session policy persists in PostgreSQL
+PASS Policy change is audited
+PASS Expired session denied by server
+PASS No-expiration policy can be enabled
+PASS Disabling expiry cannot restore an expired session
+PASS No-expiration login returns no deadline
+PASS No-expiration session remains valid after long inactivity
+PASS Finite expiry can be restored without restart
+PASS New timeout applies to existing sessions
+PASS One-second timeout is supported
+PASS Short session starts successfully
+PASS Session expires after actual elapsed seconds without activity
+PASS Administrator can sign in after expiry
+PASS Restore default session policy
+PASS Administrator can assign the fixed operator role
+PASS Operator login in legacy single-scope installation
+PASS Operator cannot read administration or configuration
+PASS Operator cannot administer assets
+PASS Operator cannot modify AI analysis
+PASS Operator audit shows only own activity
+PASS Viewer session before activating site scope
+PASS Unassigned sessions fail closed when sites exist
+PASS Administrator assigns operator to a site
+PASS Administrator assigns viewer to another organization and site
+PASS Site options include both organizations
+PASS Sessions carry the assigned site
+PASS Administrator can assign an existing asset to a site
+PASS Inventory obeys site on both list APIs and pooled connections
+PASS Cross-site asset IDs are hidden
+PASS Seed event QA inicio
+PASS Seed event QA cierre
+PASS Seed event QA día siguiente
+PASS Seed event QA otro sitio
+PASS Events are scoped, including legacy list
+PASS Raw evidence inherits event scope
+PASS Dashboard metrics use site scope
+PASS Report asset choices respect source and site
+PASS Inventory report options use source provenance
+PASS Operator cannot triage foreign evidence
+PASS Viewer cannot triage even within own site
+PASS Operator can acknowledge and classify
+PASS Analyst decision preserves original severity
+PASS Operator creates a routine case in own site even with a foreign site in payload
+PASS Operator updates and assigns a routine case
+PASS Incident status counts respect filters and site
+PASS Tab counts ignore only the current status
+PASS Incident details are hidden across sites
+PASS Operator can comment
+PASS Mixed evidence request rejected atomically
+PASS Rejected evidence did not partially persist
+PASS Evidence attachment is idempotent
+PASS No evidence deletion route
+PASS Operator cannot close or downgrade a critical case
+PASS Operator can close routine case
+PASS Mixed-site case remains visible only to administrator
+PASS Individual export cannot bypass site scope
+PASS Viewer cannot generate reports
+PASS Calendar preview includes both edges of the 23-hour Santiago day
+PASS csv export uses identical calendar and site bounds
+PASS json export uses identical calendar and site bounds
+PASS pdf export uses identical calendar and site bounds
+PASS Reversed calendar range rejected
+PASS Invalid calendar date rejected
+PASS Operator exports own site audit only
+PASS Audit details enforce actor and site by numeric ID
+PASS Operator cannot enumerate other audit actors
+PASS Audit user filter cannot escape operator scope
+PASS Viewer cannot generate AI analyses
+PASS Operator cannot analyze another site event
+PASS Mixed-site AI request rejected before queueing
+PASS Operator cannot analyze mixed-site incident
+PASS Operator cannot read administrator AI job
+PASS Operator can queue an AI analysis within own site
+PASS Operator analysis completes through scoped worker
+PASS Operator analysis uses selected site evidence
+PASS Another site cannot read operator analysis
+PASS Event detail includes the latest authorized single-event analysis
+PASS Event without direct analysis has no preview
+PASS Viewer cannot poll AI jobs
+PASS Operator can analyze a visible incident
+PASS Operator incident analysis completes
+PASS Incident detail includes the latest authorized analysis
+PASS Incident analysis does not replace the event preview
+PASS Analyzed events include only authorized events with a direct analysis
+PASS Analyzed event view preserves pagination
+PASS Analyzed event view respects the reader site
+PASS Analyzed incidents preserve search and count analyzed cases regardless of lifecycle state
+PASS Incident export respects the Analyzed tab
+PASS First analysis starts inference
+PASS AI queue lists own jobs with names in creation order
+PASS AI queue and cancel enforce account permissions
+PASS Queued cancellation is idempotent
+PASS Running analysis can be cancelled
+PASS Cancelling inference releases the worker to process the next job
+PASS Cancelled jobs persist without an analysis result
+PASS Completed analysis cannot be cancelled
+PASS Cancellations are audited once
+PASS Operator cannot change own scope
+PASS Operator analysis reaches inference before scope change
+PASS Scope changes revoke existing sessions
+PASS Scope change during inference prevents saving an analysis
+PASS Site change hides old AI job even after a new login
+ALL PASS: 244 integration checks

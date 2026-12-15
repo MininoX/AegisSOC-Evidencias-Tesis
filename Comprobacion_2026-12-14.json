@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-14",
+  "kind": "verificacion documental y recálculo local; no nueva ejecución de aplicación",
+  "manifest_checks": [
+    {
+      "file": "Evidencia/scenarios-2026-11-08.json",
+      "expected": "75282b85004f212fedf4b72ef21af29015fc434d2d7e2665110c9ccfa875d10b",
+      "actual": "75282b85004f212fedf4b72ef21af29015fc434d2d7e2665110c9ccfa875d10b",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/connectivity-series-01-summary.json",
+      "expected": "be30267a03951c17fec66d79f340641dad150615903d3adffe47950da1171b62",
+      "actual": "be30267a03951c17fec66d79f340641dad150615903d3adffe47950da1171b62",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/availability-series-01-summary.json",
+      "expected": "4c1f1b0f3542b535375d688fdf3b4851019abd6424761d8cf177399d2e0fc1d6",
+      "actual": "4c1f1b0f3542b535375d688fdf3b4851019abd6424761d8cf177399d2e0fc1d6",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/availability-visible-02-summary.json",
+      "expected": "943060e9f2ac5d136e2e904b73999ee78dfef8bc4f038cadc35f44d27cd33c95",
+      "actual": "943060e9f2ac5d136e2e904b73999ee78dfef8bc4f038cadc35f44d27cd33c95",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/security-visible-01-summary.json",
+      "expected": "71387ed415535913f0ae176bd8feeab38e1c711da9ff0cc71289514cfdabf018",
+      "actual": "71387ed415535913f0ae176bd8feeab38e1c711da9ff0cc71289514cfdabf018",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/security-visible-02-summary.json",
+      "expected": "7918ac7f3f60ac80a2a62a6827ed03fbabcb16e4adec229e828368d18350d389",
+      "actual": "7918ac7f3f60ac80a2a62a6827ed03fbabcb16e4adec229e828368d18350d389",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/usability.template.json",
+      "expected": "e8cb0d5bf6ef03e9e82fa749fca95475266ba1b7885b23a75297f36a9af9f733",
+      "actual": "e8cb0d5bf6ef03e9e82fa749fca95475266ba1b7885b23a75297f36a9af9f733",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/security-series-01-summary.json",
+      "expected": "8b9817a702bcdfb1f991a8ca25a9fc024128b48d41b540e102f703a20221872b",
+      "actual": "8b9817a702bcdfb1f991a8ca25a9fc024128b48d41b540e102f703a20221872b",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/segment-egress-visible-summary.json",
+      "expected": "407e18282038ee2434fdef753af2ba54f05f87f3b2f2f93df35ed0f9ae1d3431",
+      "actual": "407e18282038ee2434fdef753af2ba54f05f87f3b2f2f93df35ed0f9ae1d3431",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/segment-full-cut-eligibility.json",
+      "expected": "7712c2f01c969df87686b49f5f063b31ee1cc1ac8e38f8ab93b6e085376a5fa7",
+      "actual": "7712c2f01c969df87686b49f5f063b31ee1cc1ac8e38f8ab93b6e085376a5fa7",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/segment-egress-background-review.json",
+      "expected": "a6433777e3d159c93bb97cb25b79d2e347751fd62bbb5b57ce89f34e453bd9ef",
+      "actual": "a6433777e3d159c93bb97cb25b79d2e347751fd62bbb5b57ce89f34e453bd9ef",
+      "ok": true
+    },
+    {
+      "file": "Evidencia/segment-egress-cleanup.json",
+      "expected": "26f6f67c7c172229900fb750d050e12a753a15e9cc3bf3b376a77b9ef8d32625",
+      "actual": "26f6f67c7c172229900fb750d050e12a753a15e9cc3bf3b376a77b9ef8d32625",
+      "ok": true
+    }
+  ],
+  "latencies": [
+    {
+      "series": "seguridad",
+      "origin": "origen_fisico_primario",
+      "n": 10,
+      "median": [
+        4.602734088897705,
+        4.875061750411987
+      ],
+      "min": [
+        3.62363600730896,
+        3.895963668823242
+      ],
+      "max": [
+        5.630504131317139,
+        5.902831792831421
+      ]
+    },
+    {
+      "series": "disponibilidad",
+      "origin": "origen_fisico_primario",
+      "n": 10,
+      "median": [
+        4.5937888622283936,
+        5.021955370903015
+      ],
+      "min": [
+        3.3644049167633057,
+        3.835810899734497
+      ],
+      "max": [
+        6.165761709213257,
+        6.460522890090942
+      ]
+    },
+    {
+      "series": "disponibilidad",
+      "origin": "refinacion_nativa_posterior",
+      "n": 10,
+      "median": [
+        4.792257070541382,
+        4.810718297958374
+      ],
+      "min": [
+        3.628206491470337,
+        3.646667718887329
+      ],
+      "max": [
+        6.313507318496704,
+        6.331968545913696
+      ]
+    },
+    {
+      "series": "salida_controlada",
+      "origin": "origen_fisico_primario",
+      "n": 10,
+      "median": [
+        4.260310888290405,
+        5.276395082473755
+      ],
+      "min": [
+        3.160212516784668,
+        4.176016092300415
+      ],
+      "max": [
+        4.884040355682373,
+        5.899600982666016
+      ]
+    },
+    {
+      "series": "salida_controlada",
+      "origin": "crit_nativo_secundario",
+      "n": 10,
+      "median": [
+        3.5297484397888184,
+        4.794994115829468
+      ],
+      "min": [
+        2.541398525238037,
+        3.8066442012786865
+      ],
+      "max": [
+        3.57209849357605,
+        4.837344169616699
+      ]
+    }
+  ],
+  "sus": {
+    "rows": [
+      [
+        5,
+        1,
+        5,
+        1,
+        5,
+        1,
+        4,
+        1,
+        5,
+        3
+      ],
+      [
+        5,
+        1,
+        5,
+        1,
+        4,
+        1,
+        4,
+        1,
+        5,
+        1
+      ],
+      [
+        5,
+        1,
+        5,
+        4,
+        5,
+        1,
+        4,
+        2,
+        5,
+        3
+      ],
+      [
+        5,
+        2,
+        4,
+        1,
+        4,
+        2,
+        4,
+        1,
+        4,
+        2
+      ],
+      [
+        5,
+        2,
+        5,
+        2,
+        5,
+        2,
+        4,
+        1,
+        5,
+        2
+      ],
+      [
+        5,
+        2,
+        4,
+        2,
+        5,
+        1,
+        4,
+        2,
+        5,
+        2
+      ]
+    ],
+    "scores": [
+      92.5,
+      95.0,
+      82.5,
+      82.5,
+      87.5,
+      85.0
+    ],
+    "n": 6,
+    "mean": 87.5,
+    "median": 86.25,
+    "sd": 5.244044240850758,
+    "min": 82.5,
+    "max": 95.0
+  },
+  "sus_original_forms": [
+    {
+      "participant": "P01",
+      "sha256": "734495ad39d0cae7be1aa6eac14ecbd249cf0470bffcdc4276523b5c84c4cf0e",
+      "items": 10
+    },
+    {
+      "participant": "P02",
+      "sha256": "c7f5b51f98e1bc3e2ce1335d8dc1ce6a91745e9d91fee5956de320322f834161",
+      "items": 10
+    },
+    {
+      "participant": "P03",
+      "sha256": "f786cfa16dd760db805c8c5443bae01ebb6c7dedf6aca4451ad90871f9ab7f78",
+      "items": 10
+    },
+    {
+      "participant": "P04",
+      "sha256": "108426e4b8c2cd348d67f416e2cdc374a62551a81a493ddb705e713e7a7c60d5",
+      "items": 10
+    },
+    {
+      "participant": "P05",
+      "sha256": "70f98350be054dc6fa18dda9958eb6fc2ada5454916bca0980b93d93f9bac29c",
+      "items": 10
+    },
+    {
+      "participant": "P06",
+      "sha256": "06552b91b0cc3e89a7fa26ae4855231295f35bc17c178e2d4decd05670016569",
+      "items": 10
+    }
+  ],
+  "original_checks": [
+    {
+      "file": "AegisSOC_App/docs/validation/scenarios-2026-11-08.json",
+      "expected": "c22ffab350d5059c59a5154b7738c7b8232ecd9dfee3acfe069634d7927da524",
+      "actual": "c22ffab350d5059c59a5154b7738c7b8232ecd9dfee3acfe069634d7927da524",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/connectivity-series-01-summary.json",
+      "expected": "c4acd845697b0fdff4a4cbdfc21a7e5eaf761e28da58e6a754339593b09a0759",
+      "actual": "c4acd845697b0fdff4a4cbdfc21a7e5eaf761e28da58e6a754339593b09a0759",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/availability-series-01-summary.json",
+      "expected": "cf01520bb96e24f79cc9e1fbf50ef42a51eef039113c8aba50a58f2b82cea183",
+      "actual": "cf01520bb96e24f79cc9e1fbf50ef42a51eef039113c8aba50a58f2b82cea183",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/availability-visible-02-summary.json",
+      "expected": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+      "actual": "e28cab87dc9614e1a957b89a1caa8a075e95062f2c82c79366c5d3953334822a",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/security-visible-01-summary.json",
+      "expected": "b99d36c0b03fc401aec53a3ab12d13ef813166d98b51e01ddb4e2a94889ef79a",
+      "actual": "b99d36c0b03fc401aec53a3ab12d13ef813166d98b51e01ddb4e2a94889ef79a",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/security-visible-02-summary.json",
+      "expected": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+      "actual": "aaac504206c2192aa59be64d97f97740869daeec447a8abb6f9e84bb83ab0dc7",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/usability.template.json",
+      "expected": "cb1776c3f1ce8bb6ff2854b3ce5271634c76d20cf0fa028934307c3aee4b7b97",
+      "actual": "cb1776c3f1ce8bb6ff2854b3ce5271634c76d20cf0fa028934307c3aee4b7b97",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/security-series-01-summary.json",
+      "expected": "d426030ce3ce9bb7a367a0defe3190622b9e65cc5520dc982985be75cea083db",
+      "actual": "d426030ce3ce9bb7a367a0defe3190622b9e65cc5520dc982985be75cea083db",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/segment-egress-visible-summary.json",
+      "expected": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+      "actual": "7736ee2198ee25f23be11f55825027b72bbe58b7e18fca4143caf7a1377b5e1a",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/segment-full-cut-eligibility.json",
+      "expected": "6ff1cb0908aeededea2d05c3c6180da71bd8a747040205fd99d176b143577493",
+      "actual": "6ff1cb0908aeededea2d05c3c6180da71bd8a747040205fd99d176b143577493",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/segment-egress-background-review.json",
+      "expected": "e16c8637ebbe0c26ced9264a83cb2da15ee9600fec3fb55ff28ac504f6af5a80",
+      "actual": "e16c8637ebbe0c26ced9264a83cb2da15ee9600fec3fb55ff28ac504f6af5a80",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/segment-egress-cleanup.json",
+      "expected": "948b7d3bc8d439c54c6c6f924ea1d8bbe755e0d154d5216cc48298e58d2bec09",
+      "actual": "948b7d3bc8d439c54c6c6f924ea1d8bbe755e0d154d5216cc48298e58d2bec09",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/OBJETIVOS_TESIS_2026-11-08.md",
+      "expected": "c36a89d261a261586183a6298241edcdc73f9137ef5241ed9c3c6818b9cbae3e",
+      "actual": "c36a89d261a261586183a6298241edcdc73f9137ef5241ed9c3c6818b9cbae3e",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/VISIBILIDAD_NAVEGADOR_2026-11-08.md",
+      "expected": "2f5339c1d051e4dc5492973846a3489648969e6642a7393818e762ec628b142e",
+      "actual": "2f5339c1d051e4dc5492973846a3489648969e6642a7393818e762ec628b142e",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/docs/validation/SERIE_DISPONIBILIDAD_2026-11-08.md",
+      "expected": "87c6ab87348a0a812db5977b81dd88bb939e156dac32004c44f241f4eeb404c6",
+      "actual": "87c6ab87348a0a812db5977b81dd88bb939e156dac32004c44f241f4eeb404c6",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/api/IntegrationWorker.cs",
+      "expected": "a83436593afeb85a341a6dff67490ccfcf6741e49410ddaf20636cbf08ae2f38",
+      "actual": "a83436593afeb85a341a6dff67490ccfcf6741e49410ddaf20636cbf08ae2f38",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/api/ConsoleEndpoints.cs",
+      "expected": "34a59fbbfa0d2446b2f4d6d3be5a4163fd03000c26fe9b75a4e9602385771253",
+      "actual": "34a59fbbfa0d2446b2f4d6d3be5a4163fd03000c26fe9b75a4e9602385771253",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/deployment/activate.sh",
+      "expected": "f3d93476fb232e8b67fdb3b06e8c1fb3e16e363a7504ff7d722fa21e64641820",
+      "actual": "f3d93476fb232e8b67fdb3b06e8c1fb3e16e363a7504ff7d722fa21e64641820",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/deployment/rollback.sh",
+      "expected": "ff99c2824e3e7ed209b06e4b739fe38e3e4d60b9ab584ce0fb41a7f637bc0871",
+      "actual": "ff99c2824e3e7ed209b06e4b739fe38e3e4d60b9ab584ce0fb41a7f637bc0871",
+      "ok": true
+    },
+    {
+      "file": "scripts/package-release.sh",
+      "expected": "1f055a54dad6d9b83bcb02eaae75a70aadd20bb3a8f6f3cf84684fa851b900c2",
+      "actual": "1f055a54dad6d9b83bcb02eaae75a70aadd20bb3a8f6f3cf84684fa851b900c2",
+      "ok": true
+    },
+    {
+      "file": "scripts/common.sh",
+      "expected": "09719617ed3faf99dfc961a240d96b86089d88e699d6da3805b7341c29f2bd74",
+      "actual": "09719617ed3faf99dfc961a240d96b86089d88e699d6da3805b7341c29f2bd74",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/install-api.sh",
+      "expected": "1f5ca4559d0fc5b75f2913926d00974564ece79833f4b27b30c1eee23e997fe8",
+      "actual": "1f5ca4559d0fc5b75f2913926d00974564ece79833f4b27b30c1eee23e997fe8",
+      "ok": true
+    },
+    {
+      "file": "AegisSOC_App/install-frontend.sh",
+      "expected": "9fc3d90751c8bcf934971c21e5bf45eb3ea34b294df051efcaaccd48047fc714",
+      "actual": "9fc3d90751c8bcf934971c21e5bf45eb3ea34b294df051efcaaccd48047fc714",
+      "ok": true
+    },
+    {
+      "file": "scripts/70-suricata-rsyslog.sh",
+      "expected": "bb31892f1f5e8878429f09f101b617e377e93215d8440e2c8143b13299126d88",
+      "actual": "bb31892f1f5e8878429f09f101b617e377e93215d8440e2c8143b13299126d88",
+      "ok": true
+    }
+  ]
+}

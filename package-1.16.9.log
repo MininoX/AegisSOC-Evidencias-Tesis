@@ -1,0 +1,29 @@
+  Determining projects to restore...
+  Restored /home/minino/.local/state/aegissoc/validation/2026-11-08/browser-latency/build-worktree/AegisSOC_App/api/AegisSoc.Api.csproj (in 2.82 sec).
+  AegisSoc.Api -> /home/minino/.local/state/aegissoc/validation/2026-11-08/browser-latency/build-worktree/AegisSOC_App/api/bin/Release/net10.0/AegisSoc.Api.dll
+  AegisSoc.Api -> /tmp/tmp.lnjDLhDeue/aegissoc-20261108T230717Z-72ff2afb4c38/api/
+
+added 413 packages in 4s
+
+> aegissoc-console@1.16.9 build
+> ng build --configuration production
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-U52IN2HG.js      | main          | 436.37 kB |               110.34 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+styles-LHEH7PQO.css   | styles        |  15.64 kB |                 3.84 kB
+
+                      | Initial total | 486.60 kB |               125.52 kB
+
+Application bundle generation complete. [3.522 seconds] - 2026-11-08T23:07:36.127Z
+
+Output location: /home/minino/.local/state/aegissoc/validation/2026-11-08/browser-latency/build-worktree/AegisSOC_App/frontend/dist/aegissoc-console
+
+
+> aegissoc-console@1.16.9 test:refresh
+> node tests/refresh-request.cjs
+
+PASS: 7 refresh checks
+PAQUETE: /home/minino/.local/state/aegissoc/releases/aegissoc-20261108T230717Z-72ff2afb4c38.tar.gz
