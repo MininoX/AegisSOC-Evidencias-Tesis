@@ -1,0 +1,13 @@
+**/node_modules/
+**/dist/
+**/bin/
+**/obj/
+**/.angular/
+**/.keys/
+.env
+.env.*
+app.env
+secrets/
+backups/
+*.dump
+**/__pycache__/
