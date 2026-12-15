@@ -1,0 +1,48 @@
+name: AegisSOC checks
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: disposable-ci-admin
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s
+          --health-timeout 5s --health-retries 12
+    env:
+      POSTGRES_HOST: 127.0.0.1
+      POSTGRES_USER: aegissoc
+      POSTGRES_PASSWORD: disposable-ci-app
+      AEGISSOC_TEST_PG_ADMIN_PASSWORD: disposable-ci-admin
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.4'
+          cache: npm
+          cache-dependency-path: AegisSOC_App/frontend/package-lock.json
+      - name: Frontend install and production build
+        working-directory: AegisSOC_App/frontend
+        run: |
+          npm ci
+          npm run build
+          npm run test:refresh
+          npm run test:public-ip
+          npm audit --audit-level=moderate
+      - name: Prepare disposable test role
+        env:
+          PGPASSWORD: disposable-ci-admin
+        run: psql -h 127.0.0.1 -U postgres -c "CREATE ROLE aegissoc LOGIN PASSWORD 'disposable-ci-app'"
+      - name: API and regression checks
+        run: |
+          dotnet build AegisSOC_App/tests/Checks.csproj
+          dotnet run --no-build --project AegisSOC_App/tests/Checks.csproj
+          python3 -u AegisSOC_App/tests/integration.py
+      - name: Shell syntax
+        run: for file in scripts/*.sh AegisSOC_App/*.sh; do bash -n "$file"; done
