@@ -1,0 +1,27 @@
+#!/usr/bin/env node
+// Operates only the uniquely tracked temporary rule through the authenticated
+// Diagnostics PHP form. Never reads cookies/passwords or changes other rules.
+const fs=require('fs'),path=require('path');
+const {chromium}=require(process.env.AEGISSOC_PLAYWRIGHT_MODULE || '/home/minino/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const ROOT=path.join(process.env.HOME,'.local/state/aegissoc/validation/2026-11-08/segment-egress');
+const TRACKER='1794162063',DESC='AEGISSOC_LAB_SEGMENT_EGRESS';
+const op=process.argv[2]||'status',label=process.argv[3]||'';
+if(!['status','prepare','arm','enable','disable','restore-status','remove'].includes(op))throw Error('Unsupported operation');
+if(['arm','enable','restore-status'].includes(op)&&!/^seg-egress-(pilot|trial)-(\d\d)$/.test(label))throw Error('A reserved run label is required');
+const guard=`$rules=config_get_path('filter/rule',[]);$index=null;foreach($rules as $i=>$r){if(($r['tracker']??'')==='${TRACKER}'&&($r['descr']??'')==='${DESC}'){if(($r['type']??'')!=='block'||($r['interface']??'')!=='lan'||($r['source']['network']??'')!=='lan'||($r['destination']['address']??'')!=='192.168.250.110'){throw new Exception('Lab rule scope mismatch');}$index=$i;}}if($index===null){throw new Exception('Unique lab rule absent');}`;
+const rollback=`<?php
+require_once('config.inc');require_once('filter.inc');
+$label=$argv[1]??'';if(!preg_match('/^seg-egress-(pilot|trial)-[0-9]{2}$/',$label)){exit(2);}sleep(20);
+${guard}
+$changed=!isset($rules[$index]['disabled']);if($changed){$rules[$index]['disabled']='';config_set_path('filter/rule',$rules);write_config('AegisSOC automatic restoration '.$label);$result=filter_configure();}
+$out=['label'=>$label,'restored'=>isset($rules[$index]['disabled']),'changed'=>$changed,'utc'=>gmdate('c'),'tracker'=>'${TRACKER}'];$p='/tmp/aegissoc-'.$label.'-restored.json';file_put_contents($p,json_encode($out));chmod($p,0600);
+`;
+function php(){
+ if(op==='prepare')return guard+`$p='/tmp/aegissoc-segment-restore.php';if(file_exists($p)){throw new Exception('Restore helper already exists');}file_put_contents($p,base64_decode('${Buffer.from(rollback).toString('base64')}'));chmod($p,0600);print(json_encode(['prepared'=>true,'sha256'=>hash_file('sha256',$p)]));`;
+ if(op==='arm')return guard+`if(!isset($rules[$index]['disabled'])){throw new Exception('Rule must be disabled before arming');}$pid='/tmp/aegissoc-${label}.pid';$done='/tmp/aegissoc-${label}-restored.json';if(file_exists($pid)||file_exists($done)){throw new Exception('Recovery label already exists');}exec('/usr/sbin/daemon -p '.$pid.' -f /usr/local/bin/php /tmp/aegissoc-segment-restore.php ${label}',$output,$code);usleep(200000);$alive=is_file($pid)&&posix_kill((int)trim(file_get_contents($pid)),0);print(json_encode(['armed'=>$alive,'label'=>'${label}','delay_seconds'=>20,'exit_code'=>$code]));`;
+ if(op==='restore-status')return `print(is_file('/tmp/aegissoc-${label}-restored.json')?file_get_contents('/tmp/aegissoc-${label}-restored.json'):json_encode(['pending'=>true]));`;
+ if(op==='enable'||op==='disable')return guard+(op==='enable'?`$pid='/tmp/aegissoc-${label}.pid';if(!is_file($pid)||!posix_kill((int)trim(file_get_contents($pid)),0)){throw new Exception('Independent recovery not active');}unset($rules[$index]['disabled']);`:`$rules[$index]['disabled']='';`)+`config_set_path('filter/rule',$rules);write_config('AegisSOC lab rule ${op}');$result=filter_configure();print(json_encode(['operation'=>'${op}','disabled'=>isset($rules[$index]['disabled']),'tracker'=>'${TRACKER}','filter_result'=>$result,'utc'=>gmdate('c')]));`;
+ if(op==='remove')return guard+`if(!isset($rules[$index]['disabled'])){throw new Exception('Disable and verify before cleanup');}unset($rules[$index]);config_set_path('filter/rule',array_values($rules));write_config('AegisSOC remove temporary segment rule');$result=filter_configure();print(json_encode(['removed'=>true,'tracker'=>'${TRACKER}','filter_result'=>$result]));`;
+ return `$target=[];$others=[];foreach(config_get_path('filter/rule',[]) as $r){if(($r['tracker']??'')==='${TRACKER}'){$target[]=$r;}else{$others[]=hash('sha256',json_encode($r));}}print(json_encode(['target'=>$target,'other_rule_hashes'=>$others]));`;
+}
+(async()=>{fs.mkdirSync(ROOT,{recursive:true,mode:0o700});const b=await chromium.connectOverCDP('http://127.0.0.1:9227');try{const p=b.contexts()[0].pages()[0];await p.goto('http://192.168.254.1/diag_command.php');if(await p.locator('input[type=password]').count())throw Error('User login is required; never supply passwords here');await p.locator('#txtPHPCommand').fill(php());const start=new Date().toISOString();await p.locator('button[name=submit][value=EXECPHP]').click();await p.waitForLoadState('domcontentloaded');const text=await p.locator('pre').allTextContents();let result;for(const t of text){try{result=JSON.parse(t)}catch{}}if(!result)throw Error('PHP result was not valid JSON; inspect the authenticated page');const record={operation:op,label,request_started_utc:start,response_received_utc:new Date().toISOString(),result};if(op==='arm'&&result.armed!==true)throw Error('Independent restore failed to arm');fs.appendFileSync(path.join(ROOT,'firewall-operations.jsonl'),JSON.stringify(record)+'\n',{mode:0o600});console.log(JSON.stringify(record));}finally{await b.close()}})().catch(e=>{console.error(e.message);process.exitCode=1});

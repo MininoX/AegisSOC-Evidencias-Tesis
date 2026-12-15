@@ -1,0 +1,14 @@
+{
+  "source": "lab-manual",
+  "sourceReference": "evento-prueba-001",
+  "occurredAt": "2026-10-29T12:00:00Z",
+  "assetKey": "host-lab-01",
+  "category": "availability",
+  "severity": "medium",
+  "title": "Evento sintético de validación",
+  "description": "Evento creado para verificar la recepción y persistencia inicial.",
+  "rawPayload": {
+    "test": true,
+    "origin": "AegisSOC installation scripts"
+  }
+}
