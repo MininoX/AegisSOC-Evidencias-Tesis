@@ -1,0 +1,30 @@
+{
+  "questionnaire_version": "SUS ES Sevilla-Gonzalez et al 2020 Multimedia Appendix 2 sin cambios",
+  "participants": [],
+  "participant_schema": {
+    "id": "P01",
+    "consent": null,
+    "sus": [],
+    "tasks": {
+      "locate_incident": {
+        "completed": null,
+        "seconds": null
+      },
+      "identify_asset_sources": {
+        "completed": null,
+        "seconds": null
+      },
+      "review_history": {
+        "completed": null,
+        "seconds": null
+      },
+      "filter_events": {
+        "completed": null,
+        "seconds": null
+      }
+    }
+  },
+  "protocol_version": "AegisSOC SUS 01 2026-11-08",
+  "instrument_source": "https://humanfactors.jmir.org/2020/4/e21161/",
+  "collection_status": "Sin participantes ni respuestas recogidas"
+}
