@@ -1,0 +1,628 @@
+@if (config) {
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">
+        {{ config.adminOnly ? "ADMINISTRACIÓN" : "CENTRO DE OPERACIONES" }}
+      </div>
+      <h1>{{ config.title }}</h1>
+      <p class="muted">{{ config.subtitle }}</p>
+      <small class="sync-note" role="status" aria-live="polite"
+        >Consulta cada 1 s · última respuesta correcta:
+        {{ lastUpdated || "pendiente" }}</small
+      >
+    </div>
+    <div class="head-actions">
+      <button class="btn btn-quiet" [attr.aria-busy]="loading" (click)="refresh()">
+        {{ loading ? "Actualizando…" : "↻ Actualizar" }}
+      </button>
+      @if (canAnalyse) {
+        <button class="btn btn-primary" (click)="openCreate()">
+          Nuevo análisis
+        </button>
+      }
+      @if (canEdit) {
+        <button class="btn btn-primary" (click)="openCreate()">
+          Crear
+          {{
+            config.key === "incidents"
+              ? "incidente"
+              : config.key === "assets"
+                ? "activo"
+                : config.key === "rules"
+                  ? "regla"
+                  : config.key === "users"
+                    ? "usuario"
+                    : "fuente"
+          }}
+        </button>
+      }
+    </div>
+  </div>
+  @if (notice) {
+    <div class="notice" role="status">
+      {{ notice
+      }}<button
+        class="inline-button"
+        (click)="notice = ''"
+        aria-label="Cerrar aviso"
+      >
+        Cerrar
+      </button>
+    </div>
+  }
+  @if (error) {
+    <div class="notice notice-warn" role="alert">
+      <b>No pudimos actualizar los datos</b><span>{{ error }}</span
+      ><button class="btn btn-quiet" (click)="refresh()">Reintentar</button>
+    </div>
+  }
+  @if (config.key === "assets") {
+    <div class="notice">
+      <b>Equipos monitorizados y direcciones observadas</b
+      ><span
+        >Las fuentes indican qué herramientas descubrieron cada activo. Una
+        dirección recibida en una alerta no implica que el equipo tenga un
+        agente de monitoreo.</span
+      >
+    </div>
+  }
+  @if (config.key === "settings") {
+    <form class="panel session-settings" (ngSubmit)="saveSessionSettings()">
+      <div>
+        <h2>Expiración de sesión</h2>
+        <p class="muted">Define cuánto tiempo puede permanecer una sesión sin actividad.
+          Se aplica a todos los usuarios al guardar, sin reiniciar el servicio.</p>
+      </div>
+      <label class="session-toggle">
+        <input type="checkbox" name="neverExpires" [(ngModel)]="sessionNeverExpires"
+          (ngModelChange)="sessionSettingsDirty = true" [disabled]="sessionSaving" />
+        Sin expiración por inactividad
+      </label>
+      <label>Tiempo de inactividad en segundos
+        <input type="number" name="sessionSeconds" [(ngModel)]="sessionTimeoutSeconds"
+          (ngModelChange)="sessionSettingsDirty = true" min="1" max="31536000" step="1" required
+          [disabled]="sessionNeverExpires || sessionSaving" aria-describedby="session-help" />
+      </label>
+      <small id="session-help" class="muted">
+        Predeterminado: 1800 segundos (30 minutos). Las actualizaciones automáticas de la consola
+        cuentan como actividad. Sin expiración, el acceso se mantiene hasta cerrar sesión,
+        invalidar la cuenta o eliminar la sesión del navegador.
+      </small>
+      @if (sessionError) { <p class="error-box" role="alert">{{ sessionError }}</p> }
+      <div class="session-settings-actions">
+        <button type="submit" class="btn btn-primary"
+          [disabled]="sessionSaving || !sessionSettingsLoaded || !sessionSettingsDirty">
+          {{ sessionSaving ? "Guardando…" : "Guardar tiempo de sesión" }}
+        </button>
+      </div>
+    </form>
+    <p class="muted">Los demás parámetros se gestionan en el archivo de entorno del servicio.</p>
+  }
+  @if (config.key === "audit") {
+    <p class="muted">IP local: origen privado observado por el servidor. IP externa: origen público observado o reportado
+      por el navegador mediante ipify; el origen indica cuál. Una IP reportada no verifica identidad.
+      Las direcciones no disponibles y los registros anteriores se muestran sin IP.</p>
+  }
+  <section class="panel" [attr.aria-busy]="loading">
+    @if (config.key === "incidents" || config.key === "events") {
+      <nav class="incident-tabs" [attr.aria-label]="config.key === 'incidents' ? 'Vistas de incidentes' : 'Vistas de eventos'">
+        @for (state of config.key === "incidents" ? incidentTabs : eventTabs; track state) {
+          <button class="btn" type="button"
+            [class.btn-primary]="status === state" [class.btn-quiet]="status !== state"
+            [attr.aria-pressed]="status === state" (click)="selectStatus(state)">
+            {{ state ? display("status", state) : "Todos" }}
+            @if (config.key === "incidents" && statusCounts) {
+              <span>({{ statusCounts[state] ?? 0 }})</span>
+            }
+          </button>
+        }
+      </nav>
+    }
+    <div class="toolbar filter-grid">
+      @if (config.key !== "settings") {
+        <label class="search-label"
+          >Buscar en todos los registros<input
+            type="search"
+            [(ngModel)]="search"
+            (ngModelChange)="applyFilters(true)"
+            placeholder="Título, equipo, identificador…"
+        /></label>
+      }
+      @if (config.key === "audit" && auth.hasRole("admin")) {
+        <label>Usuario<select [(ngModel)]="auditActor" (ngModelChange)="applyFilters()">
+          <option value="">Todos los usuarios</option>
+          @for (actor of auditUsers; track actor) { <option [value]="actor">{{ actor }}</option> }
+        </select></label>
+      }
+      @if (hasSource) {
+        <label
+          >Fuente<select [(ngModel)]="source" (ngModelChange)="applyFilters()">
+            <option value="">Todas las fuentes</option>
+            @for (s of sources; track s) {
+              <option [value]="s">{{ display("source", s) }}</option>
+            }
+          </select></label
+        >
+      }
+      @if (config.key === "events") {
+        <label>Tipo de evento<select [(ngModel)]="category" (ngModelChange)="applyFilters()">
+          <option value="">Todos</option>
+          <option value="alert">Alertas de seguridad</option>
+          <option value="firewall">Tráfico del firewall</option>
+          <option value="endpoint">Seguridad de equipos</option>
+          <option value="availability">Disponibilidad</option>
+          <option value="virtualization">Virtualización</option>
+        </select></label>
+      }
+      @if (hasSeverity) {
+        <label
+          >Severidad<select [(ngModel)]="severity" (ngModelChange)="applyFilters()">
+            <option value="">Todas</option>
+            <option value="critical">Crítica</option>
+            <option value="high">Alta</option>
+            <option value="medium">Media</option>
+            <option value="low">Baja</option>
+            <option value="informational">Informativa</option>
+            <option value="unknown">Sin clasificar</option>
+          </select></label
+        >
+      }
+      @if (hasPeriod) {
+        @for (bound of periodBounds; track bound.key) {
+          @let value = bound.key === "from" ? from : to;
+          <div class="period-filter">
+            <label>{{ bound.label }}
+              <input #date type="date" [value]="value.slice(0, 10)"
+                (change)="setPeriod(bound.key, date.value, time.value)" />
+            </label>
+            <label>Hora
+              <input #time type="text" maxlength="5" placeholder="HH:mm"
+                [attr.aria-label]="'Hora ' + bound.label.toLowerCase() + ' en formato de 24 horas'"
+                [value]="value.slice(11, 16)" [disabled]="!value"
+                (change)="setPeriod(bound.key, date.value, time.value)" />
+            </label>
+          </div>
+        }
+      }
+      @if (activeFilters) {
+        <button class="btn btn-quiet" (click)="clearFilters()">
+          Limpiar filtros
+        </button>
+      }
+    </div>
+    @if (periodTimeError) { <p class="error-box" role="alert">{{ periodTimeError }}</p> }
+    @if (hasPeriod) {
+      <p class="filter-hint">
+        Hora local: {{ display("timezone", "del navegador") }}. El periodo se
+        aplica a
+        {{
+          config.key === "events"
+            ? "la fecha del evento"
+            : config.key === "incidents" || config.key === "assets"
+              ? "la última evidencia observada"
+              : "la fecha de creación"
+        }}.
+      </p>
+    }
+    <div class="table-summary">
+      <span role="status"
+        >{{ total ? (page - 1) * pageSize + 1 : 0 }}–{{
+          page * pageSize > total ? total : page * pageSize
+        }}
+        de <b>{{ total }}</b> registros
+        @if (loading) {
+          <span> · Actualizando…</span>
+        }
+      </span>
+      <div class="head-actions">
+        @if (canExport) {
+          <label class="sr-only" for="export-format">Formato de descarga</label
+          ><select id="export-format" [(ngModel)]="exportFormat">
+            <option value="csv">Hoja de cálculo (CSV)</option>
+            <option value="json">Datos (JSON)</option>
+            <option value="pdf">Documento (PDF)</option></select
+          ><button
+            class="btn btn-quiet"
+            [disabled]="exporting || loading || !!periodTimeError"
+            (click)="download()"
+          >
+            {{ exporting ? "Generando…" : "Descargar resultados" }}
+          </button>
+        }
+      </div>
+    </div>
+    @if (config.key === "integrations" && rows.length) {
+      <div class="source-grid">
+        @for (row of rows; track row["id"]) {
+          <article class="source-card">
+            <div class="panel-head">
+              <div>
+                <h2>{{ row["name"] }}</h2>
+                <small>{{ display("type", row["type"]) }}</small>
+              </div>
+              <span class="badge">{{
+                row["enabled"]
+                  ? display("health", row["health"])
+                  : "Deshabilitada"
+              }}</span>
+            </div>
+            <dl class="detail-grid">
+              <div>
+                <dt>Última revisión</dt>
+                <dd>{{ display("lastSync", row["lastSync"]) }}</dd>
+              </div>
+              <div>
+                <dt>Último evento</dt>
+                <dd>{{ display("lastEventAt", row["lastEventAt"]) }}</dd>
+              </div>
+              <div>
+                <dt>Equipos / VMs</dt>
+                <dd>{{ row["lastInventoryCount"] ?? "No aplica" }}</dd>
+              </div>
+            </dl>
+            @if (row["lastError"]) {
+              <p class="error-box">{{ row["lastError"] }}</p>
+              <p>
+                Comprueba la dirección, los permisos de lectura y las
+                credenciales del servicio. Usa el diagnóstico para identificar
+                el origen.
+              </p>
+            }
+            <div class="head-actions">
+              <button class="btn btn-quiet" (click)="openDetail(row)">
+                Ver diagnóstico
+              </button>
+              @if (canEdit) {
+                <button
+                  class="btn btn-quiet"
+                  [disabled]="saving"
+                  (click)="testConnection(row)"
+                >
+                  Probar conexión</button
+                ><button class="btn btn-primary" (click)="edit(row)">
+                  Editar fuente</button
+                ><button
+                  class="btn btn-quiet danger"
+                  (click)="requestRemove(row)"
+                >
+                  Eliminar fuente
+                </button>
+              }
+            </div>
+          </article>
+        }
+      </div>
+    } @else if (rows.length) {
+      <div
+        class="table-wrap"
+        tabindex="0"
+        role="region"
+        [attr.aria-label]="'Tabla de ' + config.title"
+      >
+        <table>
+          <thead>
+            <tr>
+              @for (col of visibleColumns; track col) {
+                <th scope="col" [class.case-column]="col === 'incidentNumber'">
+                  <button
+                    class="sort-button"
+                    (click)="sortBy(col)"
+                    [attr.aria-label]="'Ordenar por ' + label(col)"
+                  >
+                    {{ label(col) }}
+                    {{ sort === col ? (direction === "asc" ? "↑" : "↓") : "" }}
+                  </button>
+                </th>
+              }
+              @if (config.key !== "settings") {
+                <th scope="col">Acciones</th>
+              }
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of rows; track row["id"]) {
+              <tr [attr.data-record-id]="row['id']">
+                @for (col of visibleColumns; track col) {
+                  <td [class.title-cell]="col === 'title' || col === 'name'"
+                    [class.case-column]="col === 'incidentNumber'">
+                    <span
+                      [class]="
+                        col === 'severity' || col === 'criticality'
+                          ? 'badge ' + row[col]
+                          : ''
+                      "
+                      >{{ display(col, row[col]) }}</span
+                    >
+                  </td>
+                }
+                @if (config.key !== "settings") {
+                  <td>
+                    <div class="actions">
+                      <button
+                        class="btn btn-quiet"
+                        (click)="openDetail(row)"
+                        [attr.aria-label]="
+                          'Ver detalle de ' +
+                          (row['title'] ||
+                            row['name'] ||
+                            row['username'] ||
+                            row['assetKey'] ||
+                            'registro')
+                        "
+                      >
+                        Ver detalle
+                      </button>
+                      @if (config.key === "ai" && canExport) {
+                        <button class="btn btn-quiet" [disabled]="!!downloadingId"
+                          (click)="downloadRecord(row)" [attr.aria-label]="'Descargar PDF de ' + row['title']">
+                          {{ downloadingId === row['id'] ? "Descargando…" : "Descargar PDF" }}
+                        </button>
+                      }
+                      @if (canEditRow(row)) {
+                        <button
+                          class="icon-btn"
+                          (click)="edit(row)"
+                          aria-label="Editar registro"
+                          title="Editar"
+                        >
+                          ✎</button
+                        ><button
+                          class="icon-btn danger"
+                          (click)="requestRemove(row)"
+                          [attr.aria-label]="
+                            config.key === 'incidents'
+                              ? 'Cerrar incidente'
+                              : 'Eliminar registro'
+                          "
+                          [title]="
+                            config.key === 'incidents'
+                              ? 'Cerrar incidente'
+                              : 'Eliminar'
+                          "
+                        >
+                          {{ config.key === "incidents" ? "✓" : "⌫" }}
+                        </button>
+                      }
+                    </div>
+                  </td>
+                }
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    } @else if (loading) {
+      <div class="empty-state" role="status">
+        <b>Cargando {{ config.title.toLowerCase() }}…</b
+        ><span>Consultando el servidor.</span>
+      </div>
+    } @else if (!error) {
+      <div class="empty-state">
+        <b>{{
+          activeFilters
+            ? "No hay coincidencias con estos filtros"
+            : "Todavía no hay registros"
+        }}</b
+        ><span>{{
+          activeFilters
+            ? "Prueba con otro periodo o limpia los filtros."
+            : "Los registros aparecerán cuando se reciban datos o se cree el primer registro."
+        }}</span>
+        @if (activeFilters) {
+          <button class="btn btn-quiet" (click)="clearFilters()">
+            Limpiar filtros
+          </button>
+        }
+      </div>
+    }
+    @if (total > pageSize) {
+      <nav class="pagination" aria-label="Páginas de resultados">
+        <button
+          class="btn btn-quiet"
+          [disabled]="page <= 1 || loading"
+          (click)="goPage(page - 1)"
+        >
+          ← Anterior</button
+        ><span>Página {{ page }} de {{ maxPage }}</span
+        ><button
+          class="btn btn-quiet"
+          [disabled]="page >= maxPage || loading"
+          (click)="goPage(page + 1)"
+        >
+          Siguiente →
+        </button>
+      </nav>
+    }
+  </section>
+  @if (modal) {
+    <app-dialog
+      [title]="
+        modal === 'create'
+          ? 'Crear · ' + config.title
+          : modal === 'edit'
+            ? 'Editar · ' + config.title
+            : modal === 'ai'
+              ? 'Nuevo análisis asistido'
+              : modal === 'delete'
+                ? config.key === 'incidents'
+                  ? 'Cerrar incidente'
+                  : 'Eliminar registro'
+                : 'Detalle · ' + config.title
+      "
+      [busy]="saving"
+      (closed)="close()"
+    >
+      @if (modal === "create" || modal === "edit") {
+        <app-resource-form
+          [allowCritical]="auth.hasRole('admin')"
+          [sites]="sites"
+          [resource]="config.key"
+          [record]="record"
+          [editing]="modal === 'edit'"
+          [templates]="templates"
+          [busy]="saving"
+          [error]="formError"
+          [simulation]="simulation"
+          (simulated)="simulate($event)"
+          (saved)="save($event)"
+          (cancelled)="close()"
+        />
+      }
+      @if (modal === "detail") {
+        @if (detailLoading) {
+          <p role="status">Cargando ficha y evidencia relacionada…</p>
+        }
+        <app-resource-detail
+          [resource]="config.key"
+          [data]="detail"
+          [canEdit]="config.key === 'incidents' ? canEditRow(record) : auth.hasRole('admin')"
+          [canOperate]="auth.hasRole('operator')"
+          [canExport]="canExport"
+          (analysisRequested)="analyseDetail()"
+          (triaged)="triage($event)"
+          (evidenceAdded)="addEvidence($event)"
+          [busy]="saving"
+          (statusChanged)="changeStatus($event)"
+          (commented)="comment($event)"
+          (reviewed)="review($event)"
+          (renamed)="renameAnalysis($event)"
+          (downloaded)="downloadRecord(record)"
+          [downloading]="!!downloadingId"
+          (navigated)="close(false)"
+        />
+        @if (formError) {
+          <p class="error-box" role="alert">{{ formError }}</p>
+        }
+      }
+      @if (modal === "delete") {
+        <p>
+          {{
+            config.key === "incidents"
+              ? "El caso quedará cerrado y conservará su evidencia."
+              : "Se eliminará este registro. La operación quedará auditada y no se puede deshacer desde la aplicación."
+          }}
+        </p>
+        <p>
+          <b>{{
+            record["title"] ||
+              record["name"] ||
+              record["username"] ||
+              record["assetKey"]
+          }}</b>
+        </p>
+        @if (formError) {
+          <p class="error-box" role="alert">{{ formError }}</p>
+        }
+        <div class="modal-actions">
+          <button class="btn btn-quiet" [disabled]="saving" (click)="close()">
+            Cancelar</button
+          ><button
+            class="btn btn-primary"
+            [disabled]="saving"
+            (click)="remove()"
+          >
+            {{
+              saving
+                ? "Aplicando…"
+                : config.key === "incidents"
+                  ? "Cerrar caso"
+                  : "Eliminar registro"
+            }}
+          </button>
+        </div>
+      }
+      @if (modal === "ai") {
+        <div class="ai-analysis-form">
+          <p class="ai-analysis-intro">
+            Selecciona la evidencia que quieres analizar. El resultado requiere
+            revisión humana y no ejecuta acciones.
+          </p>
+          <label>
+            Nombre del análisis (opcional)
+            <input type="text" [(ngModel)]="aiTitle" maxlength="240" [disabled]="saving"
+              placeholder="Ej. Revisión de alerta en servidor de correo" />
+            <small>Si lo dejas vacío, se usará el título del evento o incidente.</small>
+          </label>
+          <label>
+            Tipo de análisis
+            <select
+              [(ngModel)]="aiMode"
+              (ngModelChange)="loadChoices()"
+              [disabled]="saving"
+            >
+              <option value="event">Evento individual</option>
+              <option value="incident">Incidente y hasta 50 eventos asociados</option>
+            </select>
+          </label>
+          <div class="ai-evidence-search">
+            <label>
+              Buscar por título
+              <input
+                type="search"
+                [(ngModel)]="choiceSearch"
+                (keydown.enter)="loadChoices()"
+                [disabled]="saving"
+                placeholder="Título"
+              />
+            </label>
+            <button
+              type="button"
+              class="btn btn-quiet"
+              [disabled]="aiChoiceLoading || saving"
+              (click)="loadChoices()"
+            >
+              {{ aiChoiceLoading ? "Buscando…" : "Buscar" }}
+            </button>
+          </div>
+          <div class="ai-evidence-results" [attr.aria-busy]="aiChoiceLoading">
+            <label>
+              {{ aiMode === "event" ? "Evento para analizar" : "Incidente para analizar" }}
+              <select
+                [(ngModel)]="choice"
+                [disabled]="aiChoiceLoading || saving"
+                aria-describedby="ai-evidence-help"
+              >
+                <option value="">Selecciona un registro</option>
+                @for (c of choices; track c["id"]) {
+                  <option [value]="c['id']">
+                    {{ c["title"] }} · {{ display("severity", c["severity"]) }}
+                  </option>
+                }
+              </select>
+            </label>
+            <small id="ai-evidence-help">
+              Se muestran hasta 50 coincidencias. Usa el título para localizar
+              evidencia anterior.
+            </small>
+            @if (aiChoiceLoading) {
+              <p class="ai-choice-status" role="status">Buscando evidencia…</p>
+            } @else if (!choices.length && !formError) {
+              <p class="ai-choice-status" role="status">
+                No se encontraron registros. Prueba con otra parte del título.
+              </p>
+            }
+          </div>
+          @if (formError) {
+            <p class="error-box" role="alert">{{ formError }}</p>
+          }
+          <div class="modal-actions ai-analysis-actions">
+            <button type="button" class="btn btn-quiet" [disabled]="saving" (click)="close()">
+              Cancelar
+            </button>
+            <button
+              type="button"
+              class="btn btn-primary"
+              [disabled]="!choice || aiChoiceLoading || saving"
+              (click)="generateAi()"
+            >
+              {{ saving ? "Enviando…" : "Generar análisis" }}
+            </button>
+          </div>
+        </div>
+      }
+    </app-dialog>
+  }
+} @else {
+  <h1>Módulo no disponible</h1>
+  <a routerLink="/dashboard">Volver al resumen</a>
+}
