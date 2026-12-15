@@ -1,0 +1,1114 @@
+{
+  "kind": "Ten real SSH/diagnostic-IDS repetitions with independently observed Chromium rendered rows",
+  "series": "security-visible-02",
+  "version": "1.16.8",
+  "completed_trials": 10,
+  "counts": {
+    "ssh_attempts": 50,
+    "distinct_native_ssh_source_ports": 50,
+    "native_wazuh_alerts": 50,
+    "normalized_wazuh_alerts": 50,
+    "native_ids_alerts": 10,
+    "normalized_ids_alerts": 10,
+    "tp": 122,
+    "fn": 0,
+    "fp": 0
+  },
+  "unique_events": 60,
+  "clock_offset_seconds_bounds": [
+    -0.005032777786254883,
+    0.26729488372802734
+  ],
+  "browser_evidence_sha256": "f561ff22364b59797331b2c4912acf3c4a2ffe2bb78130850bf31ed1336ecd18",
+  "timings": {
+    "first_ssh_to_all_rendered_seconds_bounds": {
+      "samples": 10,
+      "median_seconds_bounds": [
+        4.602734088897705,
+        4.875061750411987
+      ],
+      "minimum_seconds_bounds": [
+        3.62363600730896,
+        3.895963668823242
+      ],
+      "maximum_seconds_bounds": [
+        5.630504131317139,
+        5.902831792831421
+      ],
+      "criterion_5_seconds": "met_within_measured_bounds"
+    },
+    "last_ssh_to_all_rendered_seconds_bounds": {
+      "samples": 10,
+      "median_seconds_bounds": [
+        3.320370078086853,
+        3.5926977396011353
+      ],
+      "minimum_seconds_bounds": [
+        2.347705125808716,
+        2.620032787322998
+      ],
+      "maximum_seconds_bounds": [
+        4.344383001327515,
+        4.616710662841797
+      ],
+      "criterion_5_seconds": "met_within_measured_bounds"
+    },
+    "all_events_source_to_visible_seconds_bounds": {
+      "samples": 10,
+      "median_seconds_bounds": [
+        1.8653203248977661,
+        3.4200119972229004
+      ],
+      "minimum_seconds_bounds": [
+        0.8968052864074707,
+        2.445063829421997
+      ],
+      "maximum_seconds_bounds": [
+        2.8608829975128174,
+        4.419331789016724
+      ],
+      "criterion_5_seconds": "met_within_measured_bounds"
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "snapshot_sha256": "ffcf6f9c7d10f75991c693f69699959f212f9b7977bec11a8a216b7458b86a72",
+      "metrics": [
+        {
+          "id": "694ee7b0-9ee8-4873-918e-0d88e1d2eb04",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160560.4018002,
+          "visible_correlated_browser_epoch": 1794160561.4133,
+          "source_to_visible_seconds_bounds": [
+            1.3814892768859863,
+            2.911057949066162
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "3dda2899-9d0f-4821-acf0-3bcda9423a58",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160560.4018002,
+          "visible_correlated_browser_epoch": 1794160561.4133,
+          "source_to_visible_seconds_bounds": [
+            1.3814892768859863,
+            2.911057949066162
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "353ae14d-141f-4692-9907-015112790f65",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160560.4018002,
+          "visible_correlated_browser_epoch": 1794160561.4133,
+          "source_to_visible_seconds_bounds": [
+            1.3814892768859863,
+            2.911057949066162
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "cb5c3ff7-4713-4f30-b964-3dbd950df21c",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160560.4018002,
+          "visible_correlated_browser_epoch": 1794160561.4133,
+          "source_to_visible_seconds_bounds": [
+            1.3814892768859863,
+            2.911057949066162
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "40fafb4b-a652-44e1-aada-797504d7f935",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160560.4018002,
+          "visible_correlated_browser_epoch": 1794160561.4133,
+          "source_to_visible_seconds_bounds": [
+            1.3814892768859863,
+            2.911057949066162
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "35d4ae78-cdf3-4dfa-a86e-43631f617960",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160560.4018002,
+          "visible_correlated_browser_epoch": 1794160561.4133,
+          "source_to_visible_seconds_bounds": [
+            1.1137101650238037,
+            1.1137101650238037
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:55:59",
+          "visible_browser_epoch": 1794160561.8682997
+        },
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:55:59",
+          "visible_browser_epoch": 1794160561.8682997
+        },
+        {
+          "id": "b975e6a0-70a0-4278-80f4-58437dbb5451",
+          "last_seen_displayed": "08-11-2026, 14:55:59",
+          "visible_browser_epoch": 1794160561.8682997
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        4.10522985458374,
+        4.3775575160980225
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        2.8479888439178467,
+        3.120316505432129
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        1.3814892768859863,
+        2.911057949066162
+      ],
+      "first_ssh_to_all_links_seconds": 3.499778
+    },
+    {
+      "trial": 2,
+      "snapshot_sha256": "164e76347250b4bd265c6372ec6c28717598da288434c14c4f3cd9f02dc2bf75",
+      "metrics": [
+        {
+          "id": "d5062307-f481-406a-9ae4-6cf7b33c9f41",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160578.4206998,
+          "visible_correlated_browser_epoch": 1794160579.401,
+          "source_to_visible_seconds_bounds": [
+            1.414607048034668,
+            2.951321601867676
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "e52437bc-76d7-4c6a-bb65-27badfef9661",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160578.4206998,
+          "visible_correlated_browser_epoch": 1794160579.401,
+          "source_to_visible_seconds_bounds": [
+            1.414607048034668,
+            2.951321601867676
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "6e11ba9d-5f34-4921-b3e1-381b156729fe",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160578.4206998,
+          "visible_correlated_browser_epoch": 1794160579.401,
+          "source_to_visible_seconds_bounds": [
+            1.414607048034668,
+            2.951321601867676
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "5878a44c-5355-4b17-9b34-eb62b2a4375c",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160578.4206998,
+          "visible_correlated_browser_epoch": 1794160579.401,
+          "source_to_visible_seconds_bounds": [
+            1.414607048034668,
+            2.951321601867676
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "47a88eb8-820b-4178-b78f-f16a56af6c19",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160578.4206998,
+          "visible_correlated_browser_epoch": 1794160579.401,
+          "source_to_visible_seconds_bounds": [
+            1.414607048034668,
+            2.951321601867676
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "47d70fc9-1de0-475b-a5ae-9693fe3f6a90",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160578.4206998,
+          "visible_correlated_browser_epoch": 1794160579.401,
+          "source_to_visible_seconds_bounds": [
+            1.2080638408660889,
+            1.2080638408660889
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:56:17",
+          "visible_browser_epoch": 1794160579.9032
+        },
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:56:17",
+          "visible_browser_epoch": 1794160579.9032
+        },
+        {
+          "id": "bdfdbeee-c5f8-423b-b96d-debe6e164309",
+          "last_seen_displayed": "08-11-2026, 14:56:17",
+          "visible_browser_epoch": 1794160579.9032
+        },
+        {
+          "id": "374f7361-79de-4fbd-a939-f86df041e82a",
+          "last_seen_displayed": "08-11-2026, 14:56:17",
+          "visible_browser_epoch": 1794160579.9032
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        4.161494016647339,
+        4.433821678161621
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        2.8971071243286133,
+        3.1694347858428955
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        1.414607048034668,
+        2.951321601867676
+      ],
+      "first_ssh_to_all_links_seconds": 3.545232
+    },
+    {
+      "trial": 3,
+      "snapshot_sha256": "5dab73df27a98f340940b41767dfaff46c2997e025f62f0526c9b8c2207f6fbb",
+      "metrics": [
+        {
+          "id": "bd3a83da-53ac-4c68-982e-ce2f4529842a",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160596.4074001,
+          "visible_correlated_browser_epoch": 1794160597.4001,
+          "source_to_visible_seconds_bounds": [
+            -0.07010459899902344,
+            1.476248025894165
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "a56e5836-c03b-4307-a553-bc7da4230479",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160598.4013,
+          "visible_correlated_browser_epoch": 1794160599.4003,
+          "source_to_visible_seconds_bounds": [
+            1.923795223236084,
+            3.4701478481292725
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "2afc7ba9-b237-438b-8fd7-35dc9d08cc8f",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160598.4013,
+          "visible_correlated_browser_epoch": 1794160599.4003,
+          "source_to_visible_seconds_bounds": [
+            1.923795223236084,
+            3.4701478481292725
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "56f78f2e-4691-429e-acd4-499654790a83",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160598.4013,
+          "visible_correlated_browser_epoch": 1794160599.4003,
+          "source_to_visible_seconds_bounds": [
+            1.923795223236084,
+            3.4701478481292725
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "9fe98ca7-03be-4619-9501-36cf1cfa118f",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160598.4013,
+          "visible_correlated_browser_epoch": 1794160599.4003,
+          "source_to_visible_seconds_bounds": [
+            1.923795223236084,
+            3.4701478481292725
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "58d59779-038c-4973-a56c-dca108184512",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160597.4001,
+          "visible_correlated_browser_epoch": 1794160598.4013,
+          "source_to_visible_seconds_bounds": [
+            0.6331319808959961,
+            0.6331319808959961
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:56:37",
+          "visible_browser_epoch": 1794160599.8525
+        },
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:56:36",
+          "visible_browser_epoch": 1794160598.884
+        },
+        {
+          "id": "3d94fb55-1f42-4f17-b97e-9f987ada7502",
+          "last_seen_displayed": "08-11-2026, 14:56:37",
+          "visible_browser_epoch": 1794160599.8525
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        4.649020195007324,
+        4.9213478565216064
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        3.374995231628418,
+        3.6473228931427
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        1.923795223236084,
+        3.4701478481292725
+      ],
+      "first_ssh_to_all_links_seconds": 4.038509
+    },
+    {
+      "trial": 4,
+      "snapshot_sha256": "8d141db990df11a9735e6bf660487e52bfd944b05caa969b329407dd61d0a01f",
+      "metrics": [
+        {
+          "id": "1f10997d-cce4-41a1-9ecc-ea7f263f71f7",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160614.4053001,
+          "visible_correlated_browser_epoch": 1794160615.3996,
+          "source_to_visible_seconds_bounds": [
+            -0.1872546672821045,
+            1.3757760524749756
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "77b0b2bf-d0ee-44ca-8a9c-656e39ec99fc",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160616.3994002,
+          "visible_correlated_browser_epoch": 1794160617.3995,
+          "source_to_visible_seconds_bounds": [
+            1.8068454265594482,
+            3.3698761463165283
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "d2298971-1a8d-422c-83cd-c4cbc3673221",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160616.3994002,
+          "visible_correlated_browser_epoch": 1794160617.3995,
+          "source_to_visible_seconds_bounds": [
+            1.8068454265594482,
+            3.3698761463165283
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "14dd3e2c-e351-4a1b-8e0b-32ed308b87f5",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160616.3994002,
+          "visible_correlated_browser_epoch": 1794160617.3995,
+          "source_to_visible_seconds_bounds": [
+            1.8068454265594482,
+            3.3698761463165283
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "f67813e7-b33e-4352-9b3b-feba3aad5183",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160616.3994002,
+          "visible_correlated_browser_epoch": 1794160617.3995,
+          "source_to_visible_seconds_bounds": [
+            1.8068454265594482,
+            3.3698761463165283
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "d8dc14c9-fa6e-4d62-8fb8-62f7e0dcbee4",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160615.3996,
+          "visible_correlated_browser_epoch": 1794160616.3994002,
+          "source_to_visible_seconds_bounds": [
+            0.5753579139709473,
+            0.5753579139709473
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:56:55",
+          "visible_browser_epoch": 1794160616.8515
+        },
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:56:55",
+          "visible_browser_epoch": 1794160616.8515
+        },
+        {
+          "id": "c4d30ee9-f362-4edc-8430-8c4efeafda79",
+          "last_seen_displayed": "08-11-2026, 14:56:55",
+          "visible_browser_epoch": 1794160617.8582997
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        4.556447982788086,
+        4.828775644302368
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        3.265744924545288,
+        3.5380725860595703
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        1.8068454265594482,
+        3.3698761463165283
+      ],
+      "first_ssh_to_all_links_seconds": 3.940119
+    },
+    {
+      "trial": 5,
+      "snapshot_sha256": "2aebfd19057519257e3072305c8cbd2b2d92fdbd7efa7498be06039ec4f1ff2c",
+      "metrics": [
+        {
+          "id": "55072bf7-d7d9-4420-8d89-7d0770df903d",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160634.4044,
+          "visible_correlated_browser_epoch": 1794160635.3986,
+          "source_to_visible_seconds_bounds": [
+            0.7171993255615234,
+            2.2511000633239746
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "41881fa9-c7f7-4581-9314-29edb20a8585",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160634.4044,
+          "visible_correlated_browser_epoch": 1794160635.3986,
+          "source_to_visible_seconds_bounds": [
+            0.7171993255615234,
+            2.2511000633239746
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "d88d15a6-92d1-4dad-a78c-0ce025948cc0",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160634.4044,
+          "visible_correlated_browser_epoch": 1794160635.3986,
+          "source_to_visible_seconds_bounds": [
+            0.7171993255615234,
+            2.2511000633239746
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "7d594985-3e2f-4f4a-8533-42615545769b",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160634.4044,
+          "visible_correlated_browser_epoch": 1794160635.3986,
+          "source_to_visible_seconds_bounds": [
+            0.7171993255615234,
+            2.2511000633239746
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "3a25a0a0-7ec7-489d-92d6-a061f412c6b9",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160636.3986,
+          "visible_correlated_browser_epoch": 1794160637.3826,
+          "source_to_visible_seconds_bounds": [
+            2.7113993167877197,
+            4.245300054550171
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "653b77d8-7bbd-4096-88f6-e099f157c8f1",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160634.4044,
+          "visible_correlated_browser_epoch": 1794160635.3986,
+          "source_to_visible_seconds_bounds": [
+            0.5089151859283447,
+            0.5089151859283447
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:57:14",
+          "visible_browser_epoch": 1794160635.8547997
+        },
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:57:15",
+          "visible_browser_epoch": 1794160637.8987
+        },
+        {
+          "id": "8cd36bf2-f4e7-4432-9c72-039ac7c4eb25",
+          "last_seen_displayed": "08-11-2026, 14:57:15",
+          "visible_browser_epoch": 1794160637.8987
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        5.473072290420532,
+        5.7453999519348145
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        4.211499214172363,
+        4.4838268756866455
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        2.7113993167877197,
+        4.245300054550171
+      ],
+      "first_ssh_to_all_links_seconds": 4.822821
+    },
+    {
+      "trial": 6,
+      "snapshot_sha256": "fa803caaa1d1d9cd402d030bf94303ca59ddcf44638b10c417bb1b3c9280a58c",
+      "metrics": [
+        {
+          "id": "31c77f1e-7c7d-4785-81b9-389c8540eb31",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160656.4145,
+          "visible_correlated_browser_epoch": 1794160657.368,
+          "source_to_visible_seconds_bounds": [
+            0.877683162689209,
+            2.4361319541931152
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "8fa1b1d4-1938-4039-8957-9998af43719e",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160656.4145,
+          "visible_correlated_browser_epoch": 1794160657.368,
+          "source_to_visible_seconds_bounds": [
+            0.877683162689209,
+            2.4361319541931152
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "64169eb2-3ead-48e5-b5c1-b7196a29571d",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160656.4145,
+          "visible_correlated_browser_epoch": 1794160657.368,
+          "source_to_visible_seconds_bounds": [
+            0.877683162689209,
+            2.4361319541931152
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "9b47372f-3a6e-4015-be24-1bb0310a0537",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160656.4145,
+          "visible_correlated_browser_epoch": 1794160657.368,
+          "source_to_visible_seconds_bounds": [
+            0.877683162689209,
+            2.4361319541931152
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "70df1efb-f320-450f-8da7-d1da842fd6cd",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160658.3976998,
+          "visible_correlated_browser_epoch": 1794160659.3976002,
+          "source_to_visible_seconds_bounds": [
+            2.8608829975128174,
+            4.419331789016724
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "6658caba-4268-4d22-8df5-3d4395645647",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160656.4145,
+          "visible_correlated_browser_epoch": 1794160657.368,
+          "source_to_visible_seconds_bounds": [
+            0.6580600738525391,
+            0.6580600738525391
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:57:36",
+          "visible_browser_epoch": 1794160657.8507998
+        },
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:57:37",
+          "visible_browser_epoch": 1794160659.8811998
+        },
+        {
+          "id": "e12e5137-3588-485a-89ed-3baa093f84af",
+          "last_seen_displayed": "08-11-2026, 14:57:37",
+          "visible_browser_epoch": 1794160659.8811998
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        5.630504131317139,
+        5.902831792831421
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        4.344383001327515,
+        4.616710662841797
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        2.8608829975128174,
+        4.419331789016724
+      ],
+      "first_ssh_to_all_links_seconds": 4.998275
+    },
+    {
+      "trial": 7,
+      "snapshot_sha256": "05c0b4dd69bd2f4661fc308964c3954c2a792015bc294824a7fefea6f79b5b6b",
+      "metrics": [
+        {
+          "id": "5a2a5960-7c64-40a5-bea6-9bb9e05d5089",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160674.3971999,
+          "visible_correlated_browser_epoch": 1794160675.3971002,
+          "source_to_visible_seconds_bounds": [
+            -0.019014835357666016,
+            1.5164787769317627
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "e1ccff72-cb2f-46ac-a425-0b2907de7c4b",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160676.3834002,
+          "visible_correlated_browser_epoch": 1794160677.3971999,
+          "source_to_visible_seconds_bounds": [
+            1.9671854972839355,
+            3.5026791095733643
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "5c629585-aeb9-4f1b-9e19-f87e5c4ebc77",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160676.3834002,
+          "visible_correlated_browser_epoch": 1794160677.3971999,
+          "source_to_visible_seconds_bounds": [
+            1.9671854972839355,
+            3.5026791095733643
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "919cc88e-186c-4c07-90ee-a440bf4815b4",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160676.3834002,
+          "visible_correlated_browser_epoch": 1794160677.3971999,
+          "source_to_visible_seconds_bounds": [
+            1.9671854972839355,
+            3.5026791095733643
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "79e12e95-f29c-42be-8669-42bd1d5e042f",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160676.3834002,
+          "visible_correlated_browser_epoch": 1794160677.3971999,
+          "source_to_visible_seconds_bounds": [
+            1.9671854972839355,
+            3.5026791095733643
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "6fc21fec-5db1-4aae-b988-442af7f75967",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160675.3971002,
+          "visible_correlated_browser_epoch": 1794160676.3834002,
+          "source_to_visible_seconds_bounds": [
+            0.7706623077392578,
+            0.7706623077392578
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:57:55",
+          "visible_browser_epoch": 1794160676.9819
+        },
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:57:55",
+          "visible_browser_epoch": 1794160676.9819
+        },
+        {
+          "id": "bdfdbeee-c5f8-423b-b96d-debe6e164309",
+          "last_seen_displayed": "08-11-2026, 14:57:55",
+          "visible_browser_epoch": 1794160677.8537
+        },
+        {
+          "id": "c17559a7-9479-457d-8461-bd669fc0563c",
+          "last_seen_displayed": "08-11-2026, 14:57:55",
+          "visible_browser_epoch": 1794160677.8537
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        4.700651168823242,
+        4.972978830337524
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        3.4374852180480957,
+        3.709812879562378
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        1.9671854972839355,
+        3.5026791095733643
+      ],
+      "first_ssh_to_all_links_seconds": 4.093573
+    },
+    {
+      "trial": 8,
+      "snapshot_sha256": "3b662a874c1f0701e4367ea5e623bfd65d963429aa53f564c253fb31484982e5",
+      "metrics": [
+        {
+          "id": "df0118a6-1c23-4011-9872-7fc495d06410",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160694.3975,
+          "visible_correlated_browser_epoch": 1794160695.4252,
+          "source_to_visible_seconds_bounds": [
+            0.8968052864074707,
+            2.445063829421997
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "c2e9b64a-25a5-4b9e-bb3b-45c5dc6e050b",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160694.3975,
+          "visible_correlated_browser_epoch": 1794160695.4252,
+          "source_to_visible_seconds_bounds": [
+            0.8968052864074707,
+            2.445063829421997
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "9a86f0e9-f2e3-410e-be66-8d0ba056564e",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160694.3975,
+          "visible_correlated_browser_epoch": 1794160695.4252,
+          "source_to_visible_seconds_bounds": [
+            0.8968052864074707,
+            2.445063829421997
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "890b46ed-020d-4689-9f8e-9ca813f632f9",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160694.3975,
+          "visible_correlated_browser_epoch": 1794160695.4252,
+          "source_to_visible_seconds_bounds": [
+            0.8968052864074707,
+            2.445063829421997
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "df931bc5-05ce-4e66-846f-313b5efaa0bc",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160694.3975,
+          "visible_correlated_browser_epoch": 1794160695.4252,
+          "source_to_visible_seconds_bounds": [
+            0.8968052864074707,
+            2.445063829421997
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "88c11435-b0fd-46ba-9bc8-0d1d709298d7",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160694.3975,
+          "visible_correlated_browser_epoch": 1794160695.4252,
+          "source_to_visible_seconds_bounds": [
+            0.6815409660339355,
+            0.6815409660339355
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:58:14",
+          "visible_browser_epoch": 1794160695.8483999
+        },
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:58:14",
+          "visible_browser_epoch": 1794160695.8483999
+        },
+        {
+          "id": "71ef5024-7043-457c-a98e-7b310e05767d",
+          "last_seen_displayed": "08-11-2026, 14:58:13",
+          "visible_browser_epoch": 1794160695.8483999
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        3.62363600730896,
+        3.895963668823242
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        2.347705125808716,
+        2.620032787322998
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        0.8968052864074707,
+        2.445063829421997
+      ],
+      "first_ssh_to_all_links_seconds": 3.055686
+    },
+    {
+      "trial": 9,
+      "snapshot_sha256": "8c9e165f8fe49d406c0b741aa13c601f9069826800a28be67503bd565ab9f54e",
+      "metrics": [
+        {
+          "id": "1937ba28-85fc-4660-a607-05aaf2a6371c",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160714.4036999,
+          "visible_correlated_browser_epoch": 1794160715.3955,
+          "source_to_visible_seconds_bounds": [
+            1.5718700885772705,
+            3.1089887619018555
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "461e2572-7967-40d1-b49e-b18f88430e46",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160714.4036999,
+          "visible_correlated_browser_epoch": 1794160715.3955,
+          "source_to_visible_seconds_bounds": [
+            1.5718700885772705,
+            3.1089887619018555
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "adcd41ac-e71b-4eb3-bc8d-e8788c5a9c45",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160714.4036999,
+          "visible_correlated_browser_epoch": 1794160715.3955,
+          "source_to_visible_seconds_bounds": [
+            1.5718700885772705,
+            3.1089887619018555
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "8e56fce1-68d6-44aa-8693-a099782ce941",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160714.4036999,
+          "visible_correlated_browser_epoch": 1794160715.3955,
+          "source_to_visible_seconds_bounds": [
+            1.5718700885772705,
+            3.1089887619018555
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "00f6adc6-d64c-4256-b7d6-278aa4be3b5a",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160714.4036999,
+          "visible_correlated_browser_epoch": 1794160715.3955,
+          "source_to_visible_seconds_bounds": [
+            1.5718700885772705,
+            3.1089887619018555
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "ce2dacce-f0dd-4e53-9ba1-6f8a00d1c2c1",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160714.4036999,
+          "visible_correlated_browser_epoch": 1794160715.3955,
+          "source_to_visible_seconds_bounds": [
+            1.3664588928222656,
+            1.3664588928222656
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:58:33",
+          "visible_browser_epoch": 1794160715.9372
+        },
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:58:33",
+          "visible_browser_epoch": 1794160715.9372
+        },
+        {
+          "id": "54796de0-7bd5-4ab3-9d99-7f63c25a24d6",
+          "last_seen_displayed": "08-11-2026, 14:58:33",
+          "visible_browser_epoch": 1794160715.9372
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        4.370161294937134,
+        4.642488956451416
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        3.105370283126831,
+        3.3776979446411133
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        1.5718700885772705,
+        3.1089887619018555
+      ],
+      "first_ssh_to_all_links_seconds": 3.694426
+    },
+    {
+      "trial": 10,
+      "snapshot_sha256": "838927f7c9b63aaf05701619d15b6ef21cf028d028c37407c8e963266c08719a",
+      "metrics": [
+        {
+          "id": "0bff7934-3983-4367-a8ba-63ab4d7f9bba",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160730.4283001,
+          "visible_correlated_browser_epoch": 1794160731.4148002,
+          "source_to_visible_seconds_bounds": [
+            0.1256883144378662,
+            1.6538281440734863
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "91e70a2b-1b77-4d3f-9991-4e2c63f3f38a",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160730.4283001,
+          "visible_correlated_browser_epoch": 1794160731.4148002,
+          "source_to_visible_seconds_bounds": [
+            0.1256883144378662,
+            1.6538281440734863
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "53f7b84c-219f-48bb-aa04-88a9ed292b1b",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160732.4116,
+          "visible_correlated_browser_epoch": 1794160734.5343,
+          "source_to_visible_seconds_bounds": [
+            2.1089882850646973,
+            3.6371281147003174
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "e24533dc-06b0-4418-bd63-a06ba699f379",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160732.4116,
+          "visible_correlated_browser_epoch": 1794160734.5343,
+          "source_to_visible_seconds_bounds": [
+            2.1089882850646973,
+            3.6371281147003174
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "e061327a-1e4b-48dc-bf96-303012653bcd",
+          "source": "wazuh",
+          "visible_browser_epoch": 1794160732.4116,
+          "visible_correlated_browser_epoch": 1794160734.5343,
+          "source_to_visible_seconds_bounds": [
+            2.1089882850646973,
+            3.6371281147003174
+          ],
+          "origin": "Whole five-SSH-attempt physical interval; conservative per-event origin, not Wazuh manager analysis timestamp"
+        },
+        {
+          "id": "9ab9bcea-f5a2-4b8e-90ec-926e0189d0c3",
+          "source": "pfsense-suricata",
+          "visible_browser_epoch": 1794160731.4148002,
+          "visible_correlated_browser_epoch": 1794160732.4116,
+          "source_to_visible_seconds_bounds": [
+            0.8056671619415283,
+            0.8056671619415283
+          ],
+          "origin": "Local UDP send-call start and same-host browser clock"
+        }
+      ],
+      "incident_rows": [
+        {
+          "id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "last_seen_displayed": "08-11-2026, 14:58:51",
+          "visible_browser_epoch": 1794160732.9855998
+        },
+        {
+          "id": "afc1922c-4dff-469e-9499-426621015729",
+          "last_seen_displayed": "08-11-2026, 14:58:51",
+          "visible_browser_epoch": 1794160732.9855998
+        },
+        {
+          "id": "cf001dc6-8a79-4a66-b514-b230bed981c3",
+          "last_seen_displayed": "08-11-2026, 14:58:51",
+          "visible_browser_epoch": 1794160734.5449
+        }
+      ],
+      "first_ssh_to_all_rendered_seconds_bounds": [
+        5.498100280761719,
+        5.770427942276001
+      ],
+      "last_ssh_to_all_rendered_seconds_bounds": [
+        4.242288112640381,
+        4.514615774154663
+      ],
+      "all_events_source_to_visible_seconds_bounds": [
+        2.1089882850646973,
+        3.6371281147003174
+      ],
+      "first_ssh_to_all_links_seconds": 4.204531
+    }
+  ],
+  "limitations": [
+    "Headless Chrome engine, not a physical display or human usability test.",
+    "A row within the viewport is measured after two animation frames; incident detail evidence is checked separately.",
+    "Primary scenario origin is first SSH attempt start; last-attempt timing is secondary and never replaces it.",
+    "Per-Wazuh-event physical occurrence is conservatively bounded by the complete five-attempt interval; native manager analysis timestamp is not substituted.",
+    "Pre/post SSH clock-offset bounds include transport/scheduling uncertainty.",
+    "Specific IDS diagnostic signature and retained correlation windows; not general attack accuracy or independent cold-start cases.",
+    "These trials do not measure a segment outage or availability power-off."
+  ]
+}

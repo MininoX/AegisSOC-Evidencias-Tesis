@@ -1,0 +1,3147 @@
+{
+  "kind": "verified ten real SSH/diagnostic-IDS-marker repetitions with warm correlation context",
+  "generated_utc": "2026-11-08T17:23:21.099564+00:00",
+  "version": "1.16.6",
+  "completed_trials": 10,
+  "unique_normalized_events": 60,
+  "counts": {
+    "ssh_attempts": 50,
+    "distinct_native_ssh_source_ports": 50,
+    "native_wazuh_alerts": 50,
+    "normalized_wazuh_alerts": 50,
+    "native_ids_alerts": 10,
+    "normalized_ids_alerts": 10,
+    "tp": 123,
+    "fn": 0,
+    "fp": 0
+  },
+  "precision_percent_in_sample": 100,
+  "recall_percent_in_sample": 100,
+  "timings": {
+    "first_ssh_start_to_all_links_seconds": {
+      "samples": 10,
+      "median": 6.409143,
+      "minimum": 5.322346,
+      "maximum": 6.928217
+    },
+    "last_ssh_end_to_all_links_seconds": {
+      "samples": 10,
+      "median": 5.1488825,
+      "minimum": 4.065871,
+      "maximum": 5.669047
+    }
+  },
+  "per_rule": {
+    "SURICATA_HIGH_ALERT": {
+      "links": 10,
+      "median_persistence_to_link_seconds": 0.920231
+    },
+    "WAZUH_AUTH_FAILURE_BURST": {
+      "links": 50,
+      "median_persistence_to_link_seconds": 2.882425
+    },
+    "WAZUH_HIGH_SEVERITY": {
+      "links": 3,
+      "median_persistence_to_link_seconds": 0.952869
+    },
+    "WAZUH_SURICATA_SAME_ASSET": {
+      "links": 60,
+      "median_persistence_to_link_seconds": 0.9293119999999999
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "snapshot_file": "security-series-01-trial-01-snapshot.jsonl",
+      "snapshot_sha256": "d5bc4feaa24be1b64f38225140af9b01cf1ba92d43eb6e22a325862c33cad1c9",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "509421b2-dd13-4ff7-93a1-71770bf0e11f",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158369.33567855",
+          "occurred_at": "2026-11-08T14:19:29.394-03:00",
+          "received_at": "2026-11-08T14:19:30.12755-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_01",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "24f78bb7-a9ae-4c4b-a91a-502f5be041ba",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158369.33568412",
+          "occurred_at": "2026-11-08T14:19:29.435-03:00",
+          "received_at": "2026-11-08T14:19:30.130544-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_01",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "480d6beb-d4a5-46d6-beb9-bfc5df13be4b",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158369.33568969",
+          "occurred_at": "2026-11-08T14:19:29.435-03:00",
+          "received_at": "2026-11-08T14:19:30.13316-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_01",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "ac89bd40-dc9b-42da-977a-360a5dc53368",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158369.33569526",
+          "occurred_at": "2026-11-08T14:19:29.435-03:00",
+          "received_at": "2026-11-08T14:19:32.058008-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_01",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "8b1621e5-e5c1-44b3-9d11-0e66ff75d91f",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158371.33582640",
+          "occurred_at": "2026-11-08T14:19:31.344-03:00",
+          "received_at": "2026-11-08T14:19:34.058864-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_01",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "a731f72a-36a4-452e-b8df-62ee4273fe8e",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:75c880a69ec578f2118e7acce42f9df5e3327e92b11fb71337429f7ebd4c0dc7",
+          "occurred_at": "2026-11-08T14:19:29-03:00",
+          "received_at": "2026-11-08T14:19:30.064065-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 57410,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "a731f72a-36a4-452e-b8df-62ee4273fe8e",
+          "added_at": "2026-11-08T14:19:30.984888-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "24f78bb7-a9ae-4c4b-a91a-502f5be041ba",
+          "added_at": "2026-11-08T14:19:30.994064-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "480d6beb-d4a5-46d6-beb9-bfc5df13be4b",
+          "added_at": "2026-11-08T14:19:30.994064-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "509421b2-dd13-4ff7-93a1-71770bf0e11f",
+          "added_at": "2026-11-08T14:19:30.994064-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "a731f72a-36a4-452e-b8df-62ee4273fe8e",
+          "added_at": "2026-11-08T14:19:30.994064-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "ac89bd40-dc9b-42da-977a-360a5dc53368",
+          "added_at": "2026-11-08T14:19:32.990121-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "8b1621e5-e5c1-44b3-9d11-0e66ff75d91f",
+          "added_at": "2026-11-08T14:19:34.989274-03:00"
+        },
+        {
+          "incident_id": "1d5f250f-124a-448f-87b4-8c4a52afebf2",
+          "incident_number": 64,
+          "created_at": "2026-11-08T14:19:35.008346-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "24f78bb7-a9ae-4c4b-a91a-502f5be041ba",
+          "added_at": "2026-11-08T14:19:35.008346-03:00"
+        },
+        {
+          "incident_id": "1d5f250f-124a-448f-87b4-8c4a52afebf2",
+          "incident_number": 64,
+          "created_at": "2026-11-08T14:19:35.008346-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "480d6beb-d4a5-46d6-beb9-bfc5df13be4b",
+          "added_at": "2026-11-08T14:19:35.008346-03:00"
+        },
+        {
+          "incident_id": "1d5f250f-124a-448f-87b4-8c4a52afebf2",
+          "incident_number": 64,
+          "created_at": "2026-11-08T14:19:35.008346-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "509421b2-dd13-4ff7-93a1-71770bf0e11f",
+          "added_at": "2026-11-08T14:19:35.008346-03:00"
+        },
+        {
+          "incident_id": "1d5f250f-124a-448f-87b4-8c4a52afebf2",
+          "incident_number": 64,
+          "created_at": "2026-11-08T14:19:35.008346-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "8b1621e5-e5c1-44b3-9d11-0e66ff75d91f",
+          "added_at": "2026-11-08T14:19:35.008346-03:00"
+        },
+        {
+          "incident_id": "1d5f250f-124a-448f-87b4-8c4a52afebf2",
+          "incident_number": 64,
+          "created_at": "2026-11-08T14:19:35.008346-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "ac89bd40-dc9b-42da-977a-360a5dc53368",
+          "added_at": "2026-11-08T14:19:35.008346-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 6.736853,
+      "last_ssh_end_to_all_links_seconds": 5.462877
+    },
+    {
+      "trial": 2,
+      "snapshot_file": "security-series-01-trial-02-snapshot.jsonl",
+      "snapshot_sha256": "bf07337abe9294f8ba367f766f4d29e6c4962a310af09a3fbd7d4e7813bffa67",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 13,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "5fe55548-57c4-465d-b645-c9e49106d363",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158391.33663003",
+          "occurred_at": "2026-11-08T14:19:51.418-03:00",
+          "received_at": "2026-11-08T14:19:54.059184-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_02",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "80f50cb9-af2f-43b8-a44b-96c20c138cd1",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158391.33663560",
+          "occurred_at": "2026-11-08T14:19:51.418-03:00",
+          "received_at": "2026-11-08T14:19:54.064402-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_02",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "36f04752-1aac-4160-9031-3ddf918d340f",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158391.33664117",
+          "occurred_at": "2026-11-08T14:19:51.418-03:00",
+          "received_at": "2026-11-08T14:19:54.069141-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_02",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "3a6c2f5e-3e75-488b-922e-5dcbb6695f25",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158393.33677611",
+          "occurred_at": "2026-11-08T14:19:53.362-03:00",
+          "received_at": "2026-11-08T14:19:56.058237-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "high",
+          "title": "sshd: brute force trying to get access to the system. Non existent user.",
+          "normalized_data": {
+            "user": "aegis_sec_trial_02",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5712",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 10,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failures"
+            ],
+            "authFailure": true,
+            "description": "sshd: brute force trying to get access to the system. Non existent user."
+          }
+        },
+        {
+          "id": "28c98879-5f66-4396-8ba8-93c2450831d4",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158393.33679009",
+          "occurred_at": "2026-11-08T14:19:53.366-03:00",
+          "received_at": "2026-11-08T14:19:56.062688-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_02",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "32d4c726-7091-4e4b-aedc-4da9b3aa41ab",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:c432140cd73c9d57817aeba87c2466c1c446b3f95e03bded80cb4ca8440fe3f8",
+          "occurred_at": "2026-11-08T14:19:52-03:00",
+          "received_at": "2026-11-08T14:19:54.064912-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 58723,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "32d4c726-7091-4e4b-aedc-4da9b3aa41ab",
+          "added_at": "2026-11-08T14:19:54.985053-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "32d4c726-7091-4e4b-aedc-4da9b3aa41ab",
+          "added_at": "2026-11-08T14:19:54.993146-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "36f04752-1aac-4160-9031-3ddf918d340f",
+          "added_at": "2026-11-08T14:19:54.993146-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "5fe55548-57c4-465d-b645-c9e49106d363",
+          "added_at": "2026-11-08T14:19:54.993146-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "80f50cb9-af2f-43b8-a44b-96c20c138cd1",
+          "added_at": "2026-11-08T14:19:54.993146-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "28c98879-5f66-4396-8ba8-93c2450831d4",
+          "added_at": "2026-11-08T14:19:56.993074-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "3a6c2f5e-3e75-488b-922e-5dcbb6695f25",
+          "added_at": "2026-11-08T14:19:56.993074-03:00"
+        },
+        {
+          "incident_id": "dbd001bb-245f-4768-a820-6d8a01a221ef",
+          "incident_number": 65,
+          "created_at": "2026-11-08T14:19:57.011106-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_HIGH_SEVERITY",
+          "event_id": "3a6c2f5e-3e75-488b-922e-5dcbb6695f25",
+          "added_at": "2026-11-08T14:19:57.011106-03:00"
+        },
+        {
+          "incident_id": "d96d4e03-9020-4bd4-bbbc-27e0b14daee1",
+          "incident_number": 66,
+          "created_at": "2026-11-08T14:19:57.017355-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "28c98879-5f66-4396-8ba8-93c2450831d4",
+          "added_at": "2026-11-08T14:19:57.017355-03:00"
+        },
+        {
+          "incident_id": "d96d4e03-9020-4bd4-bbbc-27e0b14daee1",
+          "incident_number": 66,
+          "created_at": "2026-11-08T14:19:57.017355-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "36f04752-1aac-4160-9031-3ddf918d340f",
+          "added_at": "2026-11-08T14:19:57.017355-03:00"
+        },
+        {
+          "incident_id": "d96d4e03-9020-4bd4-bbbc-27e0b14daee1",
+          "incident_number": 66,
+          "created_at": "2026-11-08T14:19:57.017355-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "3a6c2f5e-3e75-488b-922e-5dcbb6695f25",
+          "added_at": "2026-11-08T14:19:57.017355-03:00"
+        },
+        {
+          "incident_id": "d96d4e03-9020-4bd4-bbbc-27e0b14daee1",
+          "incident_number": 66,
+          "created_at": "2026-11-08T14:19:57.017355-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "5fe55548-57c4-465d-b645-c9e49106d363",
+          "added_at": "2026-11-08T14:19:57.017355-03:00"
+        },
+        {
+          "incident_id": "d96d4e03-9020-4bd4-bbbc-27e0b14daee1",
+          "incident_number": 66,
+          "created_at": "2026-11-08T14:19:57.017355-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "80f50cb9-af2f-43b8-a44b-96c20c138cd1",
+          "added_at": "2026-11-08T14:19:57.017355-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 6.564554,
+      "last_ssh_end_to_all_links_seconds": 5.292943
+    },
+    {
+      "trial": 3,
+      "snapshot_file": "security-series-01-trial-03-snapshot.jsonl",
+      "snapshot_sha256": "38ca09322fdf6589fcf1a7cf67290a047cb7a15647fb49876f317e3bba9ac653",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "d8f2b401-8595-48ec-8aa6-4f3c3047cf40",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158415.33769375",
+          "occurred_at": "2026-11-08T14:20:15.418-03:00",
+          "received_at": "2026-11-08T14:20:16.150394-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_03",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "4c658d15-eb4f-4b02-89fd-4ae1e964a943",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158415.33769932",
+          "occurred_at": "2026-11-08T14:20:15.418-03:00",
+          "received_at": "2026-11-08T14:20:16.153489-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_03",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "6f7a7b8b-6f43-4f2b-8d37-9914e469e11a",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158415.33770489",
+          "occurred_at": "2026-11-08T14:20:15.46-03:00",
+          "received_at": "2026-11-08T14:20:16.156264-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_03",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "fc7bd784-6522-4bcd-bb55-c96b61b368cf",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158415.33771046",
+          "occurred_at": "2026-11-08T14:20:15.46-03:00",
+          "received_at": "2026-11-08T14:20:18.061191-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_03",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "2037da3a-3d04-4851-aa96-eba06141cf3f",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158415.33771603",
+          "occurred_at": "2026-11-08T14:20:15.46-03:00",
+          "received_at": "2026-11-08T14:20:18.077565-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_03",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "1381713b-7646-43fe-a022-e26fb3fe0c46",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:9157836ab7a87f8a99d081ee7be07e2e009ec9142c82c16fb473969ff29e3f65",
+          "occurred_at": "2026-11-08T14:20:15-03:00",
+          "received_at": "2026-11-08T14:20:16.063848-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 38861,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "1381713b-7646-43fe-a022-e26fb3fe0c46",
+          "added_at": "2026-11-08T14:20:16.985548-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "1381713b-7646-43fe-a022-e26fb3fe0c46",
+          "added_at": "2026-11-08T14:20:16.994267-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "4c658d15-eb4f-4b02-89fd-4ae1e964a943",
+          "added_at": "2026-11-08T14:20:16.994267-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "6f7a7b8b-6f43-4f2b-8d37-9914e469e11a",
+          "added_at": "2026-11-08T14:20:16.994267-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "d8f2b401-8595-48ec-8aa6-4f3c3047cf40",
+          "added_at": "2026-11-08T14:20:16.994267-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "2037da3a-3d04-4851-aa96-eba06141cf3f",
+          "added_at": "2026-11-08T14:20:18.993698-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "fc7bd784-6522-4bcd-bb55-c96b61b368cf",
+          "added_at": "2026-11-08T14:20:18.993698-03:00"
+        },
+        {
+          "incident_id": "5ed8fe17-e7d7-48c1-9b18-78b05ff9f398",
+          "incident_number": 67,
+          "created_at": "2026-11-08T14:20:19.033779-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "2037da3a-3d04-4851-aa96-eba06141cf3f",
+          "added_at": "2026-11-08T14:20:19.033779-03:00"
+        },
+        {
+          "incident_id": "5ed8fe17-e7d7-48c1-9b18-78b05ff9f398",
+          "incident_number": 67,
+          "created_at": "2026-11-08T14:20:19.033779-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "4c658d15-eb4f-4b02-89fd-4ae1e964a943",
+          "added_at": "2026-11-08T14:20:19.033779-03:00"
+        },
+        {
+          "incident_id": "5ed8fe17-e7d7-48c1-9b18-78b05ff9f398",
+          "incident_number": 67,
+          "created_at": "2026-11-08T14:20:19.033779-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "6f7a7b8b-6f43-4f2b-8d37-9914e469e11a",
+          "added_at": "2026-11-08T14:20:19.033779-03:00"
+        },
+        {
+          "incident_id": "5ed8fe17-e7d7-48c1-9b18-78b05ff9f398",
+          "incident_number": 67,
+          "created_at": "2026-11-08T14:20:19.033779-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "d8f2b401-8595-48ec-8aa6-4f3c3047cf40",
+          "added_at": "2026-11-08T14:20:19.033779-03:00"
+        },
+        {
+          "incident_id": "5ed8fe17-e7d7-48c1-9b18-78b05ff9f398",
+          "incident_number": 67,
+          "created_at": "2026-11-08T14:20:19.033779-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "fc7bd784-6522-4bcd-bb55-c96b61b368cf",
+          "added_at": "2026-11-08T14:20:19.033779-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 5.322346,
+      "last_ssh_end_to_all_links_seconds": 4.065871
+    },
+    {
+      "trial": 4,
+      "snapshot_file": "security-series-01-trial-04-snapshot.jsonl",
+      "snapshot_sha256": "22c23b7c546e187ce577c40d342bbd77bd8e89d812aa827aa44ab7eff4dd2b8c",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "8773430b-74b8-40dd-9a6c-5bf668e7b948",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158433.33854301",
+          "occurred_at": "2026-11-08T14:20:33.402-03:00",
+          "received_at": "2026-11-08T14:20:36.057367-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_04",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "049f0b02-0a43-4dbc-a8e7-d52bb4f7d404",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158433.33854858",
+          "occurred_at": "2026-11-08T14:20:33.402-03:00",
+          "received_at": "2026-11-08T14:20:36.060488-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_04",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "91f4e1b3-d1f7-4dac-941a-7f774c76034a",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158433.33855415",
+          "occurred_at": "2026-11-08T14:20:33.402-03:00",
+          "received_at": "2026-11-08T14:20:36.064564-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_04",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "d917542f-5b99-402a-9e39-f2d0a9b7a430",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158435.33868529",
+          "occurred_at": "2026-11-08T14:20:35.354-03:00",
+          "received_at": "2026-11-08T14:20:38.069071-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_04",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "6f8fb17e-5efa-46dc-bb88-427164b33605",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158435.33869086",
+          "occurred_at": "2026-11-08T14:20:35.359-03:00",
+          "received_at": "2026-11-08T14:20:38.090091-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_04",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "71ed2517-4b44-4a17-a684-61cafce82e34",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:6a46250feeeedc29de3ec800b3275958ae459a1b4058ad0c80c7e45917882cb5",
+          "occurred_at": "2026-11-08T14:20:34-03:00",
+          "received_at": "2026-11-08T14:20:36.063631-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 55652,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "71ed2517-4b44-4a17-a684-61cafce82e34",
+          "added_at": "2026-11-08T14:20:36.985939-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "049f0b02-0a43-4dbc-a8e7-d52bb4f7d404",
+          "added_at": "2026-11-08T14:20:36.997826-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "71ed2517-4b44-4a17-a684-61cafce82e34",
+          "added_at": "2026-11-08T14:20:36.997826-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "8773430b-74b8-40dd-9a6c-5bf668e7b948",
+          "added_at": "2026-11-08T14:20:36.997826-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "91f4e1b3-d1f7-4dac-941a-7f774c76034a",
+          "added_at": "2026-11-08T14:20:36.997826-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "6f8fb17e-5efa-46dc-bb88-427164b33605",
+          "added_at": "2026-11-08T14:20:38.997925-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "d917542f-5b99-402a-9e39-f2d0a9b7a430",
+          "added_at": "2026-11-08T14:20:38.997925-03:00"
+        },
+        {
+          "incident_id": "3396b2b6-5374-43c8-82a7-07e8d307f57a",
+          "incident_number": 68,
+          "created_at": "2026-11-08T14:20:39.026171-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "049f0b02-0a43-4dbc-a8e7-d52bb4f7d404",
+          "added_at": "2026-11-08T14:20:39.026171-03:00"
+        },
+        {
+          "incident_id": "3396b2b6-5374-43c8-82a7-07e8d307f57a",
+          "incident_number": 68,
+          "created_at": "2026-11-08T14:20:39.026171-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "6f8fb17e-5efa-46dc-bb88-427164b33605",
+          "added_at": "2026-11-08T14:20:39.026171-03:00"
+        },
+        {
+          "incident_id": "3396b2b6-5374-43c8-82a7-07e8d307f57a",
+          "incident_number": 68,
+          "created_at": "2026-11-08T14:20:39.026171-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "8773430b-74b8-40dd-9a6c-5bf668e7b948",
+          "added_at": "2026-11-08T14:20:39.026171-03:00"
+        },
+        {
+          "incident_id": "3396b2b6-5374-43c8-82a7-07e8d307f57a",
+          "incident_number": 68,
+          "created_at": "2026-11-08T14:20:39.026171-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "91f4e1b3-d1f7-4dac-941a-7f774c76034a",
+          "added_at": "2026-11-08T14:20:39.026171-03:00"
+        },
+        {
+          "incident_id": "3396b2b6-5374-43c8-82a7-07e8d307f57a",
+          "incident_number": 68,
+          "created_at": "2026-11-08T14:20:39.026171-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "d917542f-5b99-402a-9e39-f2d0a9b7a430",
+          "added_at": "2026-11-08T14:20:39.026171-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 6.616896,
+      "last_ssh_end_to_all_links_seconds": 5.34723
+    },
+    {
+      "trial": 5,
+      "snapshot_file": "security-series-01-trial-05-snapshot.jsonl",
+      "snapshot_sha256": "7e0df746f998f502a804d4fa631974f2b03c2335794acb367f2348a807f23ae4",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "c88b168c-dd8e-49ff-aff5-df7c2c5fbc93",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158455.33947897",
+          "occurred_at": "2026-11-08T14:20:55.401-03:00",
+          "received_at": "2026-11-08T14:20:58.059525-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_05",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "475135b1-e8aa-4df9-b117-bdb7e4d5167b",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158455.33948454",
+          "occurred_at": "2026-11-08T14:20:55.401-03:00",
+          "received_at": "2026-11-08T14:20:58.06817-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_05",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "a0e19557-5ccd-4af3-8f61-7dfe48d5ac8c",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158457.33963500",
+          "occurred_at": "2026-11-08T14:20:57.383-03:00",
+          "received_at": "2026-11-08T14:21:00.05809-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_05",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "be6b1532-b112-4082-a34a-647e7a0802b8",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158457.33964057",
+          "occurred_at": "2026-11-08T14:20:57.387-03:00",
+          "received_at": "2026-11-08T14:21:00.061318-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_05",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "e3a51e26-96b6-4716-913d-ded45b17dc23",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158457.33964614",
+          "occurred_at": "2026-11-08T14:20:57.392-03:00",
+          "received_at": "2026-11-08T14:21:00.065775-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_05",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "63374b64-cddc-48ca-9f4a-a48a741a2701",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:c76f197598efd807a58189b90c9448a8753e9d4492cd8a2f83fc47105fbf630e",
+          "occurred_at": "2026-11-08T14:20:56-03:00",
+          "received_at": "2026-11-08T14:20:58.06456-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 38563,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "63374b64-cddc-48ca-9f4a-a48a741a2701",
+          "added_at": "2026-11-08T14:20:58.984881-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "475135b1-e8aa-4df9-b117-bdb7e4d5167b",
+          "added_at": "2026-11-08T14:20:58.996452-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "63374b64-cddc-48ca-9f4a-a48a741a2701",
+          "added_at": "2026-11-08T14:20:58.996452-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "c88b168c-dd8e-49ff-aff5-df7c2c5fbc93",
+          "added_at": "2026-11-08T14:20:58.996452-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "a0e19557-5ccd-4af3-8f61-7dfe48d5ac8c",
+          "added_at": "2026-11-08T14:21:00.993064-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "be6b1532-b112-4082-a34a-647e7a0802b8",
+          "added_at": "2026-11-08T14:21:00.993064-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "e3a51e26-96b6-4716-913d-ded45b17dc23",
+          "added_at": "2026-11-08T14:21:00.993064-03:00"
+        },
+        {
+          "incident_id": "5685ce72-7821-41e5-8534-83ba4174ba15",
+          "incident_number": 69,
+          "created_at": "2026-11-08T14:21:01.027008-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "475135b1-e8aa-4df9-b117-bdb7e4d5167b",
+          "added_at": "2026-11-08T14:21:01.027008-03:00"
+        },
+        {
+          "incident_id": "5685ce72-7821-41e5-8534-83ba4174ba15",
+          "incident_number": 69,
+          "created_at": "2026-11-08T14:21:01.027008-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "a0e19557-5ccd-4af3-8f61-7dfe48d5ac8c",
+          "added_at": "2026-11-08T14:21:01.027008-03:00"
+        },
+        {
+          "incident_id": "5685ce72-7821-41e5-8534-83ba4174ba15",
+          "incident_number": 69,
+          "created_at": "2026-11-08T14:21:01.027008-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "be6b1532-b112-4082-a34a-647e7a0802b8",
+          "added_at": "2026-11-08T14:21:01.027008-03:00"
+        },
+        {
+          "incident_id": "5685ce72-7821-41e5-8534-83ba4174ba15",
+          "incident_number": 69,
+          "created_at": "2026-11-08T14:21:01.027008-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "c88b168c-dd8e-49ff-aff5-df7c2c5fbc93",
+          "added_at": "2026-11-08T14:21:01.027008-03:00"
+        },
+        {
+          "incident_id": "5685ce72-7821-41e5-8534-83ba4174ba15",
+          "incident_number": 69,
+          "created_at": "2026-11-08T14:21:01.027008-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "e3a51e26-96b6-4716-913d-ded45b17dc23",
+          "added_at": "2026-11-08T14:21:01.027008-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 6.253732,
+      "last_ssh_end_to_all_links_seconds": 5.004822
+    },
+    {
+      "trial": 6,
+      "snapshot_file": "security-series-01-trial-06-snapshot.jsonl",
+      "snapshot_sha256": "d8ca7f2b6b1c3251aa47ab459f389bfb9d3b263932a7011ab8a4ba5a11c2add8",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 13,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "0748a095-f2c7-44fd-a40b-77865627d2a2",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158477.34040083",
+          "occurred_at": "2026-11-08T14:21:17.402-03:00",
+          "received_at": "2026-11-08T14:21:20.060339-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_06",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "f4d63dc2-0dba-4bb2-9236-791a5bd8ccf1",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158477.34040640",
+          "occurred_at": "2026-11-08T14:21:17.402-03:00",
+          "received_at": "2026-11-08T14:21:20.069203-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "high",
+          "title": "sshd: brute force trying to get access to the system. Non existent user.",
+          "normalized_data": {
+            "user": "aegis_sec_trial_06",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5712",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 10,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failures"
+            ],
+            "authFailure": true,
+            "description": "sshd: brute force trying to get access to the system. Non existent user."
+          }
+        },
+        {
+          "id": "d4aef64c-062b-470d-9c85-b4693211efed",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158479.34054750",
+          "occurred_at": "2026-11-08T14:21:19.384-03:00",
+          "received_at": "2026-11-08T14:21:22.060007-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_06",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "18d5529d-0291-4e5a-80a5-e71bddd21217",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158479.34055307",
+          "occurred_at": "2026-11-08T14:21:19.388-03:00",
+          "received_at": "2026-11-08T14:21:22.065988-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_06",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "150e0a48-f3a3-472a-8a74-e021fdbbe9f2",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158479.34055864",
+          "occurred_at": "2026-11-08T14:21:19.393-03:00",
+          "received_at": "2026-11-08T14:21:22.069625-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_06",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "848edf7a-082d-41f6-801b-380c5d96ac08",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:433f2d3da88e91d1a91d1c9a74aaffc9d5367721d7ff9761ea08967a9ff37b69",
+          "occurred_at": "2026-11-08T14:21:18-03:00",
+          "received_at": "2026-11-08T14:21:20.06901-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 58596,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "848edf7a-082d-41f6-801b-380c5d96ac08",
+          "added_at": "2026-11-08T14:21:20.986395-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "0748a095-f2c7-44fd-a40b-77865627d2a2",
+          "added_at": "2026-11-08T14:21:20.99734-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "848edf7a-082d-41f6-801b-380c5d96ac08",
+          "added_at": "2026-11-08T14:21:20.99734-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "f4d63dc2-0dba-4bb2-9236-791a5bd8ccf1",
+          "added_at": "2026-11-08T14:21:20.99734-03:00"
+        },
+        {
+          "incident_id": "dbd001bb-245f-4768-a820-6d8a01a221ef",
+          "incident_number": 65,
+          "created_at": "2026-11-08T14:19:57.011106-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_HIGH_SEVERITY",
+          "event_id": "f4d63dc2-0dba-4bb2-9236-791a5bd8ccf1",
+          "added_at": "2026-11-08T14:21:21.028247-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "150e0a48-f3a3-472a-8a74-e021fdbbe9f2",
+          "added_at": "2026-11-08T14:21:22.993685-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "18d5529d-0291-4e5a-80a5-e71bddd21217",
+          "added_at": "2026-11-08T14:21:22.993685-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "d4aef64c-062b-470d-9c85-b4693211efed",
+          "added_at": "2026-11-08T14:21:22.993685-03:00"
+        },
+        {
+          "incident_id": "0864d87d-9192-431b-b1aa-fc9d5e6a0a1c",
+          "incident_number": 70,
+          "created_at": "2026-11-08T14:21:23.031891-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "0748a095-f2c7-44fd-a40b-77865627d2a2",
+          "added_at": "2026-11-08T14:21:23.031891-03:00"
+        },
+        {
+          "incident_id": "0864d87d-9192-431b-b1aa-fc9d5e6a0a1c",
+          "incident_number": 70,
+          "created_at": "2026-11-08T14:21:23.031891-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "150e0a48-f3a3-472a-8a74-e021fdbbe9f2",
+          "added_at": "2026-11-08T14:21:23.031891-03:00"
+        },
+        {
+          "incident_id": "0864d87d-9192-431b-b1aa-fc9d5e6a0a1c",
+          "incident_number": 70,
+          "created_at": "2026-11-08T14:21:23.031891-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "18d5529d-0291-4e5a-80a5-e71bddd21217",
+          "added_at": "2026-11-08T14:21:23.031891-03:00"
+        },
+        {
+          "incident_id": "0864d87d-9192-431b-b1aa-fc9d5e6a0a1c",
+          "incident_number": 70,
+          "created_at": "2026-11-08T14:21:23.031891-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "d4aef64c-062b-470d-9c85-b4693211efed",
+          "added_at": "2026-11-08T14:21:23.031891-03:00"
+        },
+        {
+          "incident_id": "0864d87d-9192-431b-b1aa-fc9d5e6a0a1c",
+          "incident_number": 70,
+          "created_at": "2026-11-08T14:21:23.031891-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "f4d63dc2-0dba-4bb2-9236-791a5bd8ccf1",
+          "added_at": "2026-11-08T14:21:23.031891-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 6.119785,
+      "last_ssh_end_to_all_links_seconds": 4.828444
+    },
+    {
+      "trial": 7,
+      "snapshot_file": "security-series-01-trial-07-snapshot.jsonl",
+      "snapshot_sha256": "2a45f9b90d27934870410afcd52b76e17689b3c15b9cad860656d41d40894318",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "bd0a9e44-1b9c-496a-b710-6b5778c30c64",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158499.34147959",
+          "occurred_at": "2026-11-08T14:21:39.403-03:00",
+          "received_at": "2026-11-08T14:21:40.147009-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_07",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "9ce3d71c-4d2d-471c-ae35-ece38071cacc",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158499.34148516",
+          "occurred_at": "2026-11-08T14:21:39.444-03:00",
+          "received_at": "2026-11-08T14:21:40.150186-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_07",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "02bb0b09-98aa-49aa-b098-656c09ff83b3",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158499.34149073",
+          "occurred_at": "2026-11-08T14:21:39.444-03:00",
+          "received_at": "2026-11-08T14:21:40.153095-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_07",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "0b94cec3-e7b1-4725-ba38-cbf696bb8a04",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158499.34149630",
+          "occurred_at": "2026-11-08T14:21:39.444-03:00",
+          "received_at": "2026-11-08T14:21:42.063202-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_07",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "7e941ff5-f635-4836-a008-2a9ac10587c9",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158501.34161572",
+          "occurred_at": "2026-11-08T14:21:41.353-03:00",
+          "received_at": "2026-11-08T14:21:44.05912-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_07",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "49a68538-7af1-4112-990e-a8777809e9ab",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:3ded95cccff87883c8f99282f9176ce353846ed39e2d571c2e00ec3eaa617775",
+          "occurred_at": "2026-11-08T14:21:39-03:00",
+          "received_at": "2026-11-08T14:21:40.067103-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 33347,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "49a68538-7af1-4112-990e-a8777809e9ab",
+          "added_at": "2026-11-08T14:21:40.98521-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "02bb0b09-98aa-49aa-b098-656c09ff83b3",
+          "added_at": "2026-11-08T14:21:40.999801-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "49a68538-7af1-4112-990e-a8777809e9ab",
+          "added_at": "2026-11-08T14:21:40.999801-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "9ce3d71c-4d2d-471c-ae35-ece38071cacc",
+          "added_at": "2026-11-08T14:21:40.999801-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "bd0a9e44-1b9c-496a-b710-6b5778c30c64",
+          "added_at": "2026-11-08T14:21:40.999801-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "0b94cec3-e7b1-4725-ba38-cbf696bb8a04",
+          "added_at": "2026-11-08T14:21:42.994286-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "7e941ff5-f635-4836-a008-2a9ac10587c9",
+          "added_at": "2026-11-08T14:21:44.997536-03:00"
+        },
+        {
+          "incident_id": "ed1ab85a-e6b7-4fcc-ba98-ba2b1a51bd09",
+          "incident_number": 71,
+          "created_at": "2026-11-08T14:21:45.032883-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "02bb0b09-98aa-49aa-b098-656c09ff83b3",
+          "added_at": "2026-11-08T14:21:45.032883-03:00"
+        },
+        {
+          "incident_id": "ed1ab85a-e6b7-4fcc-ba98-ba2b1a51bd09",
+          "incident_number": 71,
+          "created_at": "2026-11-08T14:21:45.032883-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "0b94cec3-e7b1-4725-ba38-cbf696bb8a04",
+          "added_at": "2026-11-08T14:21:45.032883-03:00"
+        },
+        {
+          "incident_id": "ed1ab85a-e6b7-4fcc-ba98-ba2b1a51bd09",
+          "incident_number": 71,
+          "created_at": "2026-11-08T14:21:45.032883-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "7e941ff5-f635-4836-a008-2a9ac10587c9",
+          "added_at": "2026-11-08T14:21:45.032883-03:00"
+        },
+        {
+          "incident_id": "ed1ab85a-e6b7-4fcc-ba98-ba2b1a51bd09",
+          "incident_number": 71,
+          "created_at": "2026-11-08T14:21:45.032883-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "9ce3d71c-4d2d-471c-ae35-ece38071cacc",
+          "added_at": "2026-11-08T14:21:45.032883-03:00"
+        },
+        {
+          "incident_id": "ed1ab85a-e6b7-4fcc-ba98-ba2b1a51bd09",
+          "incident_number": 71,
+          "created_at": "2026-11-08T14:21:45.032883-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "bd0a9e44-1b9c-496a-b710-6b5778c30c64",
+          "added_at": "2026-11-08T14:21:45.032883-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 6.828121,
+      "last_ssh_end_to_all_links_seconds": 5.562868
+    },
+    {
+      "trial": 8,
+      "snapshot_file": "security-series-01-trial-08-snapshot.jsonl",
+      "snapshot_sha256": "08e0fe4a1d24fba47fc54912281d6a110cf8c4907401a5d0c4ea4d44b3b2b217",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "5646a648-c4ba-4ee8-a773-5b0f906fb868",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158521.34238831",
+          "occurred_at": "2026-11-08T14:22:01.387-03:00",
+          "received_at": "2026-11-08T14:22:04.058074-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_08",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "17f88615-517e-4c0f-b327-0dc49e46d190",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158523.34255520",
+          "occurred_at": "2026-11-08T14:22:03.405-03:00",
+          "received_at": "2026-11-08T14:22:04.158894-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_08",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "e9abd0b5-6787-4d82-a505-f56aefb8f7b8",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158523.34256077",
+          "occurred_at": "2026-11-08T14:22:03.445-03:00",
+          "received_at": "2026-11-08T14:22:04.161597-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_08",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "23df69e7-ee42-4433-a8b0-98e93ba783c2",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158523.34256634",
+          "occurred_at": "2026-11-08T14:22:03.445-03:00",
+          "received_at": "2026-11-08T14:22:04.164329-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_08",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "da63a325-2ef3-4956-8be2-d6d56897b563",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158523.34257191",
+          "occurred_at": "2026-11-08T14:22:03.445-03:00",
+          "received_at": "2026-11-08T14:22:06.060037-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_08",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "fe61618c-0b05-4a46-8ad5-f3b6d3537d04",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:cb8fcc31aa8a803d18013a48a47aa7f5a6a9d9230e0e9599fd8698e3f1f07e2f",
+          "occurred_at": "2026-11-08T14:22:02-03:00",
+          "received_at": "2026-11-08T14:22:04.065431-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 50126,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "fe61618c-0b05-4a46-8ad5-f3b6d3537d04",
+          "added_at": "2026-11-08T14:22:04.985046-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "17f88615-517e-4c0f-b327-0dc49e46d190",
+          "added_at": "2026-11-08T14:22:04.997724-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "23df69e7-ee42-4433-a8b0-98e93ba783c2",
+          "added_at": "2026-11-08T14:22:04.997724-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "5646a648-c4ba-4ee8-a773-5b0f906fb868",
+          "added_at": "2026-11-08T14:22:04.997724-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "e9abd0b5-6787-4d82-a505-f56aefb8f7b8",
+          "added_at": "2026-11-08T14:22:04.997724-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "fe61618c-0b05-4a46-8ad5-f3b6d3537d04",
+          "added_at": "2026-11-08T14:22:04.997724-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "da63a325-2ef3-4956-8be2-d6d56897b563",
+          "added_at": "2026-11-08T14:22:06.995585-03:00"
+        },
+        {
+          "incident_id": "b40f76c3-9434-48d7-94ba-39d72acd6eb0",
+          "incident_number": 72,
+          "created_at": "2026-11-08T14:22:07.02784-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "17f88615-517e-4c0f-b327-0dc49e46d190",
+          "added_at": "2026-11-08T14:22:07.02784-03:00"
+        },
+        {
+          "incident_id": "b40f76c3-9434-48d7-94ba-39d72acd6eb0",
+          "incident_number": 72,
+          "created_at": "2026-11-08T14:22:07.02784-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "23df69e7-ee42-4433-a8b0-98e93ba783c2",
+          "added_at": "2026-11-08T14:22:07.02784-03:00"
+        },
+        {
+          "incident_id": "b40f76c3-9434-48d7-94ba-39d72acd6eb0",
+          "incident_number": 72,
+          "created_at": "2026-11-08T14:22:07.02784-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "5646a648-c4ba-4ee8-a773-5b0f906fb868",
+          "added_at": "2026-11-08T14:22:07.02784-03:00"
+        },
+        {
+          "incident_id": "b40f76c3-9434-48d7-94ba-39d72acd6eb0",
+          "incident_number": 72,
+          "created_at": "2026-11-08T14:22:07.02784-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "da63a325-2ef3-4956-8be2-d6d56897b563",
+          "added_at": "2026-11-08T14:22:07.02784-03:00"
+        },
+        {
+          "incident_id": "b40f76c3-9434-48d7-94ba-39d72acd6eb0",
+          "incident_number": 72,
+          "created_at": "2026-11-08T14:22:07.02784-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "e9abd0b5-6787-4d82-a505-f56aefb8f7b8",
+          "added_at": "2026-11-08T14:22:07.02784-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 5.943579,
+      "last_ssh_end_to_all_links_seconds": 4.671809
+    },
+    {
+      "trial": 9,
+      "snapshot_file": "security-series-01-trial-09-snapshot.jsonl",
+      "snapshot_sha256": "bfd586d8699667f41ed652d2bcef113479f664d0b48e2648aaaed92c69778c28",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 13,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "201a3dcf-d0f9-4464-8ac7-7ed6312de7ae",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158545.34355461",
+          "occurred_at": "2026-11-08T14:22:25.426-03:00",
+          "received_at": "2026-11-08T14:22:26.156271-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_09",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "473844e2-bcef-4f44-b0e4-ea9528a089ba",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158545.34356018",
+          "occurred_at": "2026-11-08T14:22:25.427-03:00",
+          "received_at": "2026-11-08T14:22:26.159252-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_09",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "dde75130-523e-490d-b72c-ec32cbc3e52c",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158545.34356575",
+          "occurred_at": "2026-11-08T14:22:25.467-03:00",
+          "received_at": "2026-11-08T14:22:26.162271-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "high",
+          "title": "sshd: brute force trying to get access to the system. Non existent user.",
+          "normalized_data": {
+            "user": "aegis_sec_trial_09",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5712",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 10,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failures"
+            ],
+            "authFailure": true,
+            "description": "sshd: brute force trying to get access to the system. Non existent user."
+          }
+        },
+        {
+          "id": "abe50960-151e-4d18-ab91-e1e7ed84807b",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158545.34357973",
+          "occurred_at": "2026-11-08T14:22:25.467-03:00",
+          "received_at": "2026-11-08T14:22:28.058179-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_09",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "109d035f-5020-4596-a919-bca02821f121",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158545.34358530",
+          "occurred_at": "2026-11-08T14:22:25.467-03:00",
+          "received_at": "2026-11-08T14:22:28.062552-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_09",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "3c454359-abc8-4f2d-8960-e9c1a1c8a850",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:8e19b2a4c38b9f3def9fd7a21150f7484166dba23d97e0ca324712a7069e218b",
+          "occurred_at": "2026-11-08T14:22:25-03:00",
+          "received_at": "2026-11-08T14:22:26.068466-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 59858,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "3c454359-abc8-4f2d-8960-e9c1a1c8a850",
+          "added_at": "2026-11-08T14:22:26.985258-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "201a3dcf-d0f9-4464-8ac7-7ed6312de7ae",
+          "added_at": "2026-11-08T14:22:26.998236-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "3c454359-abc8-4f2d-8960-e9c1a1c8a850",
+          "added_at": "2026-11-08T14:22:26.998236-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "473844e2-bcef-4f44-b0e4-ea9528a089ba",
+          "added_at": "2026-11-08T14:22:26.998236-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "dde75130-523e-490d-b72c-ec32cbc3e52c",
+          "added_at": "2026-11-08T14:22:26.998236-03:00"
+        },
+        {
+          "incident_id": "dbd001bb-245f-4768-a820-6d8a01a221ef",
+          "incident_number": 65,
+          "created_at": "2026-11-08T14:19:57.011106-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_HIGH_SEVERITY",
+          "event_id": "dde75130-523e-490d-b72c-ec32cbc3e52c",
+          "added_at": "2026-11-08T14:22:27.041392-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "109d035f-5020-4596-a919-bca02821f121",
+          "added_at": "2026-11-08T14:22:28.99623-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "abe50960-151e-4d18-ab91-e1e7ed84807b",
+          "added_at": "2026-11-08T14:22:28.99623-03:00"
+        },
+        {
+          "incident_id": "c2bfc6ab-6c92-4215-a58b-f615b8176c43",
+          "incident_number": 73,
+          "created_at": "2026-11-08T14:22:29.040717-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "109d035f-5020-4596-a919-bca02821f121",
+          "added_at": "2026-11-08T14:22:29.040717-03:00"
+        },
+        {
+          "incident_id": "c2bfc6ab-6c92-4215-a58b-f615b8176c43",
+          "incident_number": 73,
+          "created_at": "2026-11-08T14:22:29.040717-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "201a3dcf-d0f9-4464-8ac7-7ed6312de7ae",
+          "added_at": "2026-11-08T14:22:29.040717-03:00"
+        },
+        {
+          "incident_id": "c2bfc6ab-6c92-4215-a58b-f615b8176c43",
+          "incident_number": 73,
+          "created_at": "2026-11-08T14:22:29.040717-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "473844e2-bcef-4f44-b0e4-ea9528a089ba",
+          "added_at": "2026-11-08T14:22:29.040717-03:00"
+        },
+        {
+          "incident_id": "c2bfc6ab-6c92-4215-a58b-f615b8176c43",
+          "incident_number": 73,
+          "created_at": "2026-11-08T14:22:29.040717-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "abe50960-151e-4d18-ab91-e1e7ed84807b",
+          "added_at": "2026-11-08T14:22:29.040717-03:00"
+        },
+        {
+          "incident_id": "c2bfc6ab-6c92-4215-a58b-f615b8176c43",
+          "incident_number": 73,
+          "created_at": "2026-11-08T14:22:29.040717-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "dde75130-523e-490d-b72c-ec32cbc3e52c",
+          "added_at": "2026-11-08T14:22:29.040717-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 5.405976,
+      "last_ssh_end_to_all_links_seconds": 4.135231
+    },
+    {
+      "trial": 10,
+      "snapshot_file": "security-series-01-trial-10-snapshot.jsonl",
+      "snapshot_sha256": "91c217971606847adb4067e57603aa8e8f6c800aa9c3a4c8e82cdc41013feea5",
+      "counts": {
+        "ssh_attempts": 5,
+        "distinct_native_ssh_source_ports": 5,
+        "native_wazuh_alerts": 5,
+        "normalized_wazuh_alerts": 5,
+        "native_ids_alerts": 1,
+        "normalized_ids_alerts": 1,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0
+      },
+      "events": [
+        {
+          "id": "97525e65-fb1e-4112-be31-aa3bca76ae98",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158565.34440825",
+          "occurred_at": "2026-11-08T14:22:45.432-03:00",
+          "received_at": "2026-11-08T14:22:46.168129-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_10",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "374fb4bc-8e98-4256-8736-fe6178a0cde1",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158565.34441382",
+          "occurred_at": "2026-11-08T14:22:45.432-03:00",
+          "received_at": "2026-11-08T14:22:46.171398-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_10",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "da02736f-99d4-466f-af36-521fbd087abd",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158565.34441939",
+          "occurred_at": "2026-11-08T14:22:45.432-03:00",
+          "received_at": "2026-11-08T14:22:46.174221-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_10",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "cb234f6e-1055-4fc4-9024-d2ca6ebfb465",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158565.34442496",
+          "occurred_at": "2026-11-08T14:22:45.432-03:00",
+          "received_at": "2026-11-08T14:22:48.060341-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_10",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "2f10d353-76a6-4834-b64a-45a586b3b1da",
+          "source": "wazuh",
+          "source_reference": "wazuh:1794158567.34454058",
+          "occurred_at": "2026-11-08T14:22:47.351-03:00",
+          "received_at": "2026-11-08T14:22:50.0582-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "endpoint",
+          "severity": "medium",
+          "title": "sshd: Attempt to login using a non-existent user",
+          "normalized_data": {
+            "user": "aegis_sec_trial_10",
+            "srcIp": "192.168.254.5",
+            "ruleId": "5710",
+            "agentId": "001",
+            "agentIp": "192.168.254.105",
+            "location": "journald",
+            "agentName": "CentOS10_BASE",
+            "eventType": "wazuh-alert",
+            "ruleLevel": 5,
+            "ruleGroups": [
+              "syslog",
+              "sshd",
+              "authentication_failed",
+              "invalid_login"
+            ],
+            "authFailure": true,
+            "description": "sshd: Attempt to login using a non-existent user"
+          }
+        },
+        {
+          "id": "6704eeef-4bfe-4595-99da-b40c5d87a237",
+          "source": "pfsense-suricata",
+          "source_reference": "suricata-fast:0414a96d9b429fef850bae562cf742167b60e7188a063d15f7f6954571f47fb9",
+          "occurred_at": "2026-11-08T14:22:45-03:00",
+          "received_at": "2026-11-08T14:22:46.064803-03:00",
+          "asset_key": "CentOS10_BASE",
+          "category": "alert",
+          "severity": "high",
+          "title": "AEGISSOC LAB CONTROLLED UDP MARKER",
+          "normalized_data": {
+            "dstIp": "192.168.254.105",
+            "srcIp": "192.168.250.110",
+            "format": "suricata-fast",
+            "dstPort": 45679,
+            "srcPort": 46189,
+            "priority": 2,
+            "protocol": "UDP",
+            "revision": "1",
+            "eventType": "alert",
+            "signature": "AEGISSOC LAB CONTROLLED UDP MARKER",
+            "generatorId": "1",
+            "signatureId": "1000105",
+            "classification": "Potentially Bad Traffic"
+          }
+        }
+      ],
+      "links": [
+        {
+          "incident_id": "88b6e54f-8052-4d95-b0e6-a564b97bfcc0",
+          "incident_number": 61,
+          "created_at": "2026-11-08T14:13:58.984837-03:00",
+          "status": "open",
+          "rule_key": "SURICATA_HIGH_ALERT",
+          "event_id": "6704eeef-4bfe-4595-99da-b40c5d87a237",
+          "added_at": "2026-11-08T14:22:46.986305-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "374fb4bc-8e98-4256-8736-fe6178a0cde1",
+          "added_at": "2026-11-08T14:22:47.001727-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "6704eeef-4bfe-4595-99da-b40c5d87a237",
+          "added_at": "2026-11-08T14:22:47.001727-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "97525e65-fb1e-4112-be31-aa3bca76ae98",
+          "added_at": "2026-11-08T14:22:47.001727-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "da02736f-99d4-466f-af36-521fbd087abd",
+          "added_at": "2026-11-08T14:22:47.001727-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "cb234f6e-1055-4fc4-9024-d2ca6ebfb465",
+          "added_at": "2026-11-08T14:22:49.000162-03:00"
+        },
+        {
+          "incident_id": "d5255a26-c573-4174-a82f-d19bf7f2cd3a",
+          "incident_number": 62,
+          "created_at": "2026-11-08T14:13:58.993789-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_SURICATA_SAME_ASSET",
+          "event_id": "2f10d353-76a6-4834-b64a-45a586b3b1da",
+          "added_at": "2026-11-08T14:22:50.997064-03:00"
+        },
+        {
+          "incident_id": "ae280035-d19b-45e9-a4ca-2b4811535083",
+          "incident_number": 74,
+          "created_at": "2026-11-08T14:22:51.037059-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "2f10d353-76a6-4834-b64a-45a586b3b1da",
+          "added_at": "2026-11-08T14:22:51.037059-03:00"
+        },
+        {
+          "incident_id": "ae280035-d19b-45e9-a4ca-2b4811535083",
+          "incident_number": 74,
+          "created_at": "2026-11-08T14:22:51.037059-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "374fb4bc-8e98-4256-8736-fe6178a0cde1",
+          "added_at": "2026-11-08T14:22:51.037059-03:00"
+        },
+        {
+          "incident_id": "ae280035-d19b-45e9-a4ca-2b4811535083",
+          "incident_number": 74,
+          "created_at": "2026-11-08T14:22:51.037059-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "97525e65-fb1e-4112-be31-aa3bca76ae98",
+          "added_at": "2026-11-08T14:22:51.037059-03:00"
+        },
+        {
+          "incident_id": "ae280035-d19b-45e9-a4ca-2b4811535083",
+          "incident_number": 74,
+          "created_at": "2026-11-08T14:22:51.037059-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "cb234f6e-1055-4fc4-9024-d2ca6ebfb465",
+          "added_at": "2026-11-08T14:22:51.037059-03:00"
+        },
+        {
+          "incident_id": "ae280035-d19b-45e9-a4ca-2b4811535083",
+          "incident_number": 74,
+          "created_at": "2026-11-08T14:22:51.037059-03:00",
+          "status": "investigating",
+          "rule_key": "WAZUH_AUTH_FAILURE_BURST",
+          "event_id": "da02736f-99d4-466f-af36-521fbd087abd",
+          "added_at": "2026-11-08T14:22:51.037059-03:00"
+        }
+      ],
+      "first_ssh_start_to_all_links_seconds": 6.928217,
+      "last_ssh_end_to_all_links_seconds": 5.669047
+    }
+  ],
+  "limitations": [
+    "Specific diagnostic IDS signature and bounded invalid-user SSH attempts; general attack detection accuracy is not established.",
+    "Correlation/deduplication context carries across repetitions; ten independent cold-start incident creations were not tested.",
+    "Native Wazuh rule 5712 is conditionally expected; source alerts and five distinct SSH flows are reconciled per trial.",
+    "Precision, recall and absence of missing records are restricted to the declared oracle and selected source evidence.",
+    "Timing uses main-host SSH start/end and database evidence-link timestamps; UDP marker generation/transmission delay is included.",
+    "First-attempt and last-attempt timings are both reported; they are different origins and must not be substituted silently.",
+    "Browser rendering and SUS participants are not measured by this experiment."
+  ]
+}

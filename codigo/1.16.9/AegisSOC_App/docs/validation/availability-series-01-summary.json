@@ -1,0 +1,922 @@
+{
+  "kind": "real-source availability experiment; database persistence only",
+  "generated_utc": "2026-11-08T16:17:04.346270+00:00",
+  "completed_cycles": 10,
+  "asset": "CentOS10_BASE",
+  "counts": {
+    "tp": 30,
+    "fn": 0,
+    "fp": 0,
+    "uncorrelated_events": 0,
+    "capture_error_samples": 0,
+    "additional_recovery_incidents": 0,
+    "recovery_events": 30
+  },
+  "unique_correlated_events": 30,
+  "recall_percent_in_sample": 100.0,
+  "precision_percent_in_sample": 100.0,
+  "per_rule": {
+    "CHECKMK_HOST_DOWN": {
+      "samples": 10,
+      "median_persistence_seconds_bounds": [
+        2.2970115,
+        4.300114000000001
+      ],
+      "minimum_persistence_seconds_bounds": [
+        1.560677,
+        3.564942
+      ],
+      "maximum_persistence_seconds_bounds": [
+        3.560284,
+        5.563323
+      ],
+      "median_persistence_to_link_seconds": 0.8223175,
+      "median_threshold_5s": "met_for_database_persistence"
+    },
+    "VMWARE_VM_POWERED_OFF": {
+      "samples": 10,
+      "median_persistence_seconds_bounds": [
+        0.105894,
+        1.350099
+      ],
+      "minimum_persistence_seconds_bounds": [
+        0,
+        0.816787
+      ],
+      "maximum_persistence_seconds_bounds": [
+        0.617735,
+        2.050445
+      ],
+      "median_persistence_to_link_seconds": 0.14159300000000002,
+      "median_threshold_5s": "met_for_database_persistence"
+    },
+    "CHECKMK_SERVICE_CRITICAL": {
+      "samples": 10,
+      "median_persistence_seconds_bounds": [
+        24.135761000000002,
+        26.139388500000003
+      ],
+      "minimum_persistence_seconds_bounds": [
+        7.507508,
+        9.511008
+      ],
+      "maximum_persistence_seconds_bounds": [
+        28.789361,
+        30.793158
+      ],
+      "median_persistence_to_link_seconds": 0.46619750000000004,
+      "median_threshold_5s": "not_met"
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "shutdown_snapshots_verified": {
+        "shutdown": "bec7b80ba86730f2d3191303ded07786c1b4f3fa2e3d9d3a3c2fa438515959fc",
+        "recovery": "fc95589ec1036586543edb00e30b818ecd8bad2ee8eed9497f1ec89912dc45bd"
+      },
+      "recovered_at_utc": "2026-11-08T08:05:32.454032+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "4e83968d-6ef7-478b-8ef1-8b43a8f386d2",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:01:23.981647-03:00",
+          "linked_at": "2026-11-08T05:01:24.784814-03:00",
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "origin_bounds_utc": [
+            "2026-11-08T08:01:18.821876+00:00",
+            "2026-11-08T08:01:20.825376+00:00"
+          ],
+          "persistence_latency_bounds_seconds": [
+            3.156271,
+            5.159771
+          ],
+          "persistence_to_link_seconds": 0.803167,
+          "physical_persistence_latency_bounds_seconds": [
+            3.156271,
+            5.159771
+          ]
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "75d1ed9d-1f26-4039-ab68-3ec908d4048e",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:01:27.716722-03:00",
+          "linked_at": "2026-11-08T05:01:27.833149-03:00",
+          "origin_definition": "VMware power-off observation window",
+          "origin_bounds_utc": [
+            "2026-11-08T08:01:26.048501+00:00",
+            "2026-11-08T08:01:27.098987+00:00"
+          ],
+          "persistence_latency_bounds_seconds": [
+            0.617735,
+            1.668221
+          ],
+          "persistence_to_link_seconds": 0.116427,
+          "physical_persistence_latency_bounds_seconds": [
+            0.617735,
+            1.668221
+          ]
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "323c6370-3e9f-46c9-9f74-1e7e5e92ac15",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:01:28.332884-03:00",
+          "linked_at": "2026-11-08T05:01:28.80676-03:00",
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "origin_bounds_utc": [
+            "2026-11-08T08:01:18.821876+00:00",
+            "2026-11-08T08:01:20.825376+00:00"
+          ],
+          "persistence_latency_bounds_seconds": [
+            7.507508,
+            9.511008
+          ],
+          "persistence_to_link_seconds": 0.473876,
+          "physical_persistence_latency_bounds_seconds": [
+            7.507508,
+            9.511008
+          ]
+        }
+      ],
+      "recovery_event_ids": [
+        "638d65b5-18c2-42f2-98c3-c591a860131f",
+        "4b222117-071b-4334-aff2-dfca1aa75d06",
+        "35bf8dd6-7f85-4805-b1a0-294b44ebbc5b"
+      ]
+    },
+    {
+      "trial": 2,
+      "shutdown_snapshots_verified": {
+        "shutdown": "cf8b72996eefb12679354361209c5ccf62959a865b92de9cd35d4f96c51f66d1",
+        "recovery": "77c27c10f8f8ce1504f59364d6dba54e83588aaf540dacb3f2c24c31f6f28e10"
+      },
+      "recovered_at_utc": "2026-11-08T08:08:28.720565+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "b98f8740-2b8b-46d3-8123-dcaf3a0e33e9",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:06:05.968389-03:00",
+          "linked_at": "2026-11-08T05:06:06.854794-03:00",
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "origin_bounds_utc": [
+            "2026-11-08T08:06:02.403447+00:00",
+            "2026-11-08T08:06:04.407712+00:00"
+          ],
+          "persistence_latency_bounds_seconds": [
+            1.560677,
+            3.564942
+          ],
+          "persistence_to_link_seconds": 0.886405,
+          "physical_persistence_latency_bounds_seconds": [
+            1.560677,
+            3.564942
+          ]
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "2f173cec-be3c-489a-8678-1d05da55c965",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:06:07.72003-03:00",
+          "linked_at": "2026-11-08T05:06:07.862024-03:00",
+          "origin_definition": "VMware power-off observation window",
+          "origin_bounds_utc": [
+            "2026-11-08T08:06:06.492037+00:00",
+            "2026-11-08T08:06:07.546313+00:00"
+          ],
+          "persistence_latency_bounds_seconds": [
+            0.173717,
+            1.227993
+          ],
+          "persistence_to_link_seconds": 0.141994,
+          "physical_persistence_latency_bounds_seconds": [
+            0.173717,
+            1.227993
+          ]
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "f543426f-ae87-4cfd-be65-1ea0d5653175",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:06:28.337574-03:00",
+          "linked_at": "2026-11-08T05:06:28.814395-03:00",
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "origin_bounds_utc": [
+            "2026-11-08T08:06:02.403447+00:00",
+            "2026-11-08T08:06:04.407712+00:00"
+          ],
+          "persistence_latency_bounds_seconds": [
+            23.929862,
+            25.934127
+          ],
+          "persistence_to_link_seconds": 0.476821,
+          "physical_persistence_latency_bounds_seconds": [
+            23.929862,
+            25.934127
+          ]
+        }
+      ],
+      "recovery_event_ids": [
+        "676b4071-db62-47ab-81c8-263f9964e8d0",
+        "ec1c2ed5-82f4-4de2-b78d-ea19eb8b765f",
+        "07135183-4099-4e4e-b1b2-ffde589175a1"
+      ]
+    },
+    {
+      "trial": 3,
+      "shutdown_snapshots_verified": {
+        "shutdown": "cd7e456e475b2020eebd2f894c3b8e91558c05841790172108d648cc892dc80b",
+        "recovery": "f69a52e6e75ed477e818d37fea0a12e01ca3bab628963f214fcf12146939ee69"
+      },
+      "recovered_at_utc": "2026-11-08T08:11:32.738080+00:00",
+      "metrics": [
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "2a8703a2-cd85-46c6-aa3f-6b93480ec999",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:09:07.731722-03:00",
+          "linked_at": "2026-11-08T05:09:07.90411-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:09:05.681277+00:00",
+            "2026-11-08T08:09:07.693651+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            0.038071,
+            2.050445
+          ],
+          "persistence_to_link_seconds": 0.172388,
+          "physical_persistence_latency_bounds_seconds": [
+            0.038071,
+            2.050445
+          ]
+        },
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "fae409df-aad1-403d-97f2-5e629f3084a9",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:09:09.97106-03:00",
+          "linked_at": "2026-11-08T05:09:10.851235-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:09:05.677963+00:00",
+            "2026-11-08T08:09:07.680420+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            2.29064,
+            4.293097
+          ],
+          "persistence_to_link_seconds": 0.880175,
+          "physical_persistence_latency_bounds_seconds": [
+            2.29064,
+            4.293097
+          ]
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "3a799555-1584-4f7d-8bd1-774f71373b81",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:09:28.333093-03:00",
+          "linked_at": "2026-11-08T05:09:28.890168-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:09:05.677963+00:00",
+            "2026-11-08T08:09:07.680420+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            20.652673,
+            22.65513
+          ],
+          "persistence_to_link_seconds": 0.557075,
+          "physical_persistence_latency_bounds_seconds": [
+            20.652673,
+            22.65513
+          ]
+        }
+      ],
+      "recovery_event_ids": [
+        "dea6b444-66ab-47fa-9553-e3c6695bf636",
+        "3d0ea666-56f1-4fb1-a57e-dc6cc9734d3f",
+        "242355a4-cbf6-4628-98cf-c5caa6bebdb7"
+      ]
+    },
+    {
+      "trial": 4,
+      "shutdown_snapshots_verified": {
+        "shutdown": "8277def811ac57701ee25553aed019dfdcd40e2361ec4b06eacfcd5bdc6bf922",
+        "recovery": "542252d60352580c034aae59c201800f17f66caf93b622683a46ee450761b4f4"
+      },
+      "recovered_at_utc": "2026-11-08T08:14:43.549259+00:00",
+      "metrics": [
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "3e720990-77d1-4dc1-9830-5a469268572f",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:12:07.75021-03:00",
+          "linked_at": "2026-11-08T05:12:07.96195-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:12:06.755822+00:00",
+            "2026-11-08T08:12:07.828227+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            -0.078017,
+            0.994388
+          ],
+          "persistence_to_link_seconds": 0.21174,
+          "physical_persistence_latency_bounds_seconds": [
+            0,
+            0.994388
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "c8033745-2712-4ebb-b06f-bf66fe0f35d0",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:12:07.997829-03:00",
+          "linked_at": "2026-11-08T05:12:08.780819-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:12:03.690698+00:00",
+            "2026-11-08T08:12:05.694446+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            2.303383,
+            4.307131
+          ],
+          "persistence_to_link_seconds": 0.78299,
+          "physical_persistence_latency_bounds_seconds": [
+            2.303383,
+            4.307131
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "ba4546dc-284f-4ec4-a635-42a368763da7",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:12:28.34651-03:00",
+          "linked_at": "2026-11-08T05:12:28.804556-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:12:03.690698+00:00",
+            "2026-11-08T08:12:05.694446+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            22.652064,
+            24.655812
+          ],
+          "persistence_to_link_seconds": 0.458046,
+          "physical_persistence_latency_bounds_seconds": [
+            22.652064,
+            24.655812
+          ],
+          "requires_time_origin_review": false
+        }
+      ],
+      "recovery_event_ids": [
+        "1aad9a19-5c24-4352-ab98-88f1ff9f6316",
+        "58b15990-ef10-4de2-a331-3249080fd835",
+        "fa4b486e-a65c-4b6e-ba43-5fe9307fbd80"
+      ]
+    },
+    {
+      "trial": 5,
+      "shutdown_snapshots_verified": {
+        "shutdown": "7544bd20bf09a7531858116765a956cd42aaafdf65012889032ec98825a1710e",
+        "recovery": "122b6937edf401633788e144d012640277f199eff266e400f5998105143d55de"
+      },
+      "recovered_at_utc": "2026-11-08T08:16:36.560417+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "c176b423-395a-42d5-9d19-2859d7e70fb4",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:15:11.968392-03:00",
+          "linked_at": "2026-11-08T05:15:12.871703-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:15:06.405069+00:00",
+            "2026-11-08T08:15:08.408108+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            3.560284,
+            5.563323
+          ],
+          "persistence_to_link_seconds": 0.903311,
+          "physical_persistence_latency_bounds_seconds": [
+            3.560284,
+            5.563323
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "c365dad4-d6ef-40f3-87db-3d9ee0aad8cb",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:15:17.739353-03:00",
+          "linked_at": "2026-11-08T05:15:18.070703-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:15:16.781080+00:00",
+            "2026-11-08T08:15:17.853841+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            -0.114488,
+            0.958273
+          ],
+          "persistence_to_link_seconds": 0.33135,
+          "physical_persistence_latency_bounds_seconds": [
+            0,
+            0.958273
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "eb56563e-124e-4a94-89a7-22b1ecf11ef2",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:15:28.334041-03:00",
+          "linked_at": "2026-11-08T05:15:28.816286-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:15:06.405069+00:00",
+            "2026-11-08T08:15:08.408108+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            19.925933,
+            21.928972
+          ],
+          "persistence_to_link_seconds": 0.482245,
+          "physical_persistence_latency_bounds_seconds": [
+            19.925933,
+            21.928972
+          ],
+          "requires_time_origin_review": false
+        }
+      ],
+      "recovery_event_ids": [
+        "89940898-80b9-41ac-8207-a6d4ef3df432",
+        "d9b96b33-cecd-41c8-aba4-84723dbf4b78",
+        "07f33987-83ff-4052-99cd-a7c8ef7f2dd8"
+      ]
+    },
+    {
+      "trial": 6,
+      "shutdown_snapshots_verified": {
+        "shutdown": "de800861f3ab74188d38528da96f5233ef762ca0653ec1b049bc054509975967",
+        "recovery": "fc53680db28cf5e17d062845b8c852730b9b1e32a7cb4f1c180f031b1b906ab9"
+      },
+      "recovered_at_utc": "2026-11-08T08:19:36.045245+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "dbcf0711-6489-47ea-bf9e-a4d27ae87a9f",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:18:03.961897-03:00",
+          "linked_at": "2026-11-08T05:18:04.773067-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:17:59.483619+00:00",
+            "2026-11-08T08:18:01.487209+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            2.474688,
+            4.478278
+          ],
+          "persistence_to_link_seconds": 0.81117,
+          "physical_persistence_latency_bounds_seconds": [
+            2.474688,
+            4.478278
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "f6d7100a-df76-433b-93d4-584a4c62a329",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:18:07.731618-03:00",
+          "linked_at": "2026-11-08T05:18:07.870478-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:18:06.760080+00:00",
+            "2026-11-08T08:18:07.834067+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            -0.102449,
+            0.971538
+          ],
+          "persistence_to_link_seconds": 0.13886,
+          "physical_persistence_latency_bounds_seconds": [
+            0,
+            0.971538
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "7decf248-8cc2-46ea-89dc-fb7f4f217e82",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:18:28.331807-03:00",
+          "linked_at": "2026-11-08T05:18:28.745733-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:17:59.483619+00:00",
+            "2026-11-08T08:18:01.487209+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            26.844598,
+            28.848188
+          ],
+          "persistence_to_link_seconds": 0.413926,
+          "physical_persistence_latency_bounds_seconds": [
+            26.844598,
+            28.848188
+          ],
+          "requires_time_origin_review": false
+        }
+      ],
+      "recovery_event_ids": [
+        "084c3070-ec52-4561-9dc8-e7859f430e65",
+        "9288e4d8-0de2-44c1-b865-e498a9de15ea",
+        "61b956f4-6791-433a-9323-dccc15b7ca2f"
+      ]
+    },
+    {
+      "trial": 7,
+      "shutdown_snapshots_verified": {
+        "shutdown": "c0e956362577786d7d621c170866c372a677b8ff35f642e69ae6833c67d3e0b0",
+        "recovery": "f348148cba7f5fdc34471f690680b02e10a84321fd89f20ee2c4351d48366ec7"
+      },
+      "recovered_at_utc": "2026-11-08T08:21:37.014286+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "13dd83ad-e543-494a-83bf-c135eb5d3525",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:20:05.959364-03:00",
+          "linked_at": "2026-11-08T05:20:06.792829-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:20:01.988291+00:00",
+            "2026-11-08T08:20:03.991281+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            1.968083,
+            3.971073
+          ],
+          "persistence_to_link_seconds": 0.833465,
+          "physical_persistence_latency_bounds_seconds": [
+            1.968083,
+            3.971073
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "51170d3c-f8f8-42e7-b589-ef5f8ab88929",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:20:07.72818-03:00",
+          "linked_at": "2026-11-08T05:20:07.869372-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:20:06.083676+00:00",
+            "2026-11-08T08:20:07.135482+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            0.592698,
+            1.644504
+          ],
+          "persistence_to_link_seconds": 0.141192,
+          "physical_persistence_latency_bounds_seconds": [
+            0.592698,
+            1.644504
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "6d598eca-50aa-4dd9-848e-a4e92fdc5203",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:20:28.332941-03:00",
+          "linked_at": "2026-11-08T05:20:28.811234-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:20:01.988291+00:00",
+            "2026-11-08T08:20:03.991281+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            24.34166,
+            26.34465
+          ],
+          "persistence_to_link_seconds": 0.478293,
+          "physical_persistence_latency_bounds_seconds": [
+            24.34166,
+            26.34465
+          ],
+          "requires_time_origin_review": false
+        }
+      ],
+      "recovery_event_ids": [
+        "33c7e68b-36fb-4156-956c-e7bdd18e1ed8",
+        "38c8cc2a-812e-4b2e-b9c6-5cf8889f4c24",
+        "648d33de-1e61-495b-8da7-a48fcfff5a85"
+      ]
+    },
+    {
+      "trial": 8,
+      "shutdown_snapshots_verified": {
+        "shutdown": "314dbd27baddf0aa44fe0f8c0f76a0763da58368a4e56ae4e2e5552867948243",
+        "recovery": "4937c6f4b1bbf0079098be067ccb81b59f4ef049a0e03a4e0175d6a23f78b26e"
+      },
+      "recovered_at_utc": "2026-11-08T08:23:35.073757+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "c6c240d6-4370-41ab-b59f-4109c72f1e4e",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:22:03.961739-03:00",
+          "linked_at": "2026-11-08T05:22:04.859112-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:21:59.946766+00:00",
+            "2026-11-08T08:22:01.949922+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            2.011817,
+            4.014973
+          ],
+          "persistence_to_link_seconds": 0.897373,
+          "physical_persistence_latency_bounds_seconds": [
+            2.011817,
+            4.014973
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "2effa0ec-ce26-4082-bda9-57304a3679e0",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:22:07.724221-03:00",
+          "linked_at": "2026-11-08T05:22:07.822874-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:22:06.132255+00:00",
+            "2026-11-08T08:22:07.184797+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            0.539424,
+            1.591966
+          ],
+          "persistence_to_link_seconds": 0.098653,
+          "physical_persistence_latency_bounds_seconds": [
+            0.539424,
+            1.591966
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "ec66d868-6982-45bf-bd3e-49030da7dd5c",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:22:28.332776-03:00",
+          "linked_at": "2026-11-08T05:22:28.754029-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:21:59.946766+00:00",
+            "2026-11-08T08:22:01.949922+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            26.382854,
+            28.38601
+          ],
+          "persistence_to_link_seconds": 0.421253,
+          "physical_persistence_latency_bounds_seconds": [
+            26.382854,
+            28.38601
+          ],
+          "requires_time_origin_review": false
+        }
+      ],
+      "recovery_event_ids": [
+        "5bde5124-bb61-4899-8ed8-0b997e590fc9",
+        "4d115ada-b467-4bf8-a548-e25af5badca5",
+        "1b634d53-5afb-4d98-89dc-7f6a5977072e"
+      ]
+    },
+    {
+      "trial": 9,
+      "shutdown_snapshots_verified": {
+        "shutdown": "a357d0bda151327896a36a23bb08b9bd34f813feaec0eeda91a00722c4a93e5b",
+        "recovery": "f2e420b92bf0266f88ad944454882237d2e3774aa935ec2162baf21693bcb780"
+      },
+      "recovered_at_utc": "2026-11-08T08:25:38.593660+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "49127a13-d049-4d95-8f9d-edbe078282b1",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:24:01.975631-03:00",
+          "linked_at": "2026-11-08T05:24:01.993464-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:23:57.968537+00:00",
+            "2026-11-08T08:23:59.971586+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            2.004045,
+            4.007094
+          ],
+          "persistence_to_link_seconds": 0.017833,
+          "physical_persistence_latency_bounds_seconds": [
+            2.004045,
+            4.007094
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "e5f493d0-9e89-482b-bcd9-992ba5a5cbc4",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:24:07.715956-03:00",
+          "linked_at": "2026-11-08T05:24:07.797107-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:24:06.243751+00:00",
+            "2026-11-08T08:24:07.306935+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            0.409021,
+            1.472205
+          ],
+          "persistence_to_link_seconds": 0.081151,
+          "physical_persistence_latency_bounds_seconds": [
+            0.409021,
+            1.472205
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "16258004-0271-4db0-b60a-dcd63f019862",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:24:28.336812-03:00",
+          "linked_at": "2026-11-08T05:24:28.795331-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:23:57.968537+00:00",
+            "2026-11-08T08:23:59.971586+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            28.365226,
+            30.368275
+          ],
+          "persistence_to_link_seconds": 0.458519,
+          "physical_persistence_latency_bounds_seconds": [
+            28.365226,
+            30.368275
+          ],
+          "requires_time_origin_review": false
+        }
+      ],
+      "recovery_event_ids": [
+        "6db1c8c0-cd04-465a-921a-b9f3dcbdeb13",
+        "32b57e25-526f-4968-8b8a-de4fd32dcb60",
+        "4498f6d0-cbeb-45c5-a0bd-16865a210f9d"
+      ]
+    },
+    {
+      "trial": 10,
+      "shutdown_snapshots_verified": {
+        "shutdown": "ec2940b1a00ce5ae0b2b3ee31bc64325f66ada5f576ca4dc396d286301f74957",
+        "recovery": "1ce5de4e0de1838cb99f8f63eb0b3083dd6b913eddda1fe496e757daf7fb9329"
+      },
+      "recovered_at_utc": "2026-11-08T08:28:57.368969+00:00",
+      "metrics": [
+        {
+          "source": "checkmk",
+          "type": "Host",
+          "event_id": "d0a94d76-adba-4ce1-9776-8018157c6014",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T05:26:02.057086-03:00",
+          "linked_at": "2026-11-08T05:26:02.699092-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:25:57.530478+00:00",
+            "2026-11-08T08:25:59.534275+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            2.522811,
+            4.526608
+          ],
+          "persistence_to_link_seconds": 0.642006,
+          "physical_persistence_latency_bounds_seconds": [
+            2.522811,
+            4.526608
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "vmware",
+          "type": "vm-power",
+          "event_id": "eebbb301-8791-417c-a729-acf403842b83",
+          "rule_key": "VMWARE_VM_POWERED_OFF",
+          "received_at": "2026-11-08T05:26:07.715241-03:00",
+          "linked_at": "2026-11-08T05:26:08.780583-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:26:06.898454+00:00",
+            "2026-11-08T08:26:07.956333+00:00"
+          ],
+          "origin_definition": "VMware power-off observation window",
+          "persistence_latency_bounds_seconds": [
+            -0.241092,
+            0.816787
+          ],
+          "persistence_to_link_seconds": 1.065342,
+          "physical_persistence_latency_bounds_seconds": [
+            0,
+            0.816787
+          ],
+          "requires_time_origin_review": false
+        },
+        {
+          "source": "checkmk",
+          "type": "PING",
+          "event_id": "b1dfd1d0-0b0d-4609-aa95-4e3f6f4dd261",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T05:26:28.323636-03:00",
+          "linked_at": "2026-11-08T05:26:28.745497-03:00",
+          "origin_bounds_utc": [
+            "2026-11-08T08:25:57.530478+00:00",
+            "2026-11-08T08:25:59.534275+00:00"
+          ],
+          "origin_definition": "independent ICMP loss window; includes Checkmk detection time",
+          "persistence_latency_bounds_seconds": [
+            28.789361,
+            30.793158
+          ],
+          "persistence_to_link_seconds": 0.421861,
+          "physical_persistence_latency_bounds_seconds": [
+            28.789361,
+            30.793158
+          ],
+          "requires_time_origin_review": false
+        }
+      ],
+      "recovery_event_ids": [
+        "4fe32ad3-1d51-43ad-9f77-d618ba596bc6",
+        "89f82a28-ca12-4812-a145-0c8fcb1809fa",
+        "b1c14c0e-8124-4021-84f3-56eace4deed6"
+      ]
+    }
+  ],
+  "configuration": {
+    "aegissoc_poll_seconds": 2,
+    "correlation_seconds": 1,
+    "checkmk_host_check_seconds": 1,
+    "checkmk_ping_service_seconds": 60,
+    "checkmk_icmp_packets": 3,
+    "checkmk_icmp_timeout_seconds": 1
+  },
+  "limitations": [
+    "One asset and availability scenario; connectivity/security scenarios are not measured here.",
+    "Persistence in PostgreSQL is observed; browser rendering is not measured.",
+    "Latency has sampling uncertainty; median bounds are not point estimates or confidence intervals.",
+    "VMware uses its OFF transition; host/PING use independent network-loss observations.",
+    "A negative raw lower bound reflects observation overlap; physical bounds intersect it with nonnegative latency.",
+    "Precision and recall apply to the prespecified oracle and this selected sample, not all production traffic.",
+    "PING service latency exceeds five seconds; five-second consolidation/visibility across all signals is not established.",
+    "No SUS participant responses were collected."
+  ]
+}

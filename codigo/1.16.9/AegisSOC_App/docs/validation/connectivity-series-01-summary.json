@@ -1,0 +1,2567 @@
+{
+  "kind": "verified real endpoint-connectivity experiment; browser visibility not measured",
+  "generated_utc": "2026-11-08T16:51:35.618461+00:00",
+  "completed_trials": 10,
+  "unique_normalized_events": 290,
+  "counts": {
+    "generated_udp": 250,
+    "normalized_blocks": 250,
+    "outage_events": 20,
+    "recovery_events": 20,
+    "tp": 270,
+    "fn": 0,
+    "fp": 0
+  },
+  "precision_percent_in_sample": 100,
+  "recall_percent_in_sample": 100,
+  "per_rule": {
+    "PFSENSE_BLOCK_BURST": {
+      "samples": 250,
+      "median_persistence_to_link_seconds": 0.891839,
+      "median_guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.6123395
+    },
+    "CHECKMK_HOST_DOWN": {
+      "samples": 10,
+      "median_persistence_to_link_seconds": 0.7425945,
+      "median_persistence_seconds_bounds": [
+        2.6782475,
+        4.6815785000000005
+      ],
+      "median_evidence_link_seconds_bounds": [
+        3.4114895,
+        5.4148205
+      ]
+    },
+    "CHECKMK_SERVICE_CRITICAL": {
+      "samples": 10,
+      "median_persistence_to_link_seconds": 0.364126,
+      "median_persistence_seconds_bounds": [
+        1.9550674999999997,
+        3.9581865
+      ],
+      "median_evidence_link_seconds_bounds": [
+        2.3037704999999997,
+        4.3068895000000005
+      ]
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "snapshot_file": "connectivity-series-01-trial-01-snapshot.jsonl",
+      "snapshot_sha256": "b1d38568aa29532d77a60b8538902120b5aea9a6ff0d9cd56494ae0e637b2e19",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:31:05.279519+00:00",
+        "2026-11-08T16:31:07.282767+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "f691704c-4465-4500-aff3-b8c7ffe9c07b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.666062-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.894752,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.607501
+        },
+        {
+          "event_id": "4e0af1ba-549a-48b9-9871-f89a6e53f817",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.673195-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.887619,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.51427
+        },
+        {
+          "event_id": "e6051ce1-9095-4ead-865b-4f3cf17256bc",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.679577-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.881237,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.419439
+        },
+        {
+          "event_id": "3ef11628-a4df-4bf7-b7bb-5b8b9a3b8bef",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.685525-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.875289,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.324688
+        },
+        {
+          "event_id": "85f21d05-f32d-43b3-b1cb-4d70f7bc51d1",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.692789-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.868025,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.231416
+        },
+        {
+          "event_id": "cf583f5b-d160-475e-b7d4-35e0ea66b224",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.702065-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.858749,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.140117
+        },
+        {
+          "event_id": "2a6ffb10-3d51-49c2-95e1-0e1436f4a0bb",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.708435-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.852379,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.045861
+        },
+        {
+          "event_id": "c53f35a6-36f3-4de7-9fb6-23b29217b6d4",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.71879-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.842024,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.95564
+        },
+        {
+          "event_id": "bce0a9ae-8f91-436c-945a-5c80a672141b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.725016-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.835798,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.861297
+        },
+        {
+          "event_id": "5f91ea1f-b0b0-4eae-842e-99735d755b4d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:01.735331-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 2.825483,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.770979
+        },
+        {
+          "event_id": "1bf7d392-eb8b-4ffe-a18f-5466176e2c60",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.664725-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.896089,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.599791
+        },
+        {
+          "event_id": "adbb0aaa-b1cf-465a-97ee-746ce73591fa",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.670534-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.89028,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.505056
+        },
+        {
+          "event_id": "011b8acc-c7e7-4ca6-ac2e-5d66aa3a2936",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.677515-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.883299,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.411366
+        },
+        {
+          "event_id": "1a992d5b-b6e9-4a7e-a4fa-4fbca729e644",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.681438-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.879376,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.314448
+        },
+        {
+          "event_id": "c40791c2-65f2-40a8-8481-5e55371586c8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.685097-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.875717,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.217535
+        },
+        {
+          "event_id": "3550a452-e4ce-4b6c-bb18-7f7318b1d813",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.689751-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.871063,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.121557
+        },
+        {
+          "event_id": "4a30d148-33e6-4ef0-a704-d40bf0d36928",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.694005-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.866809,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.025082
+        },
+        {
+          "event_id": "ecc15bd0-edbf-42f8-87c2-a1009ef98534",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.698348-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.862466,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.928644
+        },
+        {
+          "event_id": "361eb3a5-1af1-432b-bb06-28ffd0fb8040",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.702544-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.85827,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.832134
+        },
+        {
+          "event_id": "57a0ee74-0cff-4fc7-ad56-1ed9e7c0dc52",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.706846-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.853968,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.735755
+        },
+        {
+          "event_id": "cd68865b-dc6e-4f7e-a84a-920df7c861b8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.711831-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.848983,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.640027
+        },
+        {
+          "event_id": "27d68617-3134-4976-9f8a-2b7629a48363",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.716083-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.844731,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.543681
+        },
+        {
+          "event_id": "2352e576-3f1f-48a7-bb5e-f1cc748723c7",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.720621-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.840193,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.447577
+        },
+        {
+          "event_id": "af7352f5-8228-479e-ad41-cce0a6c3a0b6",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.724198-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.836616,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.350448
+        },
+        {
+          "event_id": "04ac1a4c-d41d-40fc-a407-8fdb33121865",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:31:03.727387-03:00",
+          "linked_at": "2026-11-08T13:31:04.560814-03:00",
+          "persistence_to_link_seconds": 0.833427,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.252823
+        },
+        {
+          "event_id": "b45eff6d-6fac-4120-ac70-66880be36c90",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:31:08.334664-03:00",
+          "linked_at": "2026-11-08T13:31:08.659669-03:00",
+          "persistence_to_link_seconds": 0.325005,
+          "raw_persistence_latency_bounds_seconds": [
+            1.051897,
+            3.055145
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            1.051897,
+            3.055145
+          ]
+        },
+        {
+          "event_id": "1024a396-9b7e-4ca6-9031-bd0aa4050b86",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:31:09.947797-03:00",
+          "linked_at": "2026-11-08T13:31:10.671149-03:00",
+          "persistence_to_link_seconds": 0.723352,
+          "raw_persistence_latency_bounds_seconds": [
+            2.66503,
+            4.668278
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.66503,
+            4.668278
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "snapshot_file": "connectivity-series-01-trial-02-snapshot.jsonl",
+      "snapshot_sha256": "5558884314d493ce86400d8f8cd93f9330c1e2639252a073ea2a7cd7c30e181e",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:33:15.190385+00:00",
+        "2026-11-08T16:33:17.193262+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "a3b8e6bb-6b33-49a3-ab4e-2bd96f120a86",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.664653-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.896024,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.773255
+        },
+        {
+          "event_id": "4a6f9327-a6be-4c67-bc14-a7dcb83c0400",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.670349-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.890328,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.678531
+        },
+        {
+          "event_id": "5bcd9350-2c48-4102-97f6-a5eba578a560",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.676225-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.884452,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.583906
+        },
+        {
+          "event_id": "b65cf718-4e81-433e-92ce-075716bf2a69",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.681305-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.879372,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.48846
+        },
+        {
+          "event_id": "52568663-9783-49a7-b93b-37c3b6d0f636",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.686389-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.874288,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.393028
+        },
+        {
+          "event_id": "6238c353-6a7c-4015-9ece-5e6796f822ae",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.691275-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.869402,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.297267
+        },
+        {
+          "event_id": "38b9e913-5264-4e1f-89ae-c11dfbf3bea7",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.69671-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.863967,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.202114
+        },
+        {
+          "event_id": "d0cb708d-b0d3-4791-ab44-c2b2b41eece5",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.703225-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.857452,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.107989
+        },
+        {
+          "event_id": "fc4dbc67-d5df-45c1-8644-e76ab6435d83",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.71085-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.849827,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.014743
+        },
+        {
+          "event_id": "45e7ca25-98d9-41d8-b856-f0634eb2173e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.715752-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.844925,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.918965
+        },
+        {
+          "event_id": "adec65f1-f2af-4ac3-817c-4e742e68631f",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.722927-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.83775,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.825503
+        },
+        {
+          "event_id": "adc62ded-f3a3-4f0b-96bb-98548054f21b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:11.728875-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 2.831802,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.730833
+        },
+        {
+          "event_id": "7a43fbd2-826f-4c7f-a693-c839e4b51202",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.663971-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.896706,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.565233
+        },
+        {
+          "event_id": "f96e9c78-b7c7-47d8-9d9a-970b95e2572b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.669657-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.89102,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.470311
+        },
+        {
+          "event_id": "13816e1b-e16f-423d-b128-b8f292dd2401",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.675722-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.884955,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.375579
+        },
+        {
+          "event_id": "aadc2a91-3b40-440c-89c7-d44a907d2143",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.67971-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.880967,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.278859
+        },
+        {
+          "event_id": "9ab0a2a6-a319-4fb7-97a4-72103eeaf93a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.683416-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.877261,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.181813
+        },
+        {
+          "event_id": "39705a2c-26d0-4ad2-9311-97abc219953e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.687488-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.873189,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.085248
+        },
+        {
+          "event_id": "c7535767-5f2c-4468-9374-bdbdf14558ea",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.691477-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.8692,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.988573
+        },
+        {
+          "event_id": "10894b32-3e07-4918-baa3-5afc6e708fbd",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.695848-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.864829,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.892167
+        },
+        {
+          "event_id": "c3fa1936-310a-4a7b-813e-258b901aec39",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.700402-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.860275,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.796104
+        },
+        {
+          "event_id": "3e9fc4d4-0fc1-4f6a-ae99-88b59cbbffcb",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.705694-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.854983,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.700763
+        },
+        {
+          "event_id": "22bef436-6760-49e0-9f96-65891b67b283",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.710092-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.850585,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.604398
+        },
+        {
+          "event_id": "38f55d11-64e7-4416-aa97-d89f48ec8d74",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.713962-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.846715,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.507271
+        },
+        {
+          "event_id": "850d686e-4d1d-4e82-9701-d009698401ea",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:33:13.71779-03:00",
+          "linked_at": "2026-11-08T13:33:14.560677-03:00",
+          "persistence_to_link_seconds": 0.842887,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.410495
+        },
+        {
+          "event_id": "b7d2ad6c-1796-4f97-abf9-b59f79a926db",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:33:18.411287-03:00",
+          "linked_at": "2026-11-08T13:33:18.706478-03:00",
+          "persistence_to_link_seconds": 0.295191,
+          "raw_persistence_latency_bounds_seconds": [
+            1.218025,
+            3.220902
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            1.218025,
+            3.220902
+          ]
+        },
+        {
+          "event_id": "e5909b02-4261-43f4-b6e0-26a09b604747",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:33:19.964867-03:00",
+          "linked_at": "2026-11-08T13:33:20.673513-03:00",
+          "persistence_to_link_seconds": 0.708646,
+          "raw_persistence_latency_bounds_seconds": [
+            2.771605,
+            4.774482
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.771605,
+            4.774482
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "snapshot_file": "connectivity-series-01-trial-03-snapshot.jsonl",
+      "snapshot_sha256": "69360cc2a94a2f026d21503fe6107e8e7a2072d5658322bd6d8027de3689e31b",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:35:25.492975+00:00",
+        "2026-11-08T16:35:27.496168+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "81a083b2-9bb5-4858-9d15-e68c75acc1b8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:21.66314-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 2.898811,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.866553
+        },
+        {
+          "event_id": "7ce349a6-f42f-4d58-b64b-ced141c23757",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:21.669319-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 2.892632,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.772344
+        },
+        {
+          "event_id": "41b54460-df34-494b-b7dc-e1aca5e2ac0f",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:21.674316-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 2.887635,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.67677
+        },
+        {
+          "event_id": "d7163a29-8179-4d52-a864-ca9102fec6c0",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.664442-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.897509,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.566272
+        },
+        {
+          "event_id": "c1faf5bc-b6a6-4aac-9c65-70298c54c9ce",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.670442-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.891509,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.471658
+        },
+        {
+          "event_id": "bda4cdfc-616b-4743-a040-76a16f8a37e7",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.675063-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.886888,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.375645
+        },
+        {
+          "event_id": "28f18696-1853-4214-8842-2a569d626adc",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.67888-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.883071,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.27877
+        },
+        {
+          "event_id": "1ad120f7-c025-4fca-b345-849dcbbec2da",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.683874-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.878077,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.183175
+        },
+        {
+          "event_id": "4838a23a-0b62-4306-80bd-6c3f7e3fbc86",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.688934-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.873017,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.087618
+        },
+        {
+          "event_id": "cd888f15-b324-44c1-be06-fc6bc9a3b0d5",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.692662-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.869289,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.990646
+        },
+        {
+          "event_id": "febcfcc0-89e4-49e5-be7e-07805fa5f604",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.696798-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.865153,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.894221
+        },
+        {
+          "event_id": "a528cfff-566b-446a-b7f6-e60f16f63f9b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.701064-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.860887,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.797507
+        },
+        {
+          "event_id": "24d9b0ba-5434-4fb1-a70f-50f7c016bab8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.704789-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.857162,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.700498
+        },
+        {
+          "event_id": "1d9eb3fb-20e3-42bc-b9fc-4a6fd148c906",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.709247-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.852704,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.604317
+        },
+        {
+          "event_id": "d598bffe-dbc7-447d-9707-493cd7f19b6d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.713814-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.848137,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.508318
+        },
+        {
+          "event_id": "98929156-4028-4b5e-87d2-f380e9f682f9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.718725-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.843226,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.412585
+        },
+        {
+          "event_id": "4791d549-3888-401a-acbf-985711d6b14c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.722464-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.839487,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.315424
+        },
+        {
+          "event_id": "6abca9ac-868d-4004-9553-10282ad009ee",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.725942-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.836009,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.218282
+        },
+        {
+          "event_id": "cdfa7ffe-8a1b-4853-90fc-e5d135618d67",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.729614-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.832337,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.121324
+        },
+        {
+          "event_id": "c4a06385-38a4-4a63-b14b-114fd3850c12",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.732831-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.82912,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.023848
+        },
+        {
+          "event_id": "0c8810fa-c590-47ee-839d-849e7545c96a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.736684-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.825267,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.926795
+        },
+        {
+          "event_id": "2417164a-ebf1-48c6-be53-5642d8cff1f4",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.740594-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.821357,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.829939
+        },
+        {
+          "event_id": "f1358913-8328-4462-aaf6-bd510f6a0813",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:23.74379-03:00",
+          "linked_at": "2026-11-08T13:35:24.561951-03:00",
+          "persistence_to_link_seconds": 0.818161,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.732426
+        },
+        {
+          "event_id": "bc1e5a1c-45bd-431e-964d-20cd6a17e955",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:25.664454-03:00",
+          "linked_at": "2026-11-08T13:35:26.562054-03:00",
+          "persistence_to_link_seconds": 0.8976,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.552278
+        },
+        {
+          "event_id": "f54aa0bb-06eb-4735-9f78-658ceed19dcd",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:35:25.673076-03:00",
+          "linked_at": "2026-11-08T13:35:26.562054-03:00",
+          "persistence_to_link_seconds": 0.888978,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.46016
+        },
+        {
+          "event_id": "3c566c90-d866-46dc-a8e7-2c1f10e6b612",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:35:29.945028-03:00",
+          "linked_at": "2026-11-08T13:35:30.717515-03:00",
+          "persistence_to_link_seconds": 0.772487,
+          "raw_persistence_latency_bounds_seconds": [
+            2.44886,
+            4.452053
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.44886,
+            4.452053
+          ]
+        },
+        {
+          "event_id": "101f0ac0-babb-4bbc-a4d0-d45834b0c9d8",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:35:30.321292-03:00",
+          "linked_at": "2026-11-08T13:35:30.720736-03:00",
+          "persistence_to_link_seconds": 0.399444,
+          "raw_persistence_latency_bounds_seconds": [
+            2.825124,
+            4.828317
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.825124,
+            4.828317
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 4,
+      "snapshot_file": "connectivity-series-01-trial-04-snapshot.jsonl",
+      "snapshot_sha256": "1cf6d597efd1c423d3c2309202f654d004176e6158ddf4a019b08245c4024353",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:37:35.817517+00:00",
+        "2026-11-08T16:37:37.820690+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "0eb75e9c-d6d4-49c9-a1f4-dbb432cc8f1d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.6631-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.897817,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.771754
+        },
+        {
+          "event_id": "f13b263f-53a2-4519-9dfa-90b9e36ee909",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.672091-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.888826,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.680389
+        },
+        {
+          "event_id": "a2a8e61c-56a9-4fa3-8619-308bbe6c4618",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.676577-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.88434,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.584343
+        },
+        {
+          "event_id": "c1459928-a613-4ebb-a7da-9a13282dbff1",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.680387-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.88053,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.487602
+        },
+        {
+          "event_id": "8dfc7e1d-2e06-473b-97fd-284a664b9941",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.683789-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.877128,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.390455
+        },
+        {
+          "event_id": "301ec0bc-9216-4c85-86a3-a011e7525d23",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.688687-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.87223,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.294671
+        },
+        {
+          "event_id": "5a51282a-b3ca-4f41-840d-9fe80046d5b9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.694278-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.866639,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.199632
+        },
+        {
+          "event_id": "12aca831-18e4-4713-8497-6aca63227fef",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.698969-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.861948,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.103756
+        },
+        {
+          "event_id": "34cddd7a-c1c3-4695-a1b6-e06545fd7313",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.702978-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.857939,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.007155
+        },
+        {
+          "event_id": "8644e87d-4714-4572-ae0b-86073605e2fd",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.709315-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.851602,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.912787
+        },
+        {
+          "event_id": "be2669cf-e47a-42c8-9b91-1bd291347a69",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.713608-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.847309,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.816408
+        },
+        {
+          "event_id": "e13ddc10-8471-4044-96b1-f4c653c0071a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:31.719068-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 2.841849,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.72115
+        },
+        {
+          "event_id": "d5a83f20-ad9b-427e-8063-d2df037585a2",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.66309-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.897827,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.564498
+        },
+        {
+          "event_id": "d94b2f5d-6b69-4d2d-a2a5-d8f4e2f2855e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.66809-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.892827,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.468866
+        },
+        {
+          "event_id": "3b82ea8e-2953-4ee4-885f-99810d69398c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.672412-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.888505,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.372541
+        },
+        {
+          "event_id": "f79d22f9-c063-4914-891f-80639d0b258d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.677977-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.88294,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.277401
+        },
+        {
+          "event_id": "5085d637-8e37-4f20-b167-0d7d67132e1b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.683326-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.877591,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.181982
+        },
+        {
+          "event_id": "a826383f-70dc-4ea7-ba69-bd41dde37341",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.68806-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.872857,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.086073
+        },
+        {
+          "event_id": "fe4e3d41-71ef-40bb-bac8-16ab88900d8e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.692578-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.868339,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.989856
+        },
+        {
+          "event_id": "d8539874-f460-4c9d-bdb3-955ac9524a5a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.695277-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.86564,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.891517
+        },
+        {
+          "event_id": "af58ee1c-de23-4d62-adff-728b96ed3dd1",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.698749-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.862168,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.794378
+        },
+        {
+          "event_id": "eb1d6b2e-90f5-4576-a489-71798dba797b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.703571-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.857346,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.698432
+        },
+        {
+          "event_id": "f5278eea-d525-4df1-82ac-a5223fea596c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.70679-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.854127,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.601077
+        },
+        {
+          "event_id": "9036aae4-f19d-413d-b1d4-111c798f46c3",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.710574-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.850343,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.504137
+        },
+        {
+          "event_id": "492877a7-0b94-421a-8ddf-af2c906d37bd",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:37:33.714442-03:00",
+          "linked_at": "2026-11-08T13:37:34.560917-03:00",
+          "persistence_to_link_seconds": 0.846475,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.407355
+        },
+        {
+          "event_id": "09672c5e-b39b-47ab-a1de-bf0ba96b59d2",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:37:39.948601-03:00",
+          "linked_at": "2026-11-08T13:37:40.690658-03:00",
+          "persistence_to_link_seconds": 0.742057,
+          "raw_persistence_latency_bounds_seconds": [
+            2.127911,
+            4.131084
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.127911,
+            4.131084
+          ]
+        },
+        {
+          "event_id": "1163ae9c-12f3-4c02-803b-e1ef30e4fc9a",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:37:40.328792-03:00",
+          "linked_at": "2026-11-08T13:37:40.694387-03:00",
+          "persistence_to_link_seconds": 0.365595,
+          "raw_persistence_latency_bounds_seconds": [
+            2.508102,
+            4.511275
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.508102,
+            4.511275
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 5,
+      "snapshot_file": "connectivity-series-01-trial-05-snapshot.jsonl",
+      "snapshot_sha256": "201e1481b3bd976bfcca49c4b9e25c09d9ac2cf47d6be136f39b85758077534e",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:39:43.133691+00:00",
+        "2026-11-08T16:39:45.137121+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "e5ac5af3-aca2-47dc-93a5-54a4c6fc5973",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:39.666121-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 2.895702,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.878033
+        },
+        {
+          "event_id": "75a74271-33b3-4825-bbd1-29e93f8e4a1f",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:39.672935-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 2.888888,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.784406
+        },
+        {
+          "event_id": "ba985d6b-5a74-4239-bd5e-388ab8384d31",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:39.679124-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 2.882699,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.689938
+        },
+        {
+          "event_id": "e8dda428-1e41-4527-95a6-50a4b603f3e8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:39.685128-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 2.876695,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.59531
+        },
+        {
+          "event_id": "8ec960d3-a02e-40be-ba75-f0bf1acc138c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.669444-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.892379,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.479075
+        },
+        {
+          "event_id": "e3b98d2d-4848-4a60-bcf0-d16bf0991dc8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.676627-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.885196,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.385656
+        },
+        {
+          "event_id": "7724009d-c11c-43fa-b5b0-27e1780d579e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.684025-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.877798,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.292386
+        },
+        {
+          "event_id": "b4b0f700-25bf-4167-af2b-6189a30b29a2",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.689421-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.872402,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.197173
+        },
+        {
+          "event_id": "e39bf994-c3ec-4586-afac-811adfffd3ef",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.694659-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.867164,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.101815
+        },
+        {
+          "event_id": "7cd42532-3730-4b60-89e8-54b067f5e840",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.700719-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.861104,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.007286
+        },
+        {
+          "event_id": "026c3d15-ed40-410a-9077-3bdf1514f853",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.704925-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.856898,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.910895
+        },
+        {
+          "event_id": "0a9ab4a5-ce12-47d4-b45d-ea173a621cf1",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.707812-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.854011,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.813256
+        },
+        {
+          "event_id": "69ac831b-d4f7-4f44-9ff4-1e8670135e8a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.712066-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.849757,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.716918
+        },
+        {
+          "event_id": "1e5fa300-9ec8-4167-a7c1-11284951c81a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.716083-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.84574,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.620389
+        },
+        {
+          "event_id": "5a9f9db3-706a-4320-99d1-4594186938be",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.720606-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.841217,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.524332
+        },
+        {
+          "event_id": "bd323058-106e-49de-9005-d73c13b797bc",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.724518-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.837305,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.427609
+        },
+        {
+          "event_id": "43386431-491e-49b6-8505-6de76f01f199",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.728498-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.833325,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.330763
+        },
+        {
+          "event_id": "0c7bae67-6e53-43b1-a317-91bc2938c426",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.733274-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.828549,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.234899
+        },
+        {
+          "event_id": "380be552-9ccc-4816-9267-b7eae738263e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.73764-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.824183,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.138601
+        },
+        {
+          "event_id": "f4cc7f23-f5d9-4beb-acba-a418c17d3a3a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.7417-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.820123,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.041996
+        },
+        {
+          "event_id": "35a21c74-2a85-4e64-b3af-875542ad3301",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.745367-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.816456,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.94504
+        },
+        {
+          "event_id": "78eac369-60fa-40fc-84f1-297e6f15b1b9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.750228-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.811595,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.849288
+        },
+        {
+          "event_id": "6b15922f-af90-486d-ac5a-d36743126be6",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:41.75462-03:00",
+          "linked_at": "2026-11-08T13:39:42.561823-03:00",
+          "persistence_to_link_seconds": 0.807203,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.753052
+        },
+        {
+          "event_id": "ab304216-451b-4cf1-97a3-bcc851d86fa1",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:43.666743-03:00",
+          "linked_at": "2026-11-08T13:39:44.561061-03:00",
+          "persistence_to_link_seconds": 0.894318,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.564188
+        },
+        {
+          "event_id": "b6c3f234-75be-4813-b98f-817ea8a7578a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:39:43.673483-03:00",
+          "linked_at": "2026-11-08T13:39:44.561061-03:00",
+          "persistence_to_link_seconds": 0.887578,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.470275
+        },
+        {
+          "event_id": "ed72600a-0982-47ff-b82a-08629c007d02",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:39:47.943967-03:00",
+          "linked_at": "2026-11-08T13:39:48.677839-03:00",
+          "persistence_to_link_seconds": 0.733872,
+          "raw_persistence_latency_bounds_seconds": [
+            2.806846,
+            4.810276
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.806846,
+            4.810276
+          ]
+        },
+        {
+          "event_id": "8916d113-94ed-4de9-9c81-685a45925b80",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:39:48.340142-03:00",
+          "linked_at": "2026-11-08T13:39:48.682162-03:00",
+          "persistence_to_link_seconds": 0.34202,
+          "raw_persistence_latency_bounds_seconds": [
+            3.203021,
+            5.206451
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            3.203021,
+            5.206451
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 6,
+      "snapshot_file": "connectivity-series-01-trial-06-snapshot.jsonl",
+      "snapshot_sha256": "539f2d2072c03f7993b0072906714a1e512cd1fbbcf8103cecf0dc788e980db9",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:41:53.531359+00:00",
+        "2026-11-08T16:41:55.534525+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "309a6285-39d3-4f29-9b3e-10eaf2af2b70",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.664402-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.897389,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.694371
+        },
+        {
+          "event_id": "d5f3b1ec-3232-4c9a-8b93-ea069ae68d87",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.669539-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.892252,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.59911
+        },
+        {
+          "event_id": "13430214-60f8-4da2-8eff-9d5c04f016af",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.675274-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.886517,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.504268
+        },
+        {
+          "event_id": "4729c477-4dd8-4ece-8de1-4481f845c3bd",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.680271-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.88152,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.408738
+        },
+        {
+          "event_id": "974ba0f4-c4d1-40f3-b0db-4adea6acd2e7",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.684753-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.877038,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.312577
+        },
+        {
+          "event_id": "56dac924-2592-41aa-8836-93891c48a35c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.689303-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.872488,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.216456
+        },
+        {
+          "event_id": "b38e5cc0-3d04-4845-ad61-3f6d14837529",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.694233-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.867558,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.120774
+        },
+        {
+          "event_id": "bb71d4a7-9263-4744-850a-8be5b521f787",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.698037-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.863754,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.023815
+        },
+        {
+          "event_id": "cd1d4880-ef43-4dbe-84e5-478c8c86312e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.702675-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.859116,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.927762
+        },
+        {
+          "event_id": "c0f93088-aa65-46da-822b-eeb0877ef43d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.708118-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.853673,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.832547
+        },
+        {
+          "event_id": "094b442d-aa09-45d3-af6b-80334853ee9a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.712516-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.849275,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.73625
+        },
+        {
+          "event_id": "344cd4e4-91e7-4e6a-9417-03b913c48c35",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:49.718842-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 2.842949,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.641861
+        },
+        {
+          "event_id": "5409e4f3-f584-49ca-a702-8984433a3c8d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.669078-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.892713,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.491412
+        },
+        {
+          "event_id": "cecfabaf-37ce-4fb5-98b3-d4293f9e3d03",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.67413-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.887661,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.395907
+        },
+        {
+          "event_id": "a0b3cb31-11ac-4e8c-ac2a-996180c500d2",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.678183-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.883608,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.299291
+        },
+        {
+          "event_id": "74b4c34d-8bb8-4e78-b631-294c1f455cd7",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.681869-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.879922,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.202277
+        },
+        {
+          "event_id": "57413092-0362-46aa-9a76-110486200f1a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.686709-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.875082,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.10633
+        },
+        {
+          "event_id": "4dee3239-cb74-4cb9-81c9-624f0e328211",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.69039-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.871401,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.009356
+        },
+        {
+          "event_id": "48a42668-5cdf-4bce-acd6-be8659bd6995",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.695186-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.866605,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.913281
+        },
+        {
+          "event_id": "d06bfecd-dd9d-4eff-b9d2-41c697348090",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.698483-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.863308,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.816014
+        },
+        {
+          "event_id": "f5135067-d8b0-42e2-9f6e-395d23323a60",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.702745-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.859046,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.719666
+        },
+        {
+          "event_id": "95ba8614-4168-4e7f-8a2b-d22f2c1eca83",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.707624-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.854167,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.623962
+        },
+        {
+          "event_id": "a415ac73-db62-4cae-946d-a108fbd164a0",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.713002-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.848789,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.528508
+        },
+        {
+          "event_id": "7d26368b-5b01-4aee-912b-a6f554160b63",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.717601-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.84419,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.432467
+        },
+        {
+          "event_id": "9789c22a-6ca5-438b-a635-c9d07db286c3",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:41:51.721911-03:00",
+          "linked_at": "2026-11-08T13:41:52.561791-03:00",
+          "persistence_to_link_seconds": 0.83988,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.336059
+        },
+        {
+          "event_id": "bdbf58a1-f5e7-45a5-bc52-9f82ca7b4284",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:41:57.949196-03:00",
+          "linked_at": "2026-11-08T13:41:58.711975-03:00",
+          "persistence_to_link_seconds": 0.762779,
+          "raw_persistence_latency_bounds_seconds": [
+            2.414671,
+            4.417837
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.414671,
+            4.417837
+          ]
+        },
+        {
+          "event_id": "688b52a0-4053-4a6a-920d-cdeb13a769a0",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:41:58.33512-03:00",
+          "linked_at": "2026-11-08T13:41:58.71589-03:00",
+          "persistence_to_link_seconds": 0.38077,
+          "raw_persistence_latency_bounds_seconds": [
+            2.800595,
+            4.803761
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.800595,
+            4.803761
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 7,
+      "snapshot_file": "connectivity-series-01-trial-07-snapshot.jsonl",
+      "snapshot_sha256": "054d3c204e6afd48d7f2a1ffbf45cd2ebc20c50f91af121b074dafcef9579369",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:44:02.625100+00:00",
+        "2026-11-08T16:44:04.628126+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "b97fafb5-ca84-42c6-b0eb-ec8a1ff0b697",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.666923-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.894921,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.417644
+        },
+        {
+          "event_id": "eb8eeee5-0531-4ee2-b38c-a7d2ecc55d9d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.673145-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.888699,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.323468
+        },
+        {
+          "event_id": "369678d0-1ab4-4fd5-bba2-7bab635cd1e6",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.677524-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.88432,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.227301
+        },
+        {
+          "event_id": "c38912ad-b302-4bdf-b3de-27db56f601a9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.681032-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.880812,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.130194
+        },
+        {
+          "event_id": "55c78adc-4ad1-4ae9-933f-7f46c50ade16",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.685131-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.876713,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.033682
+        },
+        {
+          "event_id": "e3ad8910-1d45-4d1e-b143-45eb836128c9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.689795-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.872049,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.93773
+        },
+        {
+          "event_id": "af7a4e68-fb83-4e52-b5ba-851f3405ddd1",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.695494-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.86635,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.842888
+        },
+        {
+          "event_id": "21d64df7-3515-49eb-bcf0-5835a5cec0cd",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.701698-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.860146,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.748547
+        },
+        {
+          "event_id": "92c4d3da-a8b3-46d6-8bc5-1d7db182b023",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.706644-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.8552,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.652843
+        },
+        {
+          "event_id": "c3c5bd8a-fbb9-4bc6-820a-c5d23f64fa74",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.711192-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.850652,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.556849
+        },
+        {
+          "event_id": "e4337a62-9709-4642-b5e2-fcf29cd723e8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.715172-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.846672,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.460266
+        },
+        {
+          "event_id": "4404fe78-aa94-4ea4-871b-da479d6cf234",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.719225-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.842619,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.363756
+        },
+        {
+          "event_id": "bcdc3c0f-f562-413a-80d4-8c217d0c3118",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.722315-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.839529,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.266106
+        },
+        {
+          "event_id": "de60f41a-a5bb-4433-b886-9a94acfe6bf9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.726304-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.83554,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.16937
+        },
+        {
+          "event_id": "6435bcd3-f097-412c-98c2-46f509c1bf64",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.729728-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.832116,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.07212
+        },
+        {
+          "event_id": "14d40d97-d0c1-469c-8866-e2fbb40ab9db",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.733454-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.82839,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.975061
+        },
+        {
+          "event_id": "56344994-6855-4292-a549-7630e3ef6332",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.736856-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.824988,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.877727
+        },
+        {
+          "event_id": "a9da6c81-3a14-4868-a4bf-950118568214",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.740322-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.821522,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.780547
+        },
+        {
+          "event_id": "b09a57b8-4caf-4699-8a71-34e252a689d8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:43:59.744159-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 2.817685,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.683695
+        },
+        {
+          "event_id": "53322fda-0fb5-4cff-bcc0-adf9119acf44",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:44:01.665138-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 0.896706,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.503986
+        },
+        {
+          "event_id": "106b70e9-65cf-44cd-8249-8efa93f1ab55",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:44:01.669675-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 0.892169,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.407879
+        },
+        {
+          "event_id": "63f35afa-cd8b-40ff-8412-06457ff16204",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:44:01.683929-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 0.877915,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.321501
+        },
+        {
+          "event_id": "dbddade6-6296-4c9f-b90f-d1f5152740aa",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:44:01.694468-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 0.867376,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.231329
+        },
+        {
+          "event_id": "832c0450-83f7-40ec-8d56-3ca1d83b28f0",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:44:01.699557-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 0.862287,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.135739
+        },
+        {
+          "event_id": "c3c42e51-b9e7-4b64-b158-f558f3ce5a87",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:44:01.706163-03:00",
+          "linked_at": "2026-11-08T13:44:02.561844-03:00",
+          "persistence_to_link_seconds": 0.855681,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.041615
+        },
+        {
+          "event_id": "5b72b402-6768-41b2-bb2a-928d8147ccec",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:44:05.965373-03:00",
+          "linked_at": "2026-11-08T13:44:06.684249-03:00",
+          "persistence_to_link_seconds": 0.718876,
+          "raw_persistence_latency_bounds_seconds": [
+            1.337247,
+            3.340273
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            1.337247,
+            3.340273
+          ]
+        },
+        {
+          "event_id": "dddf38e0-2466-4786-9bc3-42cd419e40ce",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:44:06.363814-03:00",
+          "linked_at": "2026-11-08T13:44:06.688631-03:00",
+          "persistence_to_link_seconds": 0.324817,
+          "raw_persistence_latency_bounds_seconds": [
+            1.735688,
+            3.738714
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            1.735688,
+            3.738714
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 8,
+      "snapshot_file": "connectivity-series-01-trial-08-snapshot.jsonl",
+      "snapshot_sha256": "9e68374e2ef9aeabf2fad5a3db5f2f363f3df3ad7b952d2d08aea37adb025843",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:46:12.179276+00:00",
+        "2026-11-08T16:46:14.182488+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "59215913-194a-41eb-9a20-5030707e511b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.664342-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.896879,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.434247
+        },
+        {
+          "event_id": "b49240b3-55f3-4f6a-a3d5-4a0537788ed9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.669642-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.891579,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.339064
+        },
+        {
+          "event_id": "e9bcccc5-36a9-4278-a7f2-49fed6aefdb3",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.675296-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.885925,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.244153
+        },
+        {
+          "event_id": "6ce1cac5-fc20-428a-b3b4-c95a41719fbb",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.678703-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.882518,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.146932
+        },
+        {
+          "event_id": "11680c34-41da-47bb-b41f-38a921a2f9c8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.682563-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.878658,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.050275
+        },
+        {
+          "event_id": "743c1db4-8b95-4a40-8bf4-72e970013ef4",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.68624-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.874981,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.953405
+        },
+        {
+          "event_id": "1cc12817-c97c-4111-a2ab-a53116b9fdec",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.690143-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.871078,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.856776
+        },
+        {
+          "event_id": "07408e79-6ad6-4952-940f-cb2d21f6db0f",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.694309-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.866912,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.760366
+        },
+        {
+          "event_id": "63a97738-ea7f-452c-8e34-f1e4b32fc129",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.697913-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.863308,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.663437
+        },
+        {
+          "event_id": "ff0536c8-72f0-4bfb-82ed-79879296a4c2",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.702514-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.858707,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.567444
+        },
+        {
+          "event_id": "9cb17506-d283-4865-a299-f86e3c9c1444",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.707246-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.853975,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.471583
+        },
+        {
+          "event_id": "f552d769-230d-4c61-a91f-476521a9a089",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.711575-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.849646,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.375349
+        },
+        {
+          "event_id": "bb883288-a887-4892-bc6c-3b0aaf1992eb",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.715915-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.845306,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.279078
+        },
+        {
+          "event_id": "283694c1-bcac-4100-99bf-84fc81d20353",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.71992-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.841301,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.18239
+        },
+        {
+          "event_id": "f320b02d-bbe8-4dec-bae5-241be051ab14",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.723818-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.837403,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.085621
+        },
+        {
+          "event_id": "17482d65-80c2-4329-bd06-4288f49eec08",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.72741-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.833811,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.988521
+        },
+        {
+          "event_id": "bc7ca211-1a89-488e-8dcd-8062b02503d4",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.731067-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.830154,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.891466
+        },
+        {
+          "event_id": "7939e99f-04eb-45c5-b33f-c94f56b3688c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.734944-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.826277,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.794623
+        },
+        {
+          "event_id": "32200397-8a1b-45a1-bf2a-de43998e742d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:09.738321-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 2.8229,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.697355
+        },
+        {
+          "event_id": "ba5919e4-eb6b-45e1-88a7-beeb593a6122",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:11.665328-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 0.895893,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.523661
+        },
+        {
+          "event_id": "e391c70d-2f04-44e6-9d5d-93bbdbd8d4b2",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:11.67032-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 0.890901,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.427729
+        },
+        {
+          "event_id": "c87d71a0-7a47-4330-ac4b-e002d39d7cc5",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:11.674726-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 0.886495,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.331446
+        },
+        {
+          "event_id": "7bdc5994-c0be-4997-90a7-8b6347da40a6",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:11.678891-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 0.88233,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.234952
+        },
+        {
+          "event_id": "fb90325c-1166-45a1-b417-466cba0086a7",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:11.683459-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 0.877762,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.138818
+        },
+        {
+          "event_id": "53a56b91-4cd9-4485-a608-ce50c3e0c3ad",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:46:11.687735-03:00",
+          "linked_at": "2026-11-08T13:46:12.561221-03:00",
+          "persistence_to_link_seconds": 0.873486,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.042381
+        },
+        {
+          "event_id": "8d828824-7043-4699-bc42-b24994de0c17",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:46:16.356935-03:00",
+          "linked_at": "2026-11-08T13:46:16.729524-03:00",
+          "persistence_to_link_seconds": 0.372589,
+          "raw_persistence_latency_bounds_seconds": [
+            2.174447,
+            4.177659
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.174447,
+            4.177659
+          ]
+        },
+        {
+          "event_id": "b492b678-9a73-42ad-ba55-06028082da37",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:46:17.962262-03:00",
+          "linked_at": "2026-11-08T13:46:18.808011-03:00",
+          "persistence_to_link_seconds": 0.845749,
+          "raw_persistence_latency_bounds_seconds": [
+            3.779774,
+            5.782986
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            3.779774,
+            5.782986
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 9,
+      "snapshot_file": "connectivity-series-01-trial-09-snapshot.jsonl",
+      "snapshot_sha256": "96bdfa42310c82c3bee996a37b3ee8455f7d22136589e076a70bf62c6852ddc1",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:48:22.785457+00:00",
+        "2026-11-08T16:48:24.788461+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "2105b58a-ac51-40b8-b770-a42cc76dd913",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.669896-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.89218,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.990712
+        },
+        {
+          "event_id": "66f29c95-4b12-41f0-b0b2-49331c9c2e8e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.679821-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.882255,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.900031
+        },
+        {
+          "event_id": "854bf726-225f-4d8a-8110-38ff91531f07",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.684853-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.877223,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.804483
+        },
+        {
+          "event_id": "7d743d5d-6934-43f9-b559-1fc9588f7436",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.691707-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.870369,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.710592
+        },
+        {
+          "event_id": "c6157d7b-170e-47a9-8c75-e6b2a29abf44",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.698952-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.863124,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.617178
+        },
+        {
+          "event_id": "e5458e75-5660-496e-99fc-e32484a56d69",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.704303-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.857773,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.521952
+        },
+        {
+          "event_id": "e652167b-c9d3-4e96-b084-b7c2c339b574",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.710009-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.852067,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.426962
+        },
+        {
+          "event_id": "9e2d9adc-0a3b-4e35-864a-e310b68e715a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.715145-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.846931,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.331498
+        },
+        {
+          "event_id": "c6f55154-4d0e-443e-b7b9-deaf6d6fe2de",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.720447-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.841629,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.23624
+        },
+        {
+          "event_id": "74e7c382-2d80-4b1a-93b7-51cca962843d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.724839-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.837237,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.13998
+        },
+        {
+          "event_id": "4ca126fb-6d55-401d-a8a2-0a6ed78ae2dc",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.72908-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.832996,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.043495
+        },
+        {
+          "event_id": "75c181ce-e2b3-4276-804b-80fa172b7169",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.733227-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.828849,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.946949
+        },
+        {
+          "event_id": "cadd859b-1181-4dac-bf8c-8db442df407a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.737198-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.824878,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.850264
+        },
+        {
+          "event_id": "4fca7014-25e0-460e-a990-7650be6901e0",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.741385-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.820691,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.753825
+        },
+        {
+          "event_id": "f92381bc-e3a1-42ba-af42-f2d591d46e8a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:19.744889-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 2.817187,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.656584
+        },
+        {
+          "event_id": "48c6b62a-d507-4efb-a0a6-e40932ca41b3",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.666118-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.895958,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.477196
+        },
+        {
+          "event_id": "2e58db21-ddaa-49b5-a310-b939208b541c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.673218-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.888858,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.383625
+        },
+        {
+          "event_id": "8239df6f-389e-4144-b21c-6c2e7faba0d8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.679657-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.882419,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.289433
+        },
+        {
+          "event_id": "6fd01188-1c8b-476d-935d-66f35cb737d9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.684086-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.87799,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.193247
+        },
+        {
+          "event_id": "45daea9b-8afb-4892-a487-a2e62ec448df",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.688073-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.874003,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.09663
+        },
+        {
+          "event_id": "c94ad861-640e-4172-979c-94f17a149217",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.694302-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.867774,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.002134
+        },
+        {
+          "event_id": "da52a996-e86e-48b7-a055-9beb748458df",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.69943-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.862646,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.906578
+        },
+        {
+          "event_id": "e6b9750f-7864-4882-bc1f-0f0122c3b751",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.704284-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.857792,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.810757
+        },
+        {
+          "event_id": "e535e4d5-ab78-4c6a-aa0f-9c835b9b05b5",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.708625-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.853451,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.714226
+        },
+        {
+          "event_id": "6fedd484-6668-4ebf-ba8a-17dd2766836e",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:48:21.713435-03:00",
+          "linked_at": "2026-11-08T13:48:22.562076-03:00",
+          "persistence_to_link_seconds": 0.848641,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.618353
+        },
+        {
+          "event_id": "66066c68-dad8-4019-971a-3f5119a36308",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:48:26.379883-03:00",
+          "linked_at": "2026-11-08T13:48:26.74254-03:00",
+          "persistence_to_link_seconds": 0.362657,
+          "raw_persistence_latency_bounds_seconds": [
+            1.591422,
+            3.594426
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            1.591422,
+            3.594426
+          ]
+        },
+        {
+          "event_id": "7b03849b-17a7-457c-9cfc-3d14d8fc4a49",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:48:27.946444-03:00",
+          "linked_at": "2026-11-08T13:48:28.709271-03:00",
+          "persistence_to_link_seconds": 0.762827,
+          "raw_persistence_latency_bounds_seconds": [
+            3.157983,
+            5.160987
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            3.157983,
+            5.160987
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 10,
+      "snapshot_file": "connectivity-series-01-trial-10-snapshot.jsonl",
+      "snapshot_sha256": "658ffd7cd9f54236c641e01d305fcfd3c4141b524a78c20dd2b21b8bfce27853",
+      "counts": {
+        "generated_udp": 25,
+        "normalized_blocks": 25,
+        "outage_events": 2,
+        "recovery_events": 2,
+        "tp": 27,
+        "fn": 0,
+        "fp": 0
+      },
+      "network_loss_bounds_utc": [
+        "2026-11-08T16:50:33.260271+00:00",
+        "2026-11-08T16:50:35.263685+00:00"
+      ],
+      "metrics": [
+        {
+          "event_id": "0d6308f1-5c93-4262-a74b-c578ac3c8bc7",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:29.667056-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 2.894319,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.998564
+        },
+        {
+          "event_id": "02ece3fa-4ecc-4a8a-b26c-31ad4e5ce5d2",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:29.671177-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 2.890198,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.902194
+        },
+        {
+          "event_id": "4dafaec7-3a41-4188-b543-afe11e63bce9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:29.677256-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 2.884119,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.807659
+        },
+        {
+          "event_id": "8c2f0e3a-2c86-4bed-8b9d-af9ceee07c7c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:29.682444-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 2.878931,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.712234
+        },
+        {
+          "event_id": "97bfcd4e-46cc-41f0-8090-2635b664beb8",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:29.687069-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 2.874306,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.616241
+        },
+        {
+          "event_id": "c2daa1a9-1cd1-4d42-8598-0e264848aec6",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.667551-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.893824,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.49612
+        },
+        {
+          "event_id": "b931a135-0bc7-44dd-b23c-fd3b362cd58d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.671984-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.889391,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.399912
+        },
+        {
+          "event_id": "a5974d93-ce7f-42c1-a2ea-f598968d8796",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.677218-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.884157,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.30452
+        },
+        {
+          "event_id": "29bc4cf7-0578-4824-a829-30bb4fbfa450",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.681025-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.88035,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.207713
+        },
+        {
+          "event_id": "786d9483-158f-4d9e-94f3-9cc6db422c3a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.685563-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.875812,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.111557
+        },
+        {
+          "event_id": "1cc7dc78-0904-402c-918d-6c4942df748b",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.688406-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.872969,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 2.013637
+        },
+        {
+          "event_id": "5d9721d5-7401-45c3-9aed-6dd19235e126",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.693248-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.868127,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.917879
+        },
+        {
+          "event_id": "e58a6311-f1d3-4df6-9bb3-a7c249a6f237",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.696209-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.865166,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.820248
+        },
+        {
+          "event_id": "ca76d893-f4f9-449e-aba1-068a2fb62b92",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.700339-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.861036,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.723813
+        },
+        {
+          "event_id": "5ea102e2-9a4e-44c9-b7c0-7538c27bc066",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.705128-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.856247,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.628014
+        },
+        {
+          "event_id": "e0b8d987-5703-4517-b3d8-92572b741b0f",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.709418-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.851957,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.531734
+        },
+        {
+          "event_id": "9b8fbdd6-c1b3-4c46-893b-0f2d14a6725c",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.714255-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.84712,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.435877
+        },
+        {
+          "event_id": "0bea368c-6cd5-4141-b904-889bc08a4c65",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.717479-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.843896,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.338183
+        },
+        {
+          "event_id": "ba6e00ee-c318-4de5-97c1-728d8d1a9dcc",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.721697-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.839678,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.241661
+        },
+        {
+          "event_id": "ea01f78a-42b0-42a8-94e5-7ab42084caa9",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.725008-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.836367,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.144339
+        },
+        {
+          "event_id": "ed7084da-56d5-49f2-86a3-c9ee8621bd97",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.727957-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.833418,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 1.046529
+        },
+        {
+          "event_id": "4d0044f7-ad8b-4f88-bd5e-0cf780a480a3",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.731576-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.829799,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.94945
+        },
+        {
+          "event_id": "cbb8671c-d661-41d0-9791-49f721c3f08a",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.734676-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.826699,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.851841
+        },
+        {
+          "event_id": "1ccf2be5-c5cb-495e-bb16-5632b9a3115d",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.738044-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.823331,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.754498
+        },
+        {
+          "event_id": "144175b4-ef0b-4656-8760-e0d775f0c2c6",
+          "rule_key": "PFSENSE_BLOCK_BURST",
+          "received_at": "2026-11-08T13:50:31.742293-03:00",
+          "linked_at": "2026-11-08T13:50:32.561375-03:00",
+          "persistence_to_link_seconds": 0.819082,
+          "guest_send_to_persistence_seconds_assuming_synchronized_clocks": 0.658031
+        },
+        {
+          "event_id": "4622fa09-1bfb-4205-a1a0-f9f89ba4bf55",
+          "rule_key": "CHECKMK_SERVICE_CRITICAL",
+          "received_at": "2026-11-08T13:50:36.328562-03:00",
+          "linked_at": "2026-11-08T13:50:36.730727-03:00",
+          "persistence_to_link_seconds": 0.402165,
+          "raw_persistence_latency_bounds_seconds": [
+            1.064877,
+            3.068291
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            1.064877,
+            3.068291
+          ]
+        },
+        {
+          "event_id": "5ba2739e-0833-45d3-9ff0-5d878261f2ee",
+          "rule_key": "CHECKMK_HOST_DOWN",
+          "received_at": "2026-11-08T13:50:37.95515-03:00",
+          "linked_at": "2026-11-08T13:50:38.698282-03:00",
+          "persistence_to_link_seconds": 0.743132,
+          "raw_persistence_latency_bounds_seconds": [
+            2.691465,
+            4.694879
+          ],
+          "physical_persistence_latency_bounds_seconds": [
+            2.691465,
+            4.694879
+          ]
+        }
+      ]
+    }
+  ],
+  "configuration": {
+    "aegissoc_poll_seconds": 2,
+    "correlation_seconds": 1,
+    "checkmk_host_seconds": 1,
+    "checkmk_ping_service_seconds": 1,
+    "icmp_packets": 3,
+    "icmp_timeout_seconds": 1,
+    "minimum_burst_separation_seconds": 125
+  },
+  "limitations": [
+    "One reserved endpoint; this does not reproduce an entire segment outage.",
+    "Precision, recall and packet reconciliation are restricted to this selected sample and oracle.",
+    "Persistence and evidence links are observed; browser rendering and SUS are not measured.",
+    "Latency bounds express sampling uncertainty, not confidence intervals.",
+    "UDP guest-send latency assumes synchronized clocks; instantaneous checks do not bound historical clock error.",
+    "Connectivity combines actual logged UDP blocking and a separate controlled endpoint disconnect; it does not establish causal blocking of all connectivity."
+  ]
+}

@@ -1,0 +1,2155 @@
+{
+  "kind": "simulated-source prevalidation",
+  "generated_utc": "2026-11-08T07:23:56.347412+00:00",
+  "commit": "9bc5f37b3c88cb01e728da45c52b7e2bd36a333a",
+  "working_tree_diff_sha256": "56013a6f6a101da497d87e2dd5eafa6fcaa2e8a1d24469dfef7895b8f9021727",
+  "poll_seconds": 2,
+  "correlation_seconds": 1,
+  "visibility_sample_seconds": 2,
+  "seed": 20261108,
+  "summary": {
+    "availability": {
+      "repetitions": 10,
+      "min_seconds": 2.0105,
+      "median_seconds": 2.0225,
+      "max_seconds": 2.0657,
+      "recall_percent": 100.0,
+      "precision_percent": 100.0,
+      "missing_events": 0
+    },
+    "network": {
+      "repetitions": 10,
+      "min_seconds": 2.0094,
+      "median_seconds": 2.0164,
+      "max_seconds": 2.0292,
+      "recall_percent": 100.0,
+      "precision_percent": 100.0,
+      "missing_events": 0
+    },
+    "security": {
+      "repetitions": 10,
+      "min_seconds": 2.0696,
+      "median_seconds": 3.2253,
+      "max_seconds": 4.0212,
+      "recall_percent": 100.0,
+      "precision_percent": 100.0,
+      "missing_events": 0
+    }
+  },
+  "runs": [
+    {
+      "scenario": "availability",
+      "repetition": 1,
+      "source_mutation_utc": "2026-11-08T07:21:38.210536+00:00",
+      "visible_seconds": 2.0657,
+      "correlated_seconds": 2.9181,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "d7e8d315-54e9-4a4e-b3da-edaf8e6b42a5",
+        "761f55ca-7614-482d-b878-a1f7d2f556d1"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 2,
+      "source_mutation_utc": "2026-11-08T07:21:43.091866+00:00",
+      "visible_seconds": 2.0105,
+      "correlated_seconds": 2.1168,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "7edb1047-3ee3-4370-86d4-0ae54f73042b",
+        "b58b5065-3b35-422f-ad29-eb9c59b86759"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 3,
+      "source_mutation_utc": "2026-11-08T07:21:46.607429+00:00",
+      "visible_seconds": 2.0138,
+      "correlated_seconds": 2.5638,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "94aa91e2-3348-4ff8-b415-b00174708bcf",
+        "3011113b-c95b-4021-ade3-4014e32788e3"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 4,
+      "source_mutation_utc": "2026-11-08T07:21:50.747217+00:00",
+      "visible_seconds": 2.0176,
+      "correlated_seconds": 2.4234,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "554c3e5a-26f2-403a-b348-b48e27c33304",
+        "1f2feed6-f658-4348-98df-a42313c1e484"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 5,
+      "source_mutation_utc": "2026-11-08T07:21:55.375594+00:00",
+      "visible_seconds": 2.0411,
+      "correlated_seconds": 2.1399,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "b94a798b-3132-4baf-b6b9-b6f817d7bf7c",
+        "2b0286c3-3f50-41e8-9fce-348e50a5e6f0"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 6,
+      "source_mutation_utc": "2026-11-08T07:21:59.325180+00:00",
+      "visible_seconds": 2.0347,
+      "correlated_seconds": 2.1829,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "d47d603e-aacd-46bf-a829-2b35c9de59e6",
+        "eb74d4d0-e26b-41e3-91d8-ad4bebb8d36b"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 7,
+      "source_mutation_utc": "2026-11-08T07:22:03.477095+00:00",
+      "visible_seconds": 2.0211,
+      "correlated_seconds": 2.1341,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "f29f802d-172e-4e96-abf8-3362a4f0ffd2",
+        "8fd93639-6e8a-478d-9c2c-ddf4945123d8"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 8,
+      "source_mutation_utc": "2026-11-08T07:22:07.012938+00:00",
+      "visible_seconds": 2.0249,
+      "correlated_seconds": 2.1646,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "7571e2ab-e6a6-4a8d-8106-d3f7f16a9246",
+        "194d9c37-398f-4b88-b1d1-68960b953e0a"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 9,
+      "source_mutation_utc": "2026-11-08T07:22:11.900546+00:00",
+      "visible_seconds": 2.0239,
+      "correlated_seconds": 2.1662,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "deab6970-86e5-44a3-b95b-f1028a5ed2c3",
+        "676cf2de-2215-4704-bc0b-d5ba4ca3c6a9"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "availability",
+      "repetition": 10,
+      "source_mutation_utc": "2026-11-08T07:22:15.699700+00:00",
+      "visible_seconds": 2.0177,
+      "correlated_seconds": 2.1224,
+      "expected_events": 2,
+      "observed_events": 2,
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "69e57d4b-bc3c-40ec-9f02-b2e5dcecc7b6",
+        "c685558d-8703-4fec-a0f1-64efe7f5dced"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ]
+      ],
+      "actual_links": [
+        [
+          "VMWARE_VM_POWERED_OFF",
+          "vmware"
+        ],
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 1,
+      "source_mutation_utc": "2026-11-08T07:22:18.407141+00:00",
+      "visible_seconds": 2.0116,
+      "correlated_seconds": 2.7663,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "6d1917c6-5cf3-4935-9eb5-0470526e1d36",
+        "3fd4febd-b981-480f-9f9e-7b48dd6319f8",
+        "7d3c612a-14c2-44b8-a48d-942500b13359",
+        "b2c72602-f093-4854-ad3e-fe60c1aaf927"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 2,
+      "source_mutation_utc": "2026-11-08T07:22:22.936818+00:00",
+      "visible_seconds": 2.0094,
+      "correlated_seconds": 2.239,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "e283e73d-6a3e-4707-b264-c2ddd937ab60",
+        "63405c7c-d2a8-45d4-9895-daf7819f1513",
+        "a10d0013-6846-4629-a0d6-a4d211577bad",
+        "bd12ff99-2bb1-4be9-a8ca-bc7f03852ef9"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 3,
+      "source_mutation_utc": "2026-11-08T07:22:27.484335+00:00",
+      "visible_seconds": 2.0217,
+      "correlated_seconds": 2.1304,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "5904568d-1285-4d90-861a-4b9d28498463",
+        "09cf4999-4a74-4d72-b36e-479c53853437",
+        "7ba50a9c-896d-40fa-9957-6655c29c0d9f",
+        "a611b3ed-bd4e-4987-b708-6e192e486d7c"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 4,
+      "source_mutation_utc": "2026-11-08T07:22:31.794012+00:00",
+      "visible_seconds": 2.0202,
+      "correlated_seconds": 2.114,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "ef97f303-7ef3-425e-9417-65abfa382e42",
+        "978e3bef-f27b-4fe7-8581-72a1f40339b5",
+        "995f47b8-0c04-4fff-9423-2d0ad5edd805",
+        "eb7d3ed1-24bf-46db-9347-5e113d440655"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 5,
+      "source_mutation_utc": "2026-11-08T07:22:36.067651+00:00",
+      "visible_seconds": 2.0135,
+      "correlated_seconds": 2.1204,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "bbcdd29e-823b-4e70-9f3e-17d47e0c7391",
+        "39a8caf7-9948-42c8-b922-9df5572cd0e9",
+        "e9b0fe1a-694f-4e13-8825-730f490a156c",
+        "f0be33c4-ea81-447d-b043-4ca9feaba602"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 6,
+      "source_mutation_utc": "2026-11-08T07:22:40.683226+00:00",
+      "visible_seconds": 2.0292,
+      "correlated_seconds": 2.5155,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "5e065109-0f89-4fbb-8d4a-e6cb93acd875",
+        "b717e64b-52a4-495d-ac69-2b6d398466ff",
+        "c27d10ba-4689-4f64-b1c7-137131681377",
+        "e42dc58d-943b-4cd3-bd69-cafc62e7fde9"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 7,
+      "source_mutation_utc": "2026-11-08T07:22:45.046239+00:00",
+      "visible_seconds": 2.0141,
+      "correlated_seconds": 2.108,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "d0fbc4a5-22bb-4b65-9b9b-16e0518047ae",
+        "99e7553e-5f3a-4c1d-b8ea-3d4039b3757c",
+        "ac5f524a-6b07-4854-85eb-ade85ef62d1c",
+        "dd38c2f6-d7b2-4a29-b271-3eb819079b62"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 8,
+      "source_mutation_utc": "2026-11-08T07:22:49.523781+00:00",
+      "visible_seconds": 2.0253,
+      "correlated_seconds": 2.145,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "8a0a4866-7476-4391-a2cf-d844d387ca58",
+        "6a12ebca-fe76-4406-98c4-7e32ceb986e8",
+        "6beb0dd7-7531-4b96-b833-c9344727feff",
+        "8332d8b6-a7d2-41c8-97c9-b2abc9b61d75"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 9,
+      "source_mutation_utc": "2026-11-08T07:22:54.017734+00:00",
+      "visible_seconds": 2.0178,
+      "correlated_seconds": 2.1398,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "a01f2920-3132-412a-be50-fd302994312a",
+        "533be449-6e10-4431-ba69-3bb7c6e0f25e",
+        "b0427ade-ec33-4657-a137-97e27cb8172b",
+        "cd8ab6a6-5296-4d62-9dbf-50ca6f9cfd4a"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "network",
+      "repetition": 10,
+      "source_mutation_utc": "2026-11-08T07:22:59.130236+00:00",
+      "visible_seconds": 2.015,
+      "correlated_seconds": 2.105,
+      "expected_events": 4,
+      "observed_events": 4,
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "0e420799-c817-4e8c-ae07-8377fd34e35f",
+        "b9a6fb7e-3f46-4ec2-911c-5913cac9afeb",
+        "c3bb5ce6-833e-4b65-ba27-fd516f6d3691",
+        "eddda659-2962-40da-8cfd-3da7c7dcb1b3"
+      ],
+      "expected_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "CHECKMK_HOST_DOWN",
+          "checkmk"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ],
+        [
+          "PFSENSE_BLOCK_BURST",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 1,
+      "source_mutation_utc": "2026-11-08T07:23:02.366704+00:00",
+      "visible_seconds": 3.9306,
+      "correlated_seconds": 4.7867,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "6d2be0d3-c1b9-4c38-bd89-aaa84965452e",
+        "8c71be62-5352-4662-aacf-8f0362f25aa5",
+        "b2a65b0e-ea16-428e-997b-45a6aa1472b9",
+        "cee8e603-0fcd-43fa-baf3-2a828572539e",
+        "bcb7c8b1-ff01-40c7-99f6-abe7664cdc62",
+        "6210eeae-ed2a-4f29-ac5f-ebff5b98f2d5"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 2,
+      "source_mutation_utc": "2026-11-08T07:23:07.557743+00:00",
+      "visible_seconds": 2.614,
+      "correlated_seconds": 3.6177,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "c60b332a-1d10-4275-99b0-200e3af9df9f",
+        "2f7cc944-04bd-47f9-90fa-e0854b4644e9",
+        "739b64ff-c580-4099-85cf-2b76fa419c1b",
+        "94524a8b-d894-454f-a2f7-776c032c259a",
+        "f6ff7f02-e7fb-42ca-b8df-3afc3c310c5f",
+        "967d6001-0bc7-42ce-9d58-8589a9d86621"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 3,
+      "source_mutation_utc": "2026-11-08T07:23:11.959815+00:00",
+      "visible_seconds": 2.2962,
+      "correlated_seconds": 3.3811,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "93b1364c-2d94-49e2-86c7-6194d8985b1b",
+        "877370cf-f8d4-4f50-a01f-ae22b9ca7b98",
+        "ee7fb60c-bb04-4119-9ff4-8042f74ba3c6",
+        "cfc3954d-8d5b-456b-a66f-2417e8d20ebd",
+        "cc236529-831e-4740-a6bc-f9b07b5cbc2c",
+        "ef63334d-e108-4914-baec-126ff02cd857"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 4,
+      "source_mutation_utc": "2026-11-08T07:23:16.647027+00:00",
+      "visible_seconds": 3.4843,
+      "correlated_seconds": 4.6082,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "aadc3e3d-5ef6-420d-be54-c414c3ffa174",
+        "4c0c7454-71ee-4659-b3fc-38f85dfe0dde",
+        "dd18fbda-42b6-49d0-b538-6ce7f7ab75fc",
+        "432685a4-894e-4945-9225-537e1652180a",
+        "5ac02b50-ec42-497c-bcd1-d7075e769dc7",
+        "1e94da40-45ac-4fc7-96af-ee771bc8a0a5"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 5,
+      "source_mutation_utc": "2026-11-08T07:23:23.169989+00:00",
+      "visible_seconds": 3.0059,
+      "correlated_seconds": 3.9779,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "1ad4e0c6-37bb-460a-999b-11e9b9fe2bcf",
+        "03ee50f4-bf31-48e4-b0f1-0e24dd623b4d",
+        "d47d5517-cf0b-4de2-926b-6ae8c1e18067",
+        "f1e41142-e9da-470f-8dd5-754b3d7ab2e7",
+        "3180c190-8514-4817-9dac-f47d12d690af",
+        "b79c449e-5947-4505-b0cd-3b1ee4a2db23"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 6,
+      "source_mutation_utc": "2026-11-08T07:23:27.515405+00:00",
+      "visible_seconds": 2.6214,
+      "correlated_seconds": 3.6863,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "cad18df4-3182-4a5b-8153-42dd8e8ccdeb",
+        "e1da2dff-143d-4ede-8405-7956be8abfc1",
+        "fda6a84c-699b-40e1-adbc-9096d39aa1f3",
+        "c40f914a-493b-4fd4-9ccf-ca3aa49ff0fe",
+        "b7d777ee-968b-4534-92da-729065938e4f",
+        "c3c07b6a-7644-4159-8bac-c33aa2bc0e6c"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 7,
+      "source_mutation_utc": "2026-11-08T07:23:32.744197+00:00",
+      "visible_seconds": 3.4447,
+      "correlated_seconds": 4.5324,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "5f6c8b37-eaf2-45ac-8298-f2e5ba269192",
+        "b284fd1c-c980-40cf-a448-841271953f50",
+        "205d7c58-be6c-45c7-86b1-4a80525566f5",
+        "87f70d1a-3470-4d16-a571-d5bc123746ad",
+        "09bb2f54-81a4-4be5-b7e8-22fe766fe402",
+        "4dc2d3c9-459c-40ee-b05e-9d89be869004"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 8,
+      "source_mutation_utc": "2026-11-08T07:23:38.076685+00:00",
+      "visible_seconds": 2.0696,
+      "correlated_seconds": 3.2411,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "2b120fa4-97c7-45cf-b8a2-27c633b8661a",
+        "181acff9-f1ba-43e1-81be-f84d06f6f281",
+        "34bf15f9-a986-4fd1-8f22-b6c5ef59420a",
+        "54f10cf7-18ee-4d09-b5da-6148e3d97dc5",
+        "bfe2d299-afcf-4e11-83c1-79cdf2f3e4cf",
+        "1e47113e-f43c-4443-847c-755cfa926c37"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 9,
+      "source_mutation_utc": "2026-11-08T07:23:42.695113+00:00",
+      "visible_seconds": 3.481,
+      "correlated_seconds": 4.504,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "34e96f4a-66f7-440c-841f-3398e243c419",
+        "27f0d042-e187-4a3e-872d-35cd3450cb67",
+        "ac062a46-5c75-4e2a-8e04-ee9b555c3a2f",
+        "f95c433a-4edb-42b5-a9f9-c40996fa183c",
+        "33b2b5e3-ebc8-46b7-a96c-b812a530e239",
+        "fedf492b-f673-4225-9986-0bb9218e484c"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ]
+      ]
+    },
+    {
+      "scenario": "security",
+      "repetition": 10,
+      "source_mutation_utc": "2026-11-08T07:23:48.198705+00:00",
+      "visible_seconds": 4.0212,
+      "correlated_seconds": 5.0084,
+      "expected_events": 6,
+      "observed_events": 6,
+      "tp": 12,
+      "fn": 0,
+      "fp": 0,
+      "event_ids": [
+        "6716bb53-51e0-4458-8625-89802dd4e748",
+        "3a68b6b9-ed28-460a-ab7c-ad07fa01ac1c",
+        "6cdb2483-d32a-46b7-be17-ef0038c69612",
+        "3fbeb39d-b6bf-4171-a649-655e2dee68b5",
+        "a5aac72e-a481-4a7e-bb20-3d9d1266c656",
+        "a032649b-807e-40f7-9d6f-2425aa2d079c"
+      ],
+      "expected_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ]
+      ],
+      "actual_links": [
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_AUTH_FAILURE_BURST",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "pfsense-suricata"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "WAZUH_SURICATA_SAME_ASSET",
+          "wazuh"
+        ],
+        [
+          "SURICATA_HIGH_ALERT",
+          "pfsense-suricata"
+        ]
+      ]
+    }
+  ],
+  "slow_source_isolation": true,
+  "limitations": [
+    "Simulated tools; no real outage, attack, or packet capture.",
+    "API polling models the UI refresh; no rendered-browser measurement.",
+    "Security test waits for the endpoint IP alias before network input.",
+    "Source timestamp is simulator mutation time, not an actual Checkmk/VMware observation timestamp.",
+    "SUS requires real participants and is not measured here."
+  ],
+  "tested_files_sha256": {
+    "AegisSOC_App/api/IntegrationWorker.cs": "2072cb79debda8d27983948e77356b49d5f8469613fa313234ba55278bc9891e",
+    "AegisSOC_App/api/ConsoleEndpoints.cs": "70399d27981192085960fde4c2f4b30c79ed3e4ab8ab3d03de9a0a6f378907ec",
+    "AegisSOC_App/tests/validate_scenarios.py": "e5b33968628f614fa1d7fa7417dbabef9214956e193dfe19beaeef2a5def2bca",
+    "AegisSOC_App/api/bin/Debug/net10.0/AegisSoc.Api.dll": "7dbb8d392bc224109047285eb18440c79ecd3010f65fb1105e571fb79983efc6"
+  }
+}

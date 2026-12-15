@@ -1,0 +1,15 @@
+{
+  "questionnaire_version": "",
+  "participants": [],
+  "participant_schema": {
+    "id": "P01",
+    "consent": null,
+    "sus": [],
+    "tasks": {
+      "locate_incident": {"completed": null, "seconds": null},
+      "identify_asset_sources": {"completed": null, "seconds": null},
+      "review_history": {"completed": null, "seconds": null},
+      "filter_events": {"completed": null, "seconds": null}
+    }
+  }
+}
